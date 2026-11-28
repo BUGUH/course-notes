@@ -101,6 +101,12 @@ def book_sections(row,fragment,meta):
     chapters=[]
     locations=FragmentLocations(fragment["html"]) if fragment else None
     starts=[locations.ids[h["id"]][0] for h in top] if fragment else []
+    if fragment:
+        # A page marker immediately before a chapter belongs to that chapter.
+        # Move the boundary, preserving every byte of the reviewed fragment.
+        for i,start in enumerate(starts):
+            marker=re.search(r'(?:(?:<div id="page-\d+">\s*</div>|<span id="page-\d+">\s*</span>)\s*)+$',fragment['html'][:start])
+            if marker:starts[i]=marker.start()
     if starts!=sorted(set(starts)):raise ValueError("Chapter order differs from reviewed body")
     for i,h in enumerate(top):
         name=h["name"] if fragment else h["label"]
@@ -187,6 +193,8 @@ def article(docs,r,group,previews,meta,fragment,discovery=None,book=None,chapter
     if fragment:
         html=fragment["html"];contents=[(sec["id"],sec["name"],sec["level"]) for sec in fragment["headings"]]
         for alias in meta.get(rid,{}).get("chapter_aliases",[]):
+            if meta.get(rid,{}).get('chapter_alias_page_anchors_in_body'):continue
+            if f'id="page-{int(alias["page"])}"' in html:continue
             pattern=r'(<h[2-6]\b[^>]*\bid="'+re.escape(alias["target_id"])+r'"[^>]*>)'
             html=re.sub(pattern,lambda match:f'<span id="page-{int(alias["page"])}"></span>'+match[0],html)
         html=re.sub(r'(<math\s+display="(block|inline)"[\s\S]*?</math>)',
