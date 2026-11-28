@@ -1101,5 +1101,255 @@
         "height": 174
       }
     ]
+  },
+  "5ed524f8f5393903afe7": {
+    "source_sha256": "4c5b8159c86628d5040098ea2d3bb6ce86997ccbc17234df88e8b0bc85d4ddc9",
+    "digest": "62e676c855d2566a9bc256bff06f6f746a41591edb0e66883af44fae4b20141a",
+    "headings": [
+      {
+        "id": "chapter-23-hw-12",
+        "name": "Chapter 2–3 HW 1–2",
+        "level": 1
+      },
+      {
+        "id": "收敛率",
+        "name": "2. 收敛率",
+        "level": 2
+      },
+      {
+        "id": "exercise-4.7.",
+        "name": "Exercise 4.7.",
+        "level": 2
+      },
+      {
+        "id": "section",
+        "name": "8.",
+        "level": 2
+      },
+      {
+        "id": "section-1",
+        "name": "3. 13.",
+        "level": 2
+      },
+      {
+        "id": "section-2",
+        "name": "17.",
+        "level": 2
+      },
+      {
+        "id": "lu",
+        "name": "LU",
+        "level": 2
+      },
+      {
+        "id": "section-3",
+        "name": "8.",
+        "level": 2
+      },
+      {
+        "id": "section-4",
+        "name": "11.",
+        "level": 2
+      },
+      {
+        "id": "chapter-45-hw-2",
+        "name": "Chapter 4–5 HW 2",
+        "level": 1
+      },
+      {
+        "id": "收敛",
+        "name": "收敛",
+        "level": 2
+      },
+      {
+        "id": "jacobi",
+        "name": "Jacobi",
+        "level": 2
+      },
+      {
+        "id": "gaussseidel",
+        "name": "Gauss–Seidel",
+        "level": 2
+      },
+      {
+        "id": "chapter-5-一般",
+        "name": "Chapter 5 一般",
+        "level": 2
+      },
+      {
+        "id": "chapter-67-hw-23",
+        "name": "Chapter 6–7 HW 2–3",
+        "level": 1
+      },
+      {
+        "id": "section-5",
+        "name": "9.",
+        "level": 2
+      },
+      {
+        "id": "牛顿法",
+        "name": "牛顿法",
+        "level": 2
+      },
+      {
+        "id": "section-6",
+        "name": "5.",
+        "level": 2
+      },
+      {
+        "id": "chapter-8-hw-4",
+        "name": "Chapter 8 HW 4",
+        "level": 1
+      },
+      {
+        "id": "section-7",
+        "name": "4.",
+        "level": 2
+      },
+      {
+        "id": "section-8",
+        "name": "5.",
+        "level": 2
+      },
+      {
+        "id": "chapter-9-hw-5",
+        "name": "Chapter 9 HW 5",
+        "level": 1
+      },
+      {
+        "id": "section-9",
+        "name": "1.",
+        "level": 2
+      },
+      {
+        "id": "section-10",
+        "name": "2.",
+        "level": 2
+      },
+      {
+        "id": "section-11",
+        "name": "3.",
+        "level": 2
+      },
+      {
+        "id": "section-12",
+        "name": "4.",
+        "level": 2
+      },
+      {
+        "id": "正交方法gramschmidt",
+        "name": "正交方法：Gram–Schmidt",
+        "level": 2
+      },
+      {
+        "id": "最小二乘",
+        "name": "最小二乘",
+        "level": 2
+      },
+      {
+        "id": "最佳一致逼近",
+        "name": "最佳一致逼近",
+        "level": 2
+      },
+      {
+        "id": "chapter-1011-hw-6-先背一下",
+        "name": "Chapter 10–11 HW 6 先背一下……",
+        "level": 1
+      },
+      {
+        "id": "romberg-inter.",
+        "name": "Romberg inter.",
+        "level": 2
+      },
+      {
+        "id": "gauss-积分",
+        "name": "Gauss 积分",
+        "level": 2
+      },
+      {
+        "id": "richardson-extrapolation",
+        "name": "Richardson extrapolation",
+        "level": 1
+      },
+      {
+        "id": "section-13",
+        "name": "3.",
+        "level": 2
+      },
+      {
+        "id": "section-14",
+        "name": "7.",
+        "level": 2
+      },
+      {
+        "id": "section-15",
+        "name": "8.",
+        "level": 2
+      },
+      {
+        "id": "chapter-12-hw-7",
+        "name": "Chapter 12 HW 7",
+        "level": 1
+      },
+      {
+        "id": "核心定义",
+        "name": "核心定义",
+        "level": 2
+      },
+      {
+        "id": "方法总结",
+        "name": "方法总结",
+        "level": 2
+      },
+      {
+        "id": "section-16",
+        "name": "6.",
+        "level": 2
+      },
+      {
+        "id": "exercise-4.19.",
+        "name": "Exercise 4.19.",
+        "level": 2
+      }
+    ],
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "images": [
+      {
+        "url": "files/f96cf981964e693dbd8c58210ab298881e10f458d2eff1a05473b60f5fa4a1e9.png",
+        "sha256": "f96cf981964e693dbd8c58210ab298881e10f458d2eff1a05473b60f5fa4a1e9",
+        "bytes": 6034,
+        "width": 82,
+        "height": 60
+      },
+      {
+        "url": "files/5bf524b500b17c7fbc302944690c1a38f0c0b1f140655432407f4043a3b39274.png",
+        "sha256": "5bf524b500b17c7fbc302944690c1a38f0c0b1f140655432407f4043a3b39274",
+        "bytes": 5388,
+        "width": 82,
+        "height": 60
+      },
+      {
+        "url": "files/30c7df95e5bb2b805ddb555a0a6fdaa151bc1b110392cfb79be957572d5a13bf.png",
+        "sha256": "30c7df95e5bb2b805ddb555a0a6fdaa151bc1b110392cfb79be957572d5a13bf",
+        "bytes": 7654,
+        "width": 117,
+        "height": 61
+      }
+    ]
   }
 }

@@ -87,3 +87,19 @@ h1 {
 /* Native MathML needs the accent's box to span its base, not only its glyph advance. */
 .prose munder > mo[accent="true"]{width:100%}
 .prose menclose[notation="box"]{border:1px solid currentColor;padding:.25em .35em}
+:root{--pen-sc-blue:#167fb4;--pen-sc-purple:#9355c8;--pen-sc-gray:#626262;--pen-sc-normal:#000}
+:root[data-theme=dark]{--pen-sc-blue:#87caef;--pen-sc-purple:#d6aff1;--pen-sc-gray:#b8bdc4;--pen-sc-normal:#e0e4e6}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--pen-sc-blue:#87caef;--pen-sc-purple:#d6aff1;--pen-sc-gray:#b8bdc4;--pen-sc-normal:#e0e4e6}}
+.prose [style="color: rgb(22,127,180)"]{color:var(--pen-sc-blue)!important}
+.prose [style="color: rgb(147,85,200)"]{color:var(--pen-sc-purple)!important}
+.prose [style="color: rgb(98,98,98)"]{color:var(--pen-sc-gray)!important}
+.prose [style="color: rgb(0,0,0)"]{color:var(--pen-sc-normal)!important}
+.prose .source-hand-frame{border:1px solid currentColor;margin:1rem 0;padding:.6rem .8rem;font-size:inherit}
+.prose .source-hand-frame p{margin:.45rem 0}
+.prose img.source-matrix-figure{width:13mm;height:auto;max-width:none;vertical-align:middle}
+.prose img.source-hand-triangle{width:20mm;height:auto;max-width:100%;vertical-align:middle}
+.prose .source-crossed-attempt{background-image:linear-gradient(to bottom right,transparent calc(50% - .4px),var(--pen-sc-purple) calc(50% - .4px),var(--pen-sc-purple) calc(50% + .4px),transparent calc(50% + .4px)),linear-gradient(to top right,transparent calc(50% - .4px),var(--pen-sc-purple) calc(50% - .4px),var(--pen-sc-purple) calc(50% + .4px),transparent calc(50% + .4px))}
+.prose .source-grid-array{border-collapse:collapse}
+.prose .source-array-rule-right{border-right:1px solid currentColor}
+.prose .source-array-rule-bottom{border-bottom:1px solid currentColor}
+.prose .source-array-rule-top{border-top:1px solid currentColor}
