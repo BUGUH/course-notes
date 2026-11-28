@@ -300,49 +300,6 @@
       }
     ]
   },
-  "ad5e0b081611e67967c4": {
-    "source_sha256": "a8f74e59ccc3f27b2bfb55b8effbb31c994bb6630635fbdac89d16fc16e3da78",
-    "digest": "badabf7e7ea8c8b3c00e214700850293e0dde3f75c65c9812003195a4b09f2ef",
-    "headings": [
-      {
-        "id": "section",
-        "name": "2.4",
-        "level": 1
-      },
-      {
-        "id": "section-1",
-        "name": "2.5*",
-        "level": 1
-      },
-      {
-        "id": "section-2",
-        "name": "3.",
-        "level": 1
-      },
-      {
-        "id": "section-3",
-        "name": "4.",
-        "level": 1
-      },
-      {
-        "id": "section-4",
-        "name": "5.",
-        "level": 1
-      },
-      {
-        "id": "section-5",
-        "name": "6.",
-        "level": 1
-      }
-    ],
-    "page_anchors": [
-      1,
-      2,
-      3,
-      4
-    ],
-    "source_ruled_tables": 2
-  },
   "aef3eb03334733878679": {
     "source_sha256": "d0d95e6f0bdd88a15148d3788b69767f81d456ccb3ed3ba7ea1c7c72ff824e0d",
     "digest": "7852908fc0162c4634373f1dc015474e2f2bfb7e28b90e71be92af04af3843b2",
@@ -809,6 +766,133 @@
         "width": 2400,
         "height": 1500
       }
+    ]
+  },
+  "ad5e0b081611e67967c4": {
+    "source_sha256": "a8f74e59ccc3f27b2bfb55b8effbb31c994bb6630635fbdac89d16fc16e3da78",
+    "digest": "e75ca6f8dd8987d5eac162d8ea97811d5b502d62dbc98ac293b516e146f99873",
+    "headings": [
+      {
+        "id": "section",
+        "name": "2.4",
+        "level": 1
+      },
+      {
+        "id": "section-1",
+        "name": "2.5*",
+        "level": 1
+      },
+      {
+        "id": "section-2",
+        "name": "3.",
+        "level": 1
+      },
+      {
+        "id": "section-3",
+        "name": "4.",
+        "level": 1
+      },
+      {
+        "id": "section-4",
+        "name": "5.",
+        "level": 1
+      },
+      {
+        "id": "section-5",
+        "name": "6.",
+        "level": 1
+      }
+    ],
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "source_ruled_tables": 2
+  },
+  "049c3a44f7682de2f814": {
+    "source_sha256": "fb3d5a2f20ac1f1b11954483a42b21f5a76a8cd08c45b23a6d923d2a589818a3",
+    "digest": "b7c1dc35788348a9395e2ba787406b9bf41f2cc1efe5815a3616754d51f39af0",
+    "headings": [
+      {
+        "id": "section",
+        "name": "9.9",
+        "level": 1
+      },
+      {
+        "id": "section-1",
+        "name": "14.1",
+        "level": 1
+      },
+      {
+        "id": "section-2",
+        "name": "14.5",
+        "level": 1
+      },
+      {
+        "id": "page-3",
+        "name": "原排版第3页",
+        "level": 1
+      }
+    ],
+    "page_anchors": [
+      1,
+      2,
+      3
+    ]
+  },
+  "4d01ba837b6acd25e286": {
+    "source_sha256": "c6e2268929a8741f4103dba9981c2c245e12401e9f17471fd9cceb9132f38acc",
+    "digest": "777e58dd295287c6aea1f61fcd1c49fead5949fc690bf6d9f20a22aa201971a1",
+    "headings": [
+      {
+        "id": "section",
+        "name": "9.26",
+        "level": 1
+      },
+      {
+        "id": "section-1",
+        "name": "10.10",
+        "level": 1
+      },
+      {
+        "id": "section-2",
+        "name": "10.17",
+        "level": 1
+      },
+      {
+        "id": "interesting-interactions-with-solitons-in-nonlinear-wave-theory",
+        "name": "Interesting interactions with solitons in nonlinear wave theory",
+        "level": 1
+      },
+      {
+        "id": "孤子稳定性的变分框架",
+        "name": "孤子稳定性的变分框架",
+        "level": 1
+      },
+      {
+        "id": "lamb-变分二维-euler-方程",
+        "name": "Lamb 变分：二维 Euler 方程",
+        "level": 1
+      },
+      {
+        "id": "thm-1.1",
+        "name": "THM 1.1",
+        "level": 1
+      },
+      {
+        "id": "v-method",
+        "name": "V Method",
+        "level": 1
+      }
+    ],
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4,
+      5
     ]
   }
 }

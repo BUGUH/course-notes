@@ -68,3 +68,11 @@ h1 {
 @media(max-width:850px){.toc{border-bottom:0;padding-bottom:0}.toc summary{list-style-position:inside;min-height:44px;background:var(--paper);border:1px solid var(--line);border-radius:.7rem;padding:.6rem .75rem}.toc details[open] nav{margin-top:.5rem}}
 
 .prose img.reviewed-figure{display:block;margin:1.25rem auto;max-width:100%;height:auto}
+/* Source pen families retain their paper colors in light mode. */
+:root{--pen-blue:#1873a6;--pen-bright-blue:#0887d6;--pen-red:#d32a32}
+:root[data-theme=dark]{--pen-blue:#8cc9f2;--pen-bright-blue:#8dd5ff;--pen-red:#ffabb0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--pen-blue:#8cc9f2;--pen-bright-blue:#8dd5ff;--pen-red:#ffabb0}}
+.prose [style="color: rgb(24,115,166)"]{color:var(--pen-blue)!important}
+.prose [style="color: rgb(8,135,214)"]{color:var(--pen-bright-blue)!important}
+.prose [style="color: rgb(211,42,50)"]{color:var(--pen-red)!important}
+.prose [style="background-color: rgb(255,229.5,204)"],.prose [style="background-color: rgb(216.75,255,216.75)"]{color:#172333}
