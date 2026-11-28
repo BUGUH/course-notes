@@ -1635,5 +1635,340 @@
         "height": 110
       }
     ]
+  },
+  "89b177743fb74d45b1e7": {
+    "source_sha256": "320f438b73c6b0cad4cb1b2548c1fa7f047cd0fac7abe1ee1bef9235e5657786",
+    "digest": "63d4cad0c1bc18f55ec8623c052ccfe3fac228598c44a84054dba61bedc0dfa6",
+    "headings": [
+      {
+        "id": "多项式",
+        "name": "1. 多项式",
+        "level": 1
+      },
+      {
+        "id": "行列式",
+        "name": "2. 行列式",
+        "level": 1
+      },
+      {
+        "id": "section",
+        "name": "2.2",
+        "level": 2
+      },
+      {
+        "id": "section-1",
+        "name": "2.3",
+        "level": 2
+      },
+      {
+        "id": "section-2",
+        "name": "2.4",
+        "level": 2
+      },
+      {
+        "id": "section-3",
+        "name": "2.5",
+        "level": 2
+      },
+      {
+        "id": "section-4",
+        "name": "2.6",
+        "level": 2
+      },
+      {
+        "id": "section-5",
+        "name": "2.7",
+        "level": 2
+      },
+      {
+        "id": "线性方程组",
+        "name": "3. 线性方程组",
+        "level": 1
+      },
+      {
+        "id": "section-6",
+        "name": "3.2",
+        "level": 2
+      },
+      {
+        "id": "section-7",
+        "name": "3.4",
+        "level": 2
+      },
+      {
+        "id": "section-8",
+        "name": "3.6",
+        "level": 2
+      },
+      {
+        "id": "矩阵的运算",
+        "name": "4. 矩阵的运算",
+        "level": 1
+      },
+      {
+        "id": "section-9",
+        "name": "4.3",
+        "level": 2
+      },
+      {
+        "id": "section-10",
+        "name": "4.4",
+        "level": 2
+      },
+      {
+        "id": "section-11",
+        "name": "4.5",
+        "level": 2
+      },
+      {
+        "id": "线性向量空间",
+        "name": "线性（向量）空间",
+        "level": 1
+      },
+      {
+        "id": "section-12",
+        "name": "5.4",
+        "level": 2
+      },
+      {
+        "id": "section-13",
+        "name": "5.5",
+        "level": 2
+      },
+      {
+        "id": "section-14",
+        "name": "5.6",
+        "level": 2
+      },
+      {
+        "id": "线性变换",
+        "name": "线性变换",
+        "level": 1
+      },
+      {
+        "id": "section-15",
+        "name": "6.4",
+        "level": 2
+      },
+      {
+        "id": "section-16",
+        "name": "6.5",
+        "level": 2
+      },
+      {
+        "id": "section-17",
+        "name": "6.6",
+        "level": 2
+      },
+      {
+        "id": "section-18",
+        "name": "6.7",
+        "level": 2
+      },
+      {
+        "id": "相似标准型与空间分解",
+        "name": "相似标准型与空间分解",
+        "level": 1
+      },
+      {
+        "id": "section-19",
+        "name": "7.2",
+        "level": 2
+      },
+      {
+        "id": "section-20",
+        "name": "7.3",
+        "level": 2
+      },
+      {
+        "id": "section-21",
+        "name": "7.4",
+        "level": 2
+      },
+      {
+        "id": "section-22",
+        "name": "7.5",
+        "level": 2
+      },
+      {
+        "id": "section-23",
+        "name": "7.6",
+        "level": 2
+      },
+      {
+        "id": "section-24",
+        "name": "7.7",
+        "level": 2
+      },
+      {
+        "id": "section-25",
+        "name": "7.8",
+        "level": 2
+      },
+      {
+        "id": "section-26",
+        "name": "7.9",
+        "level": 2
+      },
+      {
+        "id": "section-27",
+        "name": "7.10",
+        "level": 2
+      },
+      {
+        "id": "section-28",
+        "name": "7.11",
+        "level": 2
+      },
+      {
+        "id": "section-29",
+        "name": "7.13",
+        "level": 2
+      },
+      {
+        "id": "双线性型二次型与方阵相合",
+        "name": "双线性型、二次型与方阵相合",
+        "level": 1
+      },
+      {
+        "id": "section-30",
+        "name": "8.1",
+        "level": 2
+      },
+      {
+        "id": "section-31",
+        "name": "8.2",
+        "level": 2
+      },
+      {
+        "id": "section-32",
+        "name": "8.3",
+        "level": 2
+      },
+      {
+        "id": "section-33",
+        "name": "8.4",
+        "level": 2
+      },
+      {
+        "id": "section-34",
+        "name": "8.6",
+        "level": 2
+      },
+      {
+        "id": "欧式空间与酉空间",
+        "name": "欧式空间与酉空间",
+        "level": 1
+      },
+      {
+        "id": "section-35",
+        "name": "9.1",
+        "level": 2
+      },
+      {
+        "id": "section-36",
+        "name": "9.2",
+        "level": 2
+      },
+      {
+        "id": "section-37",
+        "name": "9.3",
+        "level": 2
+      },
+      {
+        "id": "section-38",
+        "name": "9.4",
+        "level": 2
+      },
+      {
+        "id": "例-1",
+        "name": "9.6　例 1",
+        "level": 2
+      },
+      {
+        "id": "例-2",
+        "name": "例 2",
+        "level": 2
+      },
+      {
+        "id": "例-3",
+        "name": "例 3",
+        "level": 2
+      },
+      {
+        "id": "例-4",
+        "name": "例 4",
+        "level": 2
+      },
+      {
+        "id": "例-5",
+        "name": "例 5",
+        "level": 2
+      },
+      {
+        "id": "例-6",
+        "name": "例 6",
+        "level": 2
+      },
+      {
+        "id": "image例-7",
+        "name": "例 7",
+        "level": 2
+      },
+      {
+        "id": "section-39",
+        "name": "9.7",
+        "level": 2
+      },
+      {
+        "id": "section-40",
+        "name": "9.8",
+        "level": 2
+      },
+      {
+        "id": "正交几何与辛几何",
+        "name": "正交几何与辛几何",
+        "level": 1
+      },
+      {
+        "id": "section-41",
+        "name": "10.1",
+        "level": 2
+      }
+    ],
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "images": [
+      {
+        "url": "files/383149d1e7df6e13e6d048a2dd8985bc040e2b427221e8006b96b4ed78f1c378.png",
+        "sha256": "383149d1e7df6e13e6d048a2dd8985bc040e2b427221e8006b96b4ed78f1c378",
+        "bytes": 1375,
+        "width": 105,
+        "height": 40
+      },
+      {
+        "url": "files/b329920d0d81e0a330b37524eda66099a3950ef5ef0fd72ecb8997ae5a221119.png",
+        "sha256": "b329920d0d81e0a330b37524eda66099a3950ef5ef0fd72ecb8997ae5a221119",
+        "bytes": 2938,
+        "width": 66,
+        "height": 91
+      }
+    ]
   }
 }

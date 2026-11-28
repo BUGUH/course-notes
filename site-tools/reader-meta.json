@@ -870,7 +870,64 @@
         "page": 14,
         "level": 1
       }
-    ]
+    ],
+    "chapter_aliases": [
+      {
+        "slug": "89b177743fb74d45b1e7-s6d24d46e9ecf",
+        "name": "1. 多项式",
+        "page": 1,
+        "target_id": "多项式"
+      },
+      {
+        "slug": "89b177743fb74d45b1e7-s80550a11ccf3",
+        "name": "2. 行列式",
+        "page": 2,
+        "target_id": "行列式"
+      },
+      {
+        "slug": "89b177743fb74d45b1e7-s16f34174814d",
+        "name": "3. 线性方程组",
+        "page": 3,
+        "target_id": "线性方程组"
+      },
+      {
+        "slug": "89b177743fb74d45b1e7-se31fdfa09ee4",
+        "name": "4. 矩阵的运算",
+        "page": 4,
+        "target_id": "矩阵的运算"
+      },
+      {
+        "slug": "89b177743fb74d45b1e7-sb72131a7daa8",
+        "name": "线性（向量）空间",
+        "page": 5,
+        "target_id": "线性向量空间"
+      },
+      {
+        "slug": "89b177743fb74d45b1e7-s243b90bd0284",
+        "name": "线性变换",
+        "page": 6,
+        "target_id": "线性变换"
+      },
+      {
+        "slug": "89b177743fb74d45b1e7-s041c4f79b58e",
+        "name": "相似标准型与空间分解",
+        "page": 8,
+        "target_id": "相似标准型与空间分解"
+      },
+      {
+        "slug": "89b177743fb74d45b1e7-s0a6e22d1b67c",
+        "name": "双线性型、二次型与方阵相合",
+        "page": 12,
+        "target_id": "双线性型二次型与方阵相合"
+      },
+      {
+        "slug": "89b177743fb74d45b1e7-s807b151fd3ec",
+        "name": "欧式空间与酉空间",
+        "page": 14,
+        "target_id": "欧式空间与酉空间"
+      }
+    ],
+    "chapter_alias_page_anchors_in_body": true
   },
   "3dbf400f974d7988744d": {
     "ratio": 0.70708,

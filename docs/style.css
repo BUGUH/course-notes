@@ -118,3 +118,5 @@ h1 {
 .prose .source-summary-array>mtr>mtd{padding:0;text-align:left}
 .prose .source-summary-array>mtr>mtd:not(:last-child){padding-right:2em}
 .prose .source-summary-array>mtr:not(:last-child)>mtd{padding-bottom:.73em}
+.prose img.source-algebra-simmark{display:inline-block;width:2.3em;height:auto;max-width:none;vertical-align:middle;margin-right:.15em}
+.prose img.source-algebra-querymark{display:inline-block;width:1.4em;height:auto;max-width:none;vertical-align:middle;margin-right:.15em}
