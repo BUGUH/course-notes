@@ -17,7 +17,7 @@ function highlight(id) {
 }
 const doc = document.querySelector('.facsimile');
 if (!doc) {
-  const headings = [...document.querySelectorAll('.prose :is(h2,h3,h4,h5,h6)[id], .prose section[id], #downloads')];
+  const headings = tocLinks.map(a => document.getElementById(decodeURIComponent(a.hash.slice(1)))).filter(Boolean);
   function updateHeading() {
     const requested = headings.find(h => h.id === requestedHeading);
     if (requested) {
