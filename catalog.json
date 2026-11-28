@@ -883,7 +883,59 @@
       "corrected": true,
       "typeset_source_sha256": "afa22514352c06a4522bcbaf2ca16345d0057278b47b6b36009465d1ed122a84",
       "asset_name": "5920f352c3302bfb07c376ea007c29cf6656231cabc1af1d910b0d6a9065092a.pdf",
-      "reviewed": true
+      "reviewed": true,
+      "web_reading": "files/5acb42a039be4b6801db1a67aaae2cbe41ab850464cfe94a1d6eb805bbaad4ab.html",
+      "web_images": [
+        {
+          "url": "files/c5e042e29db81238804bb57768c3421884b9ea037b1ed8db0d9ea4d4e4f88c1f.png",
+          "sha256": "c5e042e29db81238804bb57768c3421884b9ea037b1ed8db0d9ea4d4e4f88c1f",
+          "bytes": 2722,
+          "width": 209,
+          "height": 111
+        },
+        {
+          "url": "files/ab8b92a8a5074b8082ba261e8278018eb627ac13d46a723bb265cef016d598d1.png",
+          "sha256": "ab8b92a8a5074b8082ba261e8278018eb627ac13d46a723bb265cef016d598d1",
+          "bytes": 7248,
+          "width": 229,
+          "height": 113
+        },
+        {
+          "url": "files/b463221cb3a0d85cef617def3df9ecd0e53cc2bfe7964197240c8e0be3349ffb.png",
+          "sha256": "b463221cb3a0d85cef617def3df9ecd0e53cc2bfe7964197240c8e0be3349ffb",
+          "bytes": 1872,
+          "width": 48,
+          "height": 64
+        },
+        {
+          "url": "files/4b0424380e084f92ec37be83f96c90b554fe0cb5cbf5795e82380a7b6549c3f1.png",
+          "sha256": "4b0424380e084f92ec37be83f96c90b554fe0cb5cbf5795e82380a7b6549c3f1",
+          "bytes": 3033,
+          "width": 83,
+          "height": 155
+        },
+        {
+          "url": "files/9e5550967d561c2930f8b610323f639563e993273823311c11b8f0a1854f45e7.png",
+          "sha256": "9e5550967d561c2930f8b610323f639563e993273823311c11b8f0a1854f45e7",
+          "bytes": 7060,
+          "width": 588,
+          "height": 149
+        },
+        {
+          "url": "files/fcb18bda99c64b43dd39caa0a03994b14a92ea5eb821a97b73f89c5fee3482f4.png",
+          "sha256": "fcb18bda99c64b43dd39caa0a03994b14a92ea5eb821a97b73f89c5fee3482f4",
+          "bytes": 9575,
+          "width": 228,
+          "height": 184
+        },
+        {
+          "url": "files/3d523166859716decb2aa8f8856fb102501625627380d34f5db5c32d5a46324a.png",
+          "sha256": "3d523166859716decb2aa8f8856fb102501625627380d34f5db5c32d5a46324a",
+          "bytes": 8665,
+          "width": 284,
+          "height": 174
+        }
+      ]
     },
     {
       "id": "c419e783292568aed9e6",
@@ -1141,8 +1193,8 @@
       }
     },
     {
-      "name": "notes-5c9917c4edac4eec.zip",
-      "sha": "5c9917c4edac4eec49ce271b0da241f1d2a6bdd56144f50ff74479766acc2dff",
+      "name": "notes-94c9b16bf2e39c79.zip",
+      "sha": "94c9b16bf2e39c79ada598dff77b77dd0e7df73c6adb2369c3656b22fda8bb55",
       "members": {
         "3d01f795c8df9ca744eabe8440ebfb335c60c23ddc57fe2721314ec36089f848.html": "3d01f795c8df9ca744eabe8440ebfb335c60c23ddc57fe2721314ec36089f848",
         "b7c1dc35788348a9395e2ba787406b9bf41f2cc1efe5815a3616754d51f39af0.html": "b7c1dc35788348a9395e2ba787406b9bf41f2cc1efe5815a3616754d51f39af0",
@@ -1165,6 +1217,14 @@
         "ed418deba31209dce9d7a80539d1fde12a3dc2e1382dd53cfb1960803bbfc0c2.png": "ed418deba31209dce9d7a80539d1fde12a3dc2e1382dd53cfb1960803bbfc0c2",
         "eaf52cc6a6f4c4350795e63199d585371ec7a9dc0781bf044b0b10b8645fb9c0.png": "eaf52cc6a6f4c4350795e63199d585371ec7a9dc0781bf044b0b10b8645fb9c0",
         "777e58dd295287c6aea1f61fcd1c49fead5949fc690bf6d9f20a22aa201971a1.html": "777e58dd295287c6aea1f61fcd1c49fead5949fc690bf6d9f20a22aa201971a1",
+        "5acb42a039be4b6801db1a67aaae2cbe41ab850464cfe94a1d6eb805bbaad4ab.html": "5acb42a039be4b6801db1a67aaae2cbe41ab850464cfe94a1d6eb805bbaad4ab",
+        "c5e042e29db81238804bb57768c3421884b9ea037b1ed8db0d9ea4d4e4f88c1f.png": "c5e042e29db81238804bb57768c3421884b9ea037b1ed8db0d9ea4d4e4f88c1f",
+        "ab8b92a8a5074b8082ba261e8278018eb627ac13d46a723bb265cef016d598d1.png": "ab8b92a8a5074b8082ba261e8278018eb627ac13d46a723bb265cef016d598d1",
+        "b463221cb3a0d85cef617def3df9ecd0e53cc2bfe7964197240c8e0be3349ffb.png": "b463221cb3a0d85cef617def3df9ecd0e53cc2bfe7964197240c8e0be3349ffb",
+        "4b0424380e084f92ec37be83f96c90b554fe0cb5cbf5795e82380a7b6549c3f1.png": "4b0424380e084f92ec37be83f96c90b554fe0cb5cbf5795e82380a7b6549c3f1",
+        "9e5550967d561c2930f8b610323f639563e993273823311c11b8f0a1854f45e7.png": "9e5550967d561c2930f8b610323f639563e993273823311c11b8f0a1854f45e7",
+        "fcb18bda99c64b43dd39caa0a03994b14a92ea5eb821a97b73f89c5fee3482f4.png": "fcb18bda99c64b43dd39caa0a03994b14a92ea5eb821a97b73f89c5fee3482f4",
+        "3d523166859716decb2aa8f8856fb102501625627380d34f5db5c32d5a46324a.png": "3d523166859716decb2aa8f8856fb102501625627380d34f5db5c32d5a46324a",
         "db82ed2ba0f3a092184fb7dccb4a00a02af17c2ae816e1c0313951b273942d50.html": "db82ed2ba0f3a092184fb7dccb4a00a02af17c2ae816e1c0313951b273942d50",
         "23a8f927fbe8c2125618888531e3034e4f4e22cd22438eedd7f834081d922144.html": "23a8f927fbe8c2125618888531e3034e4f4e22cd22438eedd7f834081d922144",
         "e60adeaeb10e783dfa89e26e43690a98923db8f7b6530ac16d4b680a0d281636.png": "e60adeaeb10e783dfa89e26e43690a98923db8f7b6530ac16d4b680a0d281636",

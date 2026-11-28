@@ -76,3 +76,14 @@ h1 {
 .prose [style="color: rgb(8,135,214)"]{color:var(--pen-bright-blue)!important}
 .prose [style="color: rgb(211,42,50)"]{color:var(--pen-red)!important}
 .prose [style="background-color: rgb(255,229.5,204)"],.prose [style="background-color: rgb(216.75,255,216.75)"]{color:#172333}
+:root{--pen-flow-bright:#0087ff;--pen-flow-deep:#0056a4;--pen-flow-green:#007700}
+:root[data-theme=dark]{--pen-flow-bright:#93ceff;--pen-flow-deep:#84bff7;--pen-flow-green:#99da99}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--pen-flow-bright:#93ceff;--pen-flow-deep:#84bff7;--pen-flow-green:#99da99}}
+.prose [style="color: rgb(0,135,255)"]{color:var(--pen-flow-bright)!important}
+.prose [style="color: rgb(0,86,164)"]{color:var(--pen-flow-deep)!important}
+.prose [style="color: rgb(0,119,0)"]{color:var(--pen-flow-green)!important}
+.prose .source-flow-highlight{color:#172333}
+.prose math .source-math-highlight{color:#0056a4}
+/* Native MathML needs the accent's box to span its base, not only its glyph advance. */
+.prose munder > mo[accent="true"]{width:100%}
+.prose menclose[notation="box"]{border:1px solid currentColor;padding:.25em .35em}
