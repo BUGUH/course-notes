@@ -267,6 +267,11 @@ def make(docs,catalog,previews):
                 import hashlib
                 raw=(docs/r["web_reading"]).read_bytes()
                 if hashlib.sha256(raw).hexdigest()!=fragment["digest"]:raise ValueError("Web edition digest mismatch")
+                if fragment.get("images",[])!=r.get("web_images",[]):raise ValueError("Web figure coverage mismatch")
+                for image in r.get("web_images",[]):
+                    payload=(docs/image["url"]).read_bytes()
+                    if len(payload)!=image["bytes"] or hashlib.sha256(payload).hexdigest()!=image["sha256"]:
+                        raise ValueError("Web figure differs from approved source")
                 fragment=dict(fragment,html=raw.decode("utf-8"))
             else:fragment=None
             chapters=book_sections(r,fragment,meta)

@@ -66,3 +66,5 @@ h1 {
 .prose [style="color: rgb(29,108,163)"]{color:var(--source-blue)!important}.prose [style="color: rgb(151,54,49)"]{color:var(--source-note)!important}
 
 @media(max-width:850px){.toc{border-bottom:0;padding-bottom:0}.toc summary{list-style-position:inside;min-height:44px;background:var(--paper);border:1px solid var(--line);border-radius:.7rem;padding:.6rem .75rem}.toc details[open] nav{margin-top:.5rem}}
+
+.prose img.reviewed-figure{display:block;margin:1.25rem auto;max-width:100%;height:auto}
