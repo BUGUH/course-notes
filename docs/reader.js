@@ -1,8 +1,10 @@
 const toc = document.querySelector('.toc details');
 if (toc && matchMedia('(max-width:850px)').matches) toc.open = false;
 const tocLinks = [...document.querySelectorAll('.toc a')];
+let requestedHeading = null;
 for (const a of tocLinks) a.addEventListener('click', () => {
-  highlight(decodeURIComponent(a.hash.slice(1)));
+  requestedHeading = decodeURIComponent(a.hash.slice(1));
+  highlight(requestedHeading);
   if (!toc || !matchMedia('(max-width:850px)').matches) return;
   toc.open = false;
   requestAnimationFrame(() => document.getElementById(decodeURIComponent(a.hash.slice(1)))?.scrollIntoView({block:'start'}));
@@ -16,10 +18,33 @@ function highlight(id) {
 const doc = document.querySelector('.facsimile');
 if (!doc) {
   const headings = [...document.querySelectorAll('.prose :is(h2,h3,h4,h5,h6)[id], .prose section[id], #downloads')];
-  const watch = new IntersectionObserver(entries => {
-    for (const entry of entries) if (entry.isIntersecting) highlight(entry.target.id);
-  },{rootMargin:'0px 0px -70% 0px'});
-  headings.forEach(h => watch.observe(h));
+  function updateHeading() {
+    const requested = headings.find(h => h.id === requestedHeading);
+    if (requested) {
+      const box = requested.getBoundingClientRect();
+      // Near the document end, the clicked heading cannot always reach the top.
+      if (box.bottom > 0 && box.top < innerHeight) {highlight(requested.id);return;}
+    }
+    requestedHeading = null;
+    const line = Math.min(270,innerHeight * .3);
+    const current = headings.filter(h => h.getBoundingClientRect().top <= line).at(-1) || headings[0];
+    if (current) highlight(current.id);
+  }
+  let queued = false;
+  function scheduleHeading() {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(() => {queued=false;updateHeading();});
+  }
+  function readHash() {
+    const id = decodeURIComponent(location.hash.slice(1));
+    requestedHeading = tocLinks.some(a => decodeURIComponent(a.hash.slice(1)) === id) ? id : null;
+    scheduleHeading();
+  }
+  addEventListener('scroll',scheduleHeading,{passive:true});
+  addEventListener('resize',scheduleHeading,{passive:true});
+  addEventListener('hashchange',readHash);
+  readHash();
 } else {
   showOriginal(doc).catch(() => {
     const status = document.getElementById('reader-status');
