@@ -16,6 +16,17 @@ function highlight(id) {
   }
 }
 const doc = document.querySelector('.facsimile');
+for (const figure of document.querySelectorAll('.source-pdf-figure')) {
+  const observer = new IntersectionObserver(entries => {
+    if (!entries.some(entry => entry.isIntersecting)) return;
+    observer.disconnect();
+    showPdfFigure(figure).catch(() => {
+      figure.dataset.rendered = 'error';
+      figure.querySelector('.source-figure-status').textContent = '原图暂时未能显示，可打开PDF查看。';
+    });
+  }, {rootMargin:'80% 0px'});
+  observer.observe(figure);
+}
 if (!doc) {
   const headings = tocLinks.map(a => document.getElementById(decodeURIComponent(a.hash.slice(1)))).filter(Boolean);
   function updateHeading() {
@@ -140,4 +151,44 @@ async function showOriginal(host) {
     }
   },{rootMargin:'0px 0px -65% 0px'});
   for(const el of pages){nearby.observe(el);current.observe(el);}
+}
+
+const figureDocuments = new Map();
+async function figureDocument(uri, digest) {
+  const url = new URL(uri, location.href);
+  if (url.origin !== location.origin || !/\/(?:previews\/[0-9a-f]{20}|files\/[0-9a-f]{64})\.pdf$/.test(url.pathname) || !/^[0-9a-f]{64}$/.test(digest)) throw Error('Invalid original figure document');
+  const key = url.href + ':' + digest;
+  if (!figureDocuments.has(key)) figureDocuments.set(key, (async () => {
+    const response = await fetch(url);
+    if (!response.ok) throw Error('Original figure document unavailable');
+    const bytes = await response.arrayBuffer();
+    const hash = [...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(n => n.toString(16).padStart(2,'0')).join('');
+    if (hash !== digest) throw Error('Original figure document changed');
+    const pdfjs = await import('./pdfjs/build/pdf.min.mjs');
+    pdfjs.GlobalWorkerOptions.workerSrc = new URL('./pdfjs/build/pdf.worker.min.mjs',import.meta.url).href;
+    const base = new URL('./pdfjs/',import.meta.url);
+    return pdfjs.getDocument({data:new Uint8Array(bytes),
+      cMapUrl:new URL('cmaps/',base).href,cMapPacked:true,
+      standardFontDataUrl:new URL('standard_fonts/',base).href,
+      wasmUrl:new URL('wasm/',base).href,iccUrl:new URL('iccs/',base).href,
+      isEvalSupported:false,enableXfa:false}).promise;
+  })());
+  return figureDocuments.get(key);
+}
+
+async function showPdfFigure(host) {
+  const canvas = host.querySelector('canvas');
+  const pageNumber = Number(host.dataset.pdfPage),count = Number(host.dataset.pdfPages);
+  const crop = host.dataset.pdfCrop.split(',').map(Number);
+  if (!Number.isInteger(pageNumber) || pageNumber<1 || pageNumber>count || crop.length!==4 || crop.some(n=>!Number.isFinite(n)) || canvas.width<1 || canvas.width>4096 || canvas.height<1 || canvas.height>4096) throw Error('Invalid original figure bounds');
+  const pdf = await figureDocument(host.dataset.pdf,host.dataset.pdfSha256);
+  if (pdf.numPages!==count) throw Error('Original figure page count changed');
+  const page = await pdf.getPage(pageNumber),normal = page.getViewport({scale:1});
+  const [x0,y0,x1,y1] = crop;
+  if (normal.rotation!==0 || x0<0 || y0<0 || x1<=x0 || y1<=y0 || x1>normal.width || y1>normal.height || Math.abs((x1-x0)/(y1-y0)-canvas.width/canvas.height)>.0001) throw Error('Original figure crop is outside its source page');
+  const scale=canvas.width/(x1-x0),viewport=page.getViewport({scale});
+  await page.render({canvas,canvasContext:canvas.getContext('2d',{alpha:false}),viewport,
+    transform:[1,0,0,1,-x0*scale,-y0*scale]}).promise;
+  host.dataset.rendered='true';
+  host.querySelector('.source-figure-status').hidden=true;
 }

@@ -1,0 +1,40 @@
+"""Source-bound figure views that reuse a document's existing PDF payload."""
+from html import escape
+import math
+import re
+
+
+def validate(figures,row):
+    assert len({f['key'] for f in figures})==len(figures)
+    for f in figures:
+        assert re.fullmatch(r'[a-z][a-z0-9-]{0,39}',f['key'])
+        assert f['pdf_url']==row['url'] and f['pdf_sha256']==row['sha256']
+        assert f['source_sha256']==row['typeset_source_sha256']
+        assert re.fullmatch(r'(?:previews/[0-9a-f]{20}|files/[0-9a-f]{64})\.pdf',f['pdf_url'])
+        assert type(f['page']) is int and 1<=f['page']<=row['pages']==f['pdf_pages']
+        assert all(type(v) is int and 1<=v<=4096 for v in (f['width'],f['height']))
+        assert f['width']*f['height']<=16_000_000
+        assert len(f['crop'])==4 and len(f['page_size'])==2
+        assert all(type(v) in (int,float) and math.isfinite(v) for v in f['crop']+f['page_size'])
+        x0,y0,x1,y1=f['crop'];w,h=f['page_size']
+        assert 0<=x0<x1<=w and 0<=y0<y1<=h
+        assert abs((x1-x0)/(y1-y0)-f['width']/f['height'])<.0001
+        assert re.fullmatch(r'[0-9a-f]{64}',f['source_image_sha256'])
+
+
+def figure_html(f):
+    number=lambda v:format(v,'.14g')
+    crop=','.join(map(number,f['crop']))
+    uri='../'+f['pdf_url'];page=str(f['page'])
+    return (f'<span class="source-pdf-figure" data-figure="{escape(f["key"],quote=True)}" '
+        f'data-pdf="{escape(uri,quote=True)}" data-pdf-sha256="{f["pdf_sha256"]}" '
+        f'data-pdf-pages="{f["pdf_pages"]}" data-pdf-page="{page}" data-pdf-crop="{crop}">'
+        f'<canvas width="{f["width"]}" height="{f["height"]}" role="img" aria-label="原图">原图可在PDF中查看。</canvas>'
+        '<span class="source-figure-caption"><span class="source-figure-status" role="status">正在载入原图。</span> '
+        f'<a href="{escape(uri,quote=True)}#page={page}">打开原图所在PDF页</a></span></span>')
+
+
+def verify_fragment(html,figures,row):
+    validate(figures,row)
+    assert html.count('class="source-pdf-figure"')==len(figures)
+    for f in figures:assert html.count(figure_html(f))==1

@@ -280,6 +280,9 @@ def make(docs,catalog,previews):
                     payload=(docs/image["url"]).read_bytes()
                     if len(payload)!=image["bytes"] or hashlib.sha256(payload).hexdigest()!=image["sha256"]:
                         raise ValueError("Web figure differs from approved source")
+                if fragment.get('pdf_figures',[])!=r.get('web_pdf_figures',[]):raise ValueError('Source-PDF figure coverage mismatch')
+                from pdf_figures import verify_fragment
+                verify_fragment(raw.decode('utf-8'),fragment.get('pdf_figures',[]),r)
                 fragment=dict(fragment,html=raw.decode("utf-8"))
             else:fragment=None
             chapters=book_sections(r,fragment,meta)

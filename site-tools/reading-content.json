@@ -1970,5 +1970,90 @@
         "height": 91
       }
     ]
+  },
+  "46be1b99329cd2964bc4": {
+    "source_sha256": "4ba14eb85acfeba8755c14f0d4a2e3ce041d9ce2b1ff1587699b02c632933f97",
+    "digest": "550ecded8a29fdb1f895be4bb918e2a74861cf31103e75328723475f48fece75",
+    "headings": [
+      {
+        "id": "section",
+        "name": "6.21",
+        "level": 1
+      },
+      {
+        "id": "q1",
+        "name": "Q1",
+        "level": 2
+      },
+      {
+        "id": "q2",
+        "name": "Q2",
+        "level": 2
+      },
+      {
+        "id": "q3",
+        "name": "Q3",
+        "level": 2
+      },
+      {
+        "id": "q4",
+        "name": "Q4",
+        "level": 2
+      },
+      {
+        "id": "q5",
+        "name": "Q5",
+        "level": 2
+      },
+      {
+        "id": "tensor",
+        "name": "Tensor",
+        "level": 1
+      }
+    ],
+    "page_anchors": [
+      1,
+      2
+    ],
+    "pdf_figures": [
+      {
+        "key": "board",
+        "source_member": "46be1b99329cd2964bc4-board.pdf",
+        "source_sha256": "4ba14eb85acfeba8755c14f0d4a2e3ce041d9ce2b1ff1587699b02c632933f97",
+        "source_figure_pdf_sha256": "18a8e6552dda36efafc1416933c4cba77411614d1015be4817af966d1ac85caa",
+        "source_figure_pdf_bytes": 561946,
+        "source_image_sha256": "891f2a8dd7fcec4b2ac943c23b26a85365af128ded6bd35d8121f7721edae36c",
+        "source_image_bytes": 561065,
+        "source_image_format": "jpx",
+        "pdf_url": "previews/46be1b99329cd2964bc4.pdf",
+        "pdf_sha256": "ec563cef9856d3dfd09332ed0c716de1b85e745ca191ba4ab0b97ad5522c1f4a",
+        "pdf_pages": 2,
+        "page": 2,
+        "crop": [
+          309.5404357910156,
+          469.91461181640625,
+          535.745849609375,
+          667.1285400390625
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 1264,
+        "height": 1102,
+        "source_image_bytes_unchanged": true,
+        "additional_published_image_bytes": 0,
+        "source_photo_and_pdf_crop_visually_checked": true
+      }
+    ],
+    "images": [
+      {
+        "url": "files/6b194297050c40108e2ea853fe6cb1a5dffd9d184d01f9c5145a12c4290d27f0.png",
+        "sha256": "6b194297050c40108e2ea853fe6cb1a5dffd9d184d01f9c5145a12c4290d27f0",
+        "bytes": 6855,
+        "width": 70,
+        "height": 77
+      }
+    ]
   }
 }
