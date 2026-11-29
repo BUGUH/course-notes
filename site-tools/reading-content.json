@@ -2228,49 +2228,6 @@
       18
     ]
   },
-  "ad5e0b081611e67967c4": {
-    "source_sha256": "a8f74e59ccc3f27b2bfb55b8effbb31c994bb6630635fbdac89d16fc16e3da78",
-    "digest": "e75ca6f8dd8987d5eac162d8ea97811d5b502d62dbc98ac293b516e146f99873",
-    "headings": [
-      {
-        "id": "section",
-        "name": "2.4",
-        "level": 1
-      },
-      {
-        "id": "section-1",
-        "name": "2.5*",
-        "level": 1
-      },
-      {
-        "id": "section-2",
-        "name": "3.",
-        "level": 1
-      },
-      {
-        "id": "section-3",
-        "name": "4.",
-        "level": 1
-      },
-      {
-        "id": "section-4",
-        "name": "5.",
-        "level": 1
-      },
-      {
-        "id": "section-5",
-        "name": "6.",
-        "level": 1
-      }
-    ],
-    "page_anchors": [
-      1,
-      2,
-      3,
-      4
-    ],
-    "source_ruled_tables": 2
-  },
   "650784d13add39fe1603": {
     "source_sha256": "6aa86cdcc94f3ffb9eeeb717248d988091081a0eec582ebd763cf72fc454832b",
     "digest": "3cd07508be9650c45d5ec3c87d6783e2e755b98dde9d60f646bd9e23878e5840",
