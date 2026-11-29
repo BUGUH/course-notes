@@ -386,3 +386,5 @@ h1 {
 .prose .source-hw7-empty-template mtd{border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:.2rem .45rem}
 .prose .source-hw7-empty-template mtr:first-child>mtd{border-top:1px solid var(--ink)}
 .prose .source-hw7-empty-template mtd:first-child{border-left:1px solid var(--ink)}
+.prose .source-hw5-timing-template mtr>mtd:first-child{border-right:1px solid var(--ink)}
+.prose .source-hw5-timing-template mtr:first-child>mtd{border-bottom:1px solid var(--ink)}
