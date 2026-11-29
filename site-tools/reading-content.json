@@ -3009,6 +3009,228 @@
       8
     ]
   },
+  "e3d692abbe829de92939": {
+    "source_sha256": "fc5f4724e469a3a0194925229d8949af6b6721cb82697b6fcc2e9c51cce51556",
+    "digest": "9c4356419c80cf9bad760c529c83a82907c900b2f00c490828ec12805fa0d71f",
+    "headings": [
+      {
+        "id": "section",
+        "name": "1.",
+        "level": 1
+      },
+      {
+        "id": "section-1",
+        "name": "2.",
+        "level": 1
+      },
+      {
+        "id": "section-2",
+        "name": "3.",
+        "level": 1
+      },
+      {
+        "id": "section-3",
+        "name": "4.",
+        "level": 1
+      },
+      {
+        "id": "section-4",
+        "name": "5.",
+        "level": 1
+      },
+      {
+        "id": "section-5",
+        "name": "6.",
+        "level": 1
+      },
+      {
+        "id": "section-6",
+        "name": "7.",
+        "level": 1
+      },
+      {
+        "id": "section-7",
+        "name": "8.",
+        "level": 1
+      },
+      {
+        "id": "section-8",
+        "name": "9.",
+        "level": 1
+      }
+    ],
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "pdf_figures": [
+      {
+        "key": "embedded-ae0c37fbe2fb",
+        "kind": "embedded_image",
+        "pdf_url": "previews/e3d692abbe829de92939.pdf",
+        "pdf_sha256": "54233e992fac05156fb539193b2b25828e2f310217d6d0b91fb316fb78f7607c",
+        "pdf_pages": 11,
+        "page": 3,
+        "crop": [
+          312.43408203125,
+          540.3577270507812,
+          544.2525634765625,
+          720.1758422851562
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 584,
+        "height": 453,
+        "source_sha256": "fc5f4724e469a3a0194925229d8949af6b6721cb82697b6fcc2e9c51cce51556",
+        "source_image_sha256": "ae0c37fbe2fbe796328313346efb38e85078dd570b4d4a4088c8f8a81e525320",
+        "source_image_rgb_sha256": "ff4b0f58287ecf016b90e20ca536e29b42c5548e07953203d6b7a088f4d7c333",
+        "source_member": "e3d692abbe829de92939-fig1.png",
+        "original_url": "files/ae0c37fbe2fbe796328313346efb38e85078dd570b4d4a4088c8f8a81e525320.png",
+        "original_class": "source-homework-complete-figure",
+        "original_image_bytes": 122398,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图"
+      },
+      {
+        "key": "embedded-9f7bbd05eff0",
+        "kind": "embedded_image",
+        "pdf_url": "previews/e3d692abbe829de92939.pdf",
+        "pdf_sha256": "54233e992fac05156fb539193b2b25828e2f310217d6d0b91fb316fb78f7607c",
+        "pdf_pages": 11,
+        "page": 4,
+        "crop": [
+          51.02362060546875,
+          417.5484924316406,
+          312.4346923828125,
+          625.1396484375
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 578,
+        "height": 459,
+        "source_sha256": "fc5f4724e469a3a0194925229d8949af6b6721cb82697b6fcc2e9c51cce51556",
+        "source_image_sha256": "9f7bbd05eff01a03c6f21d42707b6710b59353abe4df133000f823bb83230460",
+        "source_image_rgb_sha256": "407c2838ea2ff9989c3c57f795b80125b5ad81c73eefa3c54389d5a6e56d513a",
+        "source_member": "e3d692abbe829de92939-fig2.jpg",
+        "original_url": "files/9f7bbd05eff01a03c6f21d42707b6710b59353abe4df133000f823bb83230460.jpg",
+        "original_class": "source-homework-complete-figure",
+        "original_image_bytes": 92793,
+        "additional_published_image_bytes": 0,
+        "encoded_image_offset": 129653,
+        "encoded_image_bytes": 92793,
+        "encoded_image_mime": "image/jpeg",
+        "zoomable": true,
+        "original_title": "原图"
+      },
+      {
+        "key": "embedded-bdac9ace16ec",
+        "kind": "embedded_image",
+        "pdf_url": "previews/e3d692abbe829de92939.pdf",
+        "pdf_sha256": "54233e992fac05156fb539193b2b25828e2f310217d6d0b91fb316fb78f7607c",
+        "pdf_pages": 11,
+        "page": 5,
+        "crop": [
+          51.02362060546875,
+          363.31658935546875,
+          317.3642883300781,
+          561.4592895507812
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 578,
+        "height": 430,
+        "source_sha256": "fc5f4724e469a3a0194925229d8949af6b6721cb82697b6fcc2e9c51cce51556",
+        "source_image_sha256": "bdac9ace16ecab1e183b983404eac56648720e42a4be875542b57892afb28bf5",
+        "source_image_rgb_sha256": "fda3796897f9cd64732d460464fdf3170d4e318d8637a264c3abfb05958241b8",
+        "source_member": "e3d692abbe829de92939-fig3.png",
+        "original_url": "files/bdac9ace16ecab1e183b983404eac56648720e42a4be875542b57892afb28bf5.png",
+        "original_class": "source-homework-complete-figure",
+        "original_image_bytes": 189788,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图"
+      },
+      {
+        "key": "embedded-6f92cf7c432f",
+        "kind": "embedded_image",
+        "pdf_url": "previews/e3d692abbe829de92939.pdf",
+        "pdf_sha256": "54233e992fac05156fb539193b2b25828e2f310217d6d0b91fb316fb78f7607c",
+        "pdf_pages": 11,
+        "page": 6,
+        "crop": [
+          51.02362060546875,
+          320.05804443359375,
+          317.3642578125,
+          517.533203125
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 584,
+        "height": 433,
+        "source_sha256": "fc5f4724e469a3a0194925229d8949af6b6721cb82697b6fcc2e9c51cce51556",
+        "source_image_sha256": "6f92cf7c432fef2cb6f9007e1ddf2f0100354765e0d60673b893ce7bcd89f492",
+        "source_image_rgb_sha256": "3b07fc75ad42e884879c262fc7e96aae687cd0a4f7a2ab3452b2bffa60586e0a",
+        "source_member": "e3d692abbe829de92939-fig4.png",
+        "original_url": "files/6f92cf7c432fef2cb6f9007e1ddf2f0100354765e0d60673b893ce7bcd89f492.png",
+        "original_class": "source-homework-complete-figure",
+        "original_image_bytes": 104482,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图"
+      },
+      {
+        "key": "embedded-51a875c1364f",
+        "kind": "embedded_image",
+        "pdf_url": "previews/e3d692abbe829de92939.pdf",
+        "pdf_sha256": "54233e992fac05156fb539193b2b25828e2f310217d6d0b91fb316fb78f7607c",
+        "pdf_pages": 11,
+        "page": 8,
+        "crop": [
+          169.39736938476562,
+          266.3831481933594,
+          425.87884521484375,
+          457.6079406738281
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 790,
+        "height": 589,
+        "source_sha256": "fc5f4724e469a3a0194925229d8949af6b6721cb82697b6fcc2e9c51cce51556",
+        "source_image_sha256": "51a875c1364f0ee8e7578b0451d7cc4b126804c87889657bd868045e1fb5f674",
+        "source_image_rgb_sha256": "f0168dc09bac4ee754761c2394bf1792deb655796a4fe3fdecac7154cdbb7208",
+        "source_member": "e3d692abbe829de92939-fig5.jpg",
+        "original_url": "files/51a875c1364f0ee8e7578b0451d7cc4b126804c87889657bd868045e1fb5f674.jpg",
+        "original_class": "source-homework-complete-figure",
+        "original_image_bytes": 93993,
+        "additional_published_image_bytes": 0,
+        "encoded_image_offset": 517734,
+        "encoded_image_bytes": 93993,
+        "encoded_image_mime": "image/jpeg",
+        "zoomable": true,
+        "original_title": "原图"
+      }
+    ]
+  },
   "f45e22a9a12d0128d551": {
     "source_sha256": "ea2ca028ba37b73b49b30dfc5d69a9487d794e1ba0ba2961cce20f5ce97f4093",
     "digest": "a390bc14e7560f37079652fed4531e6853a23ea6bd05a32d436867ec2008be23",

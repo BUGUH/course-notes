@@ -388,3 +388,11 @@ h1 {
 .prose .source-hw7-empty-template mtd:first-child{border-left:1px solid var(--ink)}
 .prose .source-hw5-timing-template mtr>mtd:first-child{border-right:1px solid var(--ink)}
 .prose .source-hw5-timing-template mtr:first-child>mtd{border-bottom:1px solid var(--ink)}
+.source-pdf-figure[data-figure="embedded-ae0c37fbe2fb"] canvas.source-homework-complete-figure{width:min(100%,360.96px)}
+.source-pdf-figure[data-figure="embedded-9f7bbd05eff0"] canvas.source-homework-complete-figure{width:min(100%,407.04px)}
+.source-pdf-figure[data-figure="embedded-bdac9ace16ec"] canvas.source-homework-complete-figure{width:min(100%,414.72px)}
+.source-pdf-figure[data-figure="embedded-6f92cf7c432f"] canvas.source-homework-complete-figure{width:min(100%,414.72px)}
+.source-pdf-figure[data-figure="embedded-51a875c1364f"] canvas.source-homework-complete-figure{width:min(100%,399.36px)}
+.prose .source-hw6-empty-template mtd{border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:.2rem .7rem}
+.prose .source-hw6-empty-template mtr:first-child>mtd{border-top:1px solid var(--ink)}
+.prose .source-hw6-empty-template mtd:first-child{border-left:1px solid var(--ink)}
