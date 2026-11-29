@@ -124,3 +124,26 @@ h1 {
 .prose .source-pdf-figure canvas{display:block;width:100%;height:auto;background:var(--soft)}
 .prose .source-figure-caption{display:block;font-size:.875rem;line-height:1.6;margin-top:.4rem;color:var(--muted)}
 .prose img.source-short-ellipse{display:inline-block;width:9mm;height:auto;max-width:none;vertical-align:middle}
+:root{--pen-midterm-blue:#226d9c}
+:root[data-theme=dark]{--pen-midterm-blue:#91c6ed}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--pen-midterm-blue:#91c6ed}}
+.prose [style="color: rgb(34,109,156)"]{color:var(--pen-midterm-blue)!important}
+.prose .source-midterm-highlight,.prose .source-midterm-math-highlight{color:#000}
+.prose .source-midterm-strike{text-decoration-thickness:.4pt}
+.prose .source-midterm-strike math{background-image:linear-gradient(to bottom,transparent calc(50% - .2pt),currentColor calc(50% - .2pt),currentColor calc(50% + .2pt),transparent calc(50% + .2pt))}
+.prose .source-midterm-table-wrap{max-width:100%;overflow-x:auto}
+.prose table.source-midterm-decomposition{display:table;width:48rem;max-width:none;min-width:48rem;border-top:1px solid currentColor}
+.prose .source-midterm-decomposition th,.prose .source-midterm-decomposition td{border-bottom:0;vertical-align:top;text-align:left}
+.prose .source-midterm-decomposition thead{border-bottom:1px solid currentColor}
+.prose .source-midterm-decomposition tbody tr:last-child{border-bottom:1px solid currentColor}
+.prose .source-midterm-decomposition :is(th,td):nth-child(1){width:13.924%}
+.prose .source-midterm-decomposition :is(th,td):nth-child(2){width:17.722%}
+.prose .source-midterm-decomposition :is(th,td):nth-child(3){width:46.835%}
+.prose .source-midterm-decomposition :is(th,td):nth-child(4){width:21.519%}
+.source-figure-zoom{margin-right:.5rem;border:1px solid var(--line);border-radius:.4rem;background:var(--paper);color:var(--teal);padding:.35rem .6rem;min-height:44px}
+.source-figure-dialog{padding:0;border:1px solid var(--line);border-radius:.7rem;width:min(96vw,76rem);max-width:96vw;max-height:94vh;background:var(--paper);color:var(--ink)}
+.source-figure-dialog::backdrop{background:#0009}
+.source-figure-dialog-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem .75rem;border-bottom:1px solid var(--line)}
+.source-figure-dialog-head button{padding:.4rem .8rem;min-height:44px;border:1px solid var(--line);border-radius:.4rem;background:var(--paper);color:var(--ink)}
+.source-figure-zoom-area{overflow:auto;max-height:80vh;max-width:100%;overscroll-behavior:contain}
+.source-figure-zoom-area canvas{display:block;max-width:none}

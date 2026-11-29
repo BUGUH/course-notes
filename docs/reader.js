@@ -17,6 +17,23 @@ function highlight(id) {
 }
 const doc = document.querySelector('.facsimile');
 for (const figure of document.querySelectorAll('.source-pdf-figure')) {
+  figure.querySelector('.source-figure-zoom')?.addEventListener('click',event=>{
+    if (figure.dataset.rendered!=='true') return;
+    const source=figure.querySelector('canvas'),dialog=document.createElement('dialog');
+    dialog.className='source-figure-dialog';dialog.setAttribute('aria-label',figure.dataset.figureTitle||'原图');
+    const header=document.createElement('div');header.className='source-figure-dialog-head';
+    const title=document.createElement('strong');title.textContent=figure.dataset.figureTitle||'原图';
+    const close=document.createElement('button');close.type='button';close.textContent='关闭';
+    close.addEventListener('click',()=>dialog.close());header.append(title,close);
+    const area=document.createElement('div');area.className='source-figure-zoom-area';
+    const image=document.createElement('canvas');image.width=source.width;image.height=source.height;
+    image.setAttribute('role','img');image.setAttribute('aria-label',title.textContent);
+    image.getContext('2d',{alpha:false}).drawImage(source,0,0);area.append(image);dialog.append(header,area);
+    const previousOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
+    const trigger=event.currentTarget;
+    dialog.addEventListener('close',()=>{document.body.style.overflow=previousOverflow;dialog.remove();trigger.focus({preventScroll:true});},{once:true});
+    document.body.append(dialog);dialog.showModal();close.focus();
+  });
   const observer = new IntersectionObserver(entries => {
     if (!entries.some(entry => entry.isIntersecting)) return;
     observer.disconnect();
@@ -187,8 +204,9 @@ async function showPdfFigure(host) {
   const [x0,y0,x1,y1] = crop;
   if (normal.rotation!==0 || x0<0 || y0<0 || x1<=x0 || y1<=y0 || x1>normal.width || y1>normal.height || Math.abs((x1-x0)/(y1-y0)-canvas.width/canvas.height)>.0001) throw Error('Original figure crop is outside its source page');
   const scale=canvas.width/(x1-x0),viewport=page.getViewport({scale});
-  await page.render({canvas,canvasContext:canvas.getContext('2d',{alpha:false}),viewport,
+  await page.render({canvas,canvasContext:canvas.getContext('2d',{alpha:false,willReadFrequently:true}),viewport,
     transform:[1,0,0,1,-x0*scale,-y0*scale]}).promise;
   host.dataset.rendered='true';
   host.querySelector('.source-figure-status').hidden=true;
+  const zoom=host.querySelector('.source-figure-zoom');if(zoom)zoom.disabled=false;
 }

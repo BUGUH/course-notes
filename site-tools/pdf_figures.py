@@ -19,19 +19,28 @@ def validate(figures,row):
         x0,y0,x1,y1=f['crop'];w,h=f['page_size']
         assert 0<=x0<x1<=w and 0<=y0<y1<=h
         assert abs((x1-x0)/(y1-y0)-f['width']/f['height'])<.0001
-        assert re.fullmatch(r'[0-9a-f]{64}',f['source_image_sha256'])
+        assert type(f.get('zoomable',False)) is bool
+        if f.get('kind','raster')=='raster':
+            assert re.fullmatch(r'[0-9a-f]{64}',f['source_image_sha256'])
+        else:
+            assert f['kind']=='vector_page'
+            assert re.fullmatch(r'[0-9a-f]{64}',f['source_tikz_sha256'])
+            assert re.fullmatch(r'[0-9a-f]{64}',f['source_pdf_page_content_sha256'])
+            assert f['source_graph_math_blocks']>=0 and f['source_vector_commands']>0
 
 
 def figure_html(f):
     number=lambda v:format(v,'.14g')
     crop=','.join(map(number,f['crop']))
     uri='../'+f['pdf_url'];page=str(f['page'])
-    return (f'<span class="source-pdf-figure" data-figure="{escape(f["key"],quote=True)}" '
+    title=('data-figure-title="'+escape(f.get('original_title','原图'),quote=True)+'" ') if f.get('zoomable') else ''
+    zoom='<button class="source-figure-zoom" type="button" disabled>放大原图</button> ' if f.get('zoomable') else ''
+    return (f'<span class="source-pdf-figure" data-figure="{escape(f["key"],quote=True)}" '+title+
         f'data-pdf="{escape(uri,quote=True)}" data-pdf-sha256="{f["pdf_sha256"]}" '
         f'data-pdf-pages="{f["pdf_pages"]}" data-pdf-page="{page}" data-pdf-crop="{crop}">'
         f'<canvas width="{f["width"]}" height="{f["height"]}" role="img" aria-label="原图">原图可在PDF中查看。</canvas>'
-        '<span class="source-figure-caption"><span class="source-figure-status" role="status">正在载入原图。</span> '
-        f'<a href="{escape(uri,quote=True)}#page={page}">打开原图所在PDF页</a></span></span>')
+        '<span class="source-figure-caption"><span class="source-figure-status" role="status">正在载入原图。</span> '+
+        zoom+f'<a href="{escape(uri,quote=True)}#page={page}">打开原图所在PDF页</a></span></span>')
 
 
 def verify_fragment(html,figures,row):

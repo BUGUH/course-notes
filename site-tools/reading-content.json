@@ -2055,5 +2055,296 @@
         "height": 77
       }
     ]
+  },
+  "42698e8848f87b0c05b6": {
+    "source_sha256": "843fb891f0a96dd04b8a136b54624275d534ec6b78628e923b80945038b56a54",
+    "digest": "6290d529c992ec00d555d39f31de50c4014eff5c2da8561bb8599df9bc09657a",
+    "headings": [
+      {
+        "id": "page-1",
+        "name": "原排版第1页",
+        "level": 1
+      },
+      {
+        "id": "section",
+        "name": "1.",
+        "level": 2
+      },
+      {
+        "id": "section-1",
+        "name": "2.",
+        "level": 2
+      },
+      {
+        "id": "section-2",
+        "name": "3.",
+        "level": 2
+      },
+      {
+        "id": "section-3",
+        "name": "4.",
+        "level": 2
+      },
+      {
+        "id": "section-4",
+        "name": "5.",
+        "level": 2
+      },
+      {
+        "id": "section-5",
+        "name": "6.",
+        "level": 2
+      },
+      {
+        "id": "section-6",
+        "name": "7.",
+        "level": 2
+      },
+      {
+        "id": "section-7",
+        "name": "8.",
+        "level": 2
+      },
+      {
+        "id": "section-8",
+        "name": "9.",
+        "level": 2
+      },
+      {
+        "id": "section-9",
+        "name": "10.",
+        "level": 2
+      },
+      {
+        "id": "矩阵标准型",
+        "name": "矩阵标准型",
+        "level": 1
+      },
+      {
+        "id": "矩阵分解",
+        "name": "矩阵分解",
+        "level": 1
+      },
+      {
+        "id": "奇异值分解",
+        "name": "奇异值分解",
+        "level": 2
+      },
+      {
+        "id": "极分解",
+        "name": "极分解",
+        "level": 2
+      },
+      {
+        "id": "page-3",
+        "name": "相似",
+        "level": 1
+      },
+      {
+        "id": "page-4",
+        "name": "二次型",
+        "level": 1
+      },
+      {
+        "id": "page-5",
+        "name": "特殊的二次型",
+        "level": 1
+      },
+      {
+        "id": "一",
+        "name": "一",
+        "level": 1
+      },
+      {
+        "id": "二",
+        "name": "二",
+        "level": 1
+      },
+      {
+        "id": "三",
+        "name": "三",
+        "level": 1
+      },
+      {
+        "id": "四",
+        "name": "四",
+        "level": 1
+      },
+      {
+        "id": "五",
+        "name": "五",
+        "level": 1
+      },
+      {
+        "id": "六",
+        "name": "六",
+        "level": 1
+      },
+      {
+        "id": "七",
+        "name": "七",
+        "level": 1
+      },
+      {
+        "id": "试卷",
+        "name": "试卷",
+        "level": 1
+      }
+    ],
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "pdf_figures": [
+      {
+        "key": "map-1",
+        "kind": "vector_page",
+        "pdf_url": "previews/42698e8848f87b0c05b6.pdf",
+        "pdf_sha256": "ada923dc91835d5fa42d8539823a54293566e3844b835aadae62949fba281176",
+        "pdf_pages": 13,
+        "page": 3,
+        "crop": [
+          34.53350830078125,
+          124.0826324022081,
+          813.0244750976562,
+          498.45028843519424
+        ],
+        "page_size": [
+          841.89,
+          595.28
+        ],
+        "width": 2250,
+        "height": 1082,
+        "source_sha256": "843fb891f0a96dd04b8a136b54624275d534ec6b78628e923b80945038b56a54",
+        "source_tikz_sha256": "a7ef603e6aa75f8fe48bdf5f0bd90f7fb525007be3202c196a07a261e4142ae5",
+        "source_pdf_page_content_sha256": "3bbeda45243cd1a5086005fddc9d1675d33c6162ac1965f0ce2fab9a8ee099f9",
+        "source_graph_math_blocks": 45,
+        "source_vector_commands": 79,
+        "original_title": "相似",
+        "source_member": "CNSOURCEMAP1.pdf",
+        "additional_published_image_bytes": 0,
+        "original_vector_pdf_unchanged": true,
+        "zoomable": true,
+        "source_node_levels": [
+          16,
+          43,
+          3
+        ],
+        "all_drawing_and_text_bounds_inside_crop": true,
+        "only_outer_blank_margins_and_pdf_footer_excluded": true
+      },
+      {
+        "key": "map-2",
+        "kind": "vector_page",
+        "pdf_url": "previews/42698e8848f87b0c05b6.pdf",
+        "pdf_sha256": "ada923dc91835d5fa42d8539823a54293566e3844b835aadae62949fba281176",
+        "pdf_pages": 13,
+        "page": 4,
+        "crop": [
+          37.3824462890625,
+          193.30859487575955,
+          752.0065307617188,
+          428.97573739963104
+        ],
+        "page_size": [
+          841.89,
+          595.28
+        ],
+        "width": 2250,
+        "height": 742,
+        "source_sha256": "843fb891f0a96dd04b8a136b54624275d534ec6b78628e923b80945038b56a54",
+        "source_tikz_sha256": "910f0fec34ca270e7593469792b93810bd6fa19df31d33db514d29e534da1f99",
+        "source_pdf_page_content_sha256": "037fed5ae5c25c5c57762a543759a1c6e3e897fc8b3975946aad3c61a7bcbaee",
+        "source_graph_math_blocks": 25,
+        "source_vector_commands": 49,
+        "original_title": "二次型",
+        "source_member": "CNSOURCEMAP2.pdf",
+        "additional_published_image_bytes": 0,
+        "original_vector_pdf_unchanged": true,
+        "zoomable": true,
+        "source_node_levels": [
+          7,
+          30,
+          4
+        ],
+        "all_drawing_and_text_bounds_inside_crop": true,
+        "only_outer_blank_margins_and_pdf_footer_excluded": true
+      },
+      {
+        "key": "map-3",
+        "kind": "vector_page",
+        "pdf_url": "previews/42698e8848f87b0c05b6.pdf",
+        "pdf_sha256": "ada923dc91835d5fa42d8539823a54293566e3844b835aadae62949fba281176",
+        "pdf_pages": 13,
+        "page": 5,
+        "crop": [
+          34.461883544921875,
+          129.0293501180013,
+          806.8594360351562,
+          493.9442826944987
+        ],
+        "page_size": [
+          841.89,
+          595.28
+        ],
+        "width": 2250,
+        "height": 1063,
+        "source_sha256": "843fb891f0a96dd04b8a136b54624275d534ec6b78628e923b80945038b56a54",
+        "source_tikz_sha256": "c4feb66e05b3c8395abce86ca47b4f2db177ac95cd4daa4bf476370efdfdd8cb",
+        "source_pdf_page_content_sha256": "5aea38ef8fddb00afd0a6475abaca799436e9a3f66efaab71663b13302f0fcfb",
+        "source_graph_math_blocks": 31,
+        "source_vector_commands": 61,
+        "original_title": "特殊的二次型",
+        "source_member": "CNSOURCEMAP3.pdf",
+        "additional_published_image_bytes": 0,
+        "original_vector_pdf_unchanged": true,
+        "zoomable": true,
+        "source_node_levels": [
+          6,
+          17,
+          31
+        ],
+        "all_drawing_and_text_bounds_inside_crop": true,
+        "only_outer_blank_margins_and_pdf_footer_excluded": true
+      },
+      {
+        "key": "board",
+        "pdf_url": "previews/42698e8848f87b0c05b6.pdf",
+        "pdf_sha256": "ada923dc91835d5fa42d8539823a54293566e3844b835aadae62949fba281176",
+        "pdf_pages": 13,
+        "page": 13,
+        "crop": [
+          45.35433578491211,
+          305.0810241699219,
+          285.0285339355469,
+          528.5922241210938
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 1038,
+        "height": 968,
+        "source_sha256": "843fb891f0a96dd04b8a136b54624275d534ec6b78628e923b80945038b56a54",
+        "source_image_sha256": "f44687335cd59582ec883dd178c2b48c3985d8dc9bdb84a2911655cfc745b6d7",
+        "source_image_bytes": 414161,
+        "source_image_format": "jpx",
+        "source_member": "CNSOURCEBOARD.pdf",
+        "additional_published_image_bytes": 0,
+        "source_image_bytes_unchanged": true,
+        "zoomable": true
+      }
+    ]
   }
 }

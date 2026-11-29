@@ -202,7 +202,148 @@
       "corrected": true,
       "typeset_source_sha256": "843fb891f0a96dd04b8a136b54624275d534ec6b78628e923b80945038b56a54",
       "asset_name": "ada923dc91835d5fa42d8539823a54293566e3844b835aadae62949fba281176.pdf",
-      "reviewed": true
+      "reviewed": true,
+      "web_pdf_figures": [
+        {
+          "key": "map-1",
+          "kind": "vector_page",
+          "pdf_url": "previews/42698e8848f87b0c05b6.pdf",
+          "pdf_sha256": "ada923dc91835d5fa42d8539823a54293566e3844b835aadae62949fba281176",
+          "pdf_pages": 13,
+          "page": 3,
+          "crop": [
+            34.53350830078125,
+            124.0826324022081,
+            813.0244750976562,
+            498.45028843519424
+          ],
+          "page_size": [
+            841.89,
+            595.28
+          ],
+          "width": 2250,
+          "height": 1082,
+          "source_sha256": "843fb891f0a96dd04b8a136b54624275d534ec6b78628e923b80945038b56a54",
+          "source_tikz_sha256": "a7ef603e6aa75f8fe48bdf5f0bd90f7fb525007be3202c196a07a261e4142ae5",
+          "source_pdf_page_content_sha256": "3bbeda45243cd1a5086005fddc9d1675d33c6162ac1965f0ce2fab9a8ee099f9",
+          "source_graph_math_blocks": 45,
+          "source_vector_commands": 79,
+          "original_title": "相似",
+          "source_member": "CNSOURCEMAP1.pdf",
+          "additional_published_image_bytes": 0,
+          "original_vector_pdf_unchanged": true,
+          "zoomable": true,
+          "source_node_levels": [
+            16,
+            43,
+            3
+          ],
+          "all_drawing_and_text_bounds_inside_crop": true,
+          "only_outer_blank_margins_and_pdf_footer_excluded": true
+        },
+        {
+          "key": "map-2",
+          "kind": "vector_page",
+          "pdf_url": "previews/42698e8848f87b0c05b6.pdf",
+          "pdf_sha256": "ada923dc91835d5fa42d8539823a54293566e3844b835aadae62949fba281176",
+          "pdf_pages": 13,
+          "page": 4,
+          "crop": [
+            37.3824462890625,
+            193.30859487575955,
+            752.0065307617188,
+            428.97573739963104
+          ],
+          "page_size": [
+            841.89,
+            595.28
+          ],
+          "width": 2250,
+          "height": 742,
+          "source_sha256": "843fb891f0a96dd04b8a136b54624275d534ec6b78628e923b80945038b56a54",
+          "source_tikz_sha256": "910f0fec34ca270e7593469792b93810bd6fa19df31d33db514d29e534da1f99",
+          "source_pdf_page_content_sha256": "037fed5ae5c25c5c57762a543759a1c6e3e897fc8b3975946aad3c61a7bcbaee",
+          "source_graph_math_blocks": 25,
+          "source_vector_commands": 49,
+          "original_title": "二次型",
+          "source_member": "CNSOURCEMAP2.pdf",
+          "additional_published_image_bytes": 0,
+          "original_vector_pdf_unchanged": true,
+          "zoomable": true,
+          "source_node_levels": [
+            7,
+            30,
+            4
+          ],
+          "all_drawing_and_text_bounds_inside_crop": true,
+          "only_outer_blank_margins_and_pdf_footer_excluded": true
+        },
+        {
+          "key": "map-3",
+          "kind": "vector_page",
+          "pdf_url": "previews/42698e8848f87b0c05b6.pdf",
+          "pdf_sha256": "ada923dc91835d5fa42d8539823a54293566e3844b835aadae62949fba281176",
+          "pdf_pages": 13,
+          "page": 5,
+          "crop": [
+            34.461883544921875,
+            129.0293501180013,
+            806.8594360351562,
+            493.9442826944987
+          ],
+          "page_size": [
+            841.89,
+            595.28
+          ],
+          "width": 2250,
+          "height": 1063,
+          "source_sha256": "843fb891f0a96dd04b8a136b54624275d534ec6b78628e923b80945038b56a54",
+          "source_tikz_sha256": "c4feb66e05b3c8395abce86ca47b4f2db177ac95cd4daa4bf476370efdfdd8cb",
+          "source_pdf_page_content_sha256": "5aea38ef8fddb00afd0a6475abaca799436e9a3f66efaab71663b13302f0fcfb",
+          "source_graph_math_blocks": 31,
+          "source_vector_commands": 61,
+          "original_title": "特殊的二次型",
+          "source_member": "CNSOURCEMAP3.pdf",
+          "additional_published_image_bytes": 0,
+          "original_vector_pdf_unchanged": true,
+          "zoomable": true,
+          "source_node_levels": [
+            6,
+            17,
+            31
+          ],
+          "all_drawing_and_text_bounds_inside_crop": true,
+          "only_outer_blank_margins_and_pdf_footer_excluded": true
+        },
+        {
+          "key": "board",
+          "pdf_url": "previews/42698e8848f87b0c05b6.pdf",
+          "pdf_sha256": "ada923dc91835d5fa42d8539823a54293566e3844b835aadae62949fba281176",
+          "pdf_pages": 13,
+          "page": 13,
+          "crop": [
+            45.35433578491211,
+            305.0810241699219,
+            285.0285339355469,
+            528.5922241210938
+          ],
+          "page_size": [
+            595.280029296875,
+            841.8900146484375
+          ],
+          "width": 1038,
+          "height": 968,
+          "source_sha256": "843fb891f0a96dd04b8a136b54624275d534ec6b78628e923b80945038b56a54",
+          "source_image_sha256": "f44687335cd59582ec883dd178c2b48c3985d8dc9bdb84a2911655cfc745b6d7",
+          "source_image_bytes": 414161,
+          "source_image_format": "jpx",
+          "source_member": "CNSOURCEBOARD.pdf",
+          "additional_published_image_bytes": 0,
+          "source_image_bytes_unchanged": true,
+          "zoomable": true
+        }
+      ],
+      "web_reading": "files/6290d529c992ec00d555d39f31de50c4014eff5c2da8561bb8599df9bc09657a.html"
     },
     {
       "id": "46be1b99329cd2964bc4",
@@ -1306,11 +1447,12 @@
       }
     },
     {
-      "name": "notes-ea7b07f9fe48aafa.zip",
-      "sha": "ea7b07f9fe48aafa6f9993352aaa3efd8444045763b4b934ec7ee2562646ba8d",
+      "name": "notes-843e2de97a48e77e.zip",
+      "sha": "843e2de97a48e77e575891616516049278cbbe69d65a4b9d4dd9f88f4e03c8dc",
       "members": {
         "3d01f795c8df9ca744eabe8440ebfb335c60c23ddc57fe2721314ec36089f848.html": "3d01f795c8df9ca744eabe8440ebfb335c60c23ddc57fe2721314ec36089f848",
         "b7c1dc35788348a9395e2ba787406b9bf41f2cc1efe5815a3616754d51f39af0.html": "b7c1dc35788348a9395e2ba787406b9bf41f2cc1efe5815a3616754d51f39af0",
+        "6290d529c992ec00d555d39f31de50c4014eff5c2da8561bb8599df9bc09657a.html": "6290d529c992ec00d555d39f31de50c4014eff5c2da8561bb8599df9bc09657a",
         "550ecded8a29fdb1f895be4bb918e2a74861cf31103e75328723475f48fece75.html": "550ecded8a29fdb1f895be4bb918e2a74861cf31103e75328723475f48fece75",
         "6b194297050c40108e2ea853fe6cb1a5dffd9d184d01f9c5145a12c4290d27f0.png": "6b194297050c40108e2ea853fe6cb1a5dffd9d184d01f9c5145a12c4290d27f0",
         "e75ca6f8dd8987d5eac162d8ea97811d5b502d62dbc98ac293b516e146f99873.html": "e75ca6f8dd8987d5eac162d8ea97811d5b502d62dbc98ac293b516e146f99873",
