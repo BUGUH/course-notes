@@ -20,8 +20,17 @@ def validate(figures,row):
         assert 0<=x0<x1<=w and 0<=y0<y1<=h
         assert abs((x1-x0)/(y1-y0)-f['width']/f['height'])<.0001
         assert type(f.get('zoomable',False)) is bool
-        if f.get('kind','raster')=='raster':
+        if f.get('kind','raster') in ('raster','embedded_image'):
             assert re.fullmatch(r'[0-9a-f]{64}',f['source_image_sha256'])
+            if f.get('kind')=='embedded_image':
+                assert re.fullmatch(r'[0-9a-f]{64}',f['source_image_rgb_sha256'])
+                assert re.fullmatch(r'files/[0-9a-f]{64}\.(?:png|jpg)',f['original_url'])
+                assert re.fullmatch(r'[a-z][a-z0-9-]*(?: [a-z][a-z0-9-]*)*',f['original_class'])
+                assert f['original_url'].split('/')[-1].split('.')[0]==f['source_image_sha256']
+                if 'encoded_image_offset' in f:
+                    assert type(f['encoded_image_offset']) is int and f['encoded_image_offset']>=0
+                    assert type(f['encoded_image_bytes']) is int and f['encoded_image_bytes']>0
+                    assert f['encoded_image_mime']=='image/jpeg'
         else:
             assert f['kind']=='vector_page'
             assert re.fullmatch(r'[0-9a-f]{64}',f['source_tikz_sha256'])
@@ -33,6 +42,16 @@ def figure_html(f):
     number=lambda v:format(v,'.14g')
     crop=','.join(map(number,f['crop']))
     uri='../'+f['pdf_url'];page=str(f['page'])
+    if f.get('kind')=='embedded_image':
+        encoded=('data-encoded-offset="'+str(f['encoded_image_offset'])+'" data-encoded-length="'+str(f['encoded_image_bytes'])+'" ') if 'encoded_image_offset' in f else ''
+        return (f'<span class="source-pdf-figure" data-figure="{escape(f["key"],quote=True)}" data-embedded-image="true" '+
+            f'data-pdf="{escape(uri,quote=True)}" data-pdf-sha256="{f["pdf_sha256"]}" data-pdf-pages="{f["pdf_pages"]}" '+
+            f'data-pdf-page="{page}" data-pdf-crop="{crop}" data-source-image-sha256="{f["source_image_sha256"]}" '+
+            f'data-source-image-rgb="{f["source_image_rgb_sha256"]}" '+encoded+'>'+
+            f'<canvas class="{escape(f["original_class"],quote=True)}" data-original-img-src="../{f["original_url"]}" '+
+            f'width="{f["width"]}" height="{f["height"]}" role="img" aria-label="原图"></canvas>'+
+            '<span class="source-figure-caption"><span class="source-figure-status" role="status">正在载入原图。</span> '+
+            f'<a href="{escape(uri,quote=True)}#page={page}">打开原图所在PDF页</a></span></span>')
     title=('data-figure-title="'+escape(f.get('original_title','原图'),quote=True)+'" ') if f.get('zoomable') else ''
     zoom='<button class="source-figure-zoom" type="button" disabled>放大原图</button> ' if f.get('zoomable') else ''
     return (f'<span class="source-pdf-figure" data-figure="{escape(f["key"],quote=True)}" '+title+
