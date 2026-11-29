@@ -1004,88 +1004,6 @@
       "web_reading": "files/e75ca6f8dd8987d5eac162d8ea97811d5b502d62dbc98ac293b516e146f99873.html"
     },
     {
-      "id": "650784d13add39fe1603",
-      "title": "hw4",
-      "course": "微分方程数值解",
-      "term": "大三下",
-      "type": "作业",
-      "format": "PDF",
-      "ext": ".pdf",
-      "bytes": 82184,
-      "pages": 4,
-      "sha256": "95c96c3be8bdf30310fb9e35a51fc88e48887bf189fc14bc886ae4c8435b47ca",
-      "url": "previews/650784d13add39fe1603.pdf",
-      "corrected": true,
-      "typeset_source_sha256": "f611ea780761c79e73269e1af8629e83b93bb0e8a291d6c1c4b6ecbe66079c85",
-      "asset_name": "95c96c3be8bdf30310fb9e35a51fc88e48887bf189fc14bc886ae4c8435b47ca.pdf",
-      "reviewed": true,
-      "web_pdf_figures": [
-        {
-          "key": "embedded-7afe67d4be62",
-          "kind": "embedded_image",
-          "pdf_url": "previews/650784d13add39fe1603.pdf",
-          "pdf_sha256": "95c96c3be8bdf30310fb9e35a51fc88e48887bf189fc14bc886ae4c8435b47ca",
-          "pdf_pages": 4,
-          "page": 1,
-          "crop": [
-            399.6835021972656,
-            103.29049682617188,
-            552.7562866210938,
-            250.51051330566406
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 340,
-          "height": 327,
-          "source_sha256": "f611ea780761c79e73269e1af8629e83b93bb0e8a291d6c1c4b6ecbe66079c85",
-          "source_image_sha256": "7afe67d4be621771e309ffc55bfbae158a296a7096259bfac45db671f2e2c8a2",
-          "source_image_rgb_sha256": "ba3fcbe8575aa4ae53c8d309249a635e6b9daed37dc638de2bb5273db78d86a2",
-          "original_url": "files/7afe67d4be621771e309ffc55bfbae158a296a7096259bfac45db671f2e2c8a2.jpg",
-          "original_class": "reviewed-figure",
-          "additional_published_image_bytes": 0,
-          "source_member": "grid.jpg",
-          "original_image_bytes": 15342,
-          "encoded_image_offset": 154,
-          "encoded_image_bytes": 15342,
-          "encoded_image_mime": "image/jpeg"
-        },
-        {
-          "key": "embedded-93a6a6c14d81",
-          "kind": "embedded_image",
-          "pdf_url": "previews/650784d13add39fe1603.pdf",
-          "pdf_sha256": "95c96c3be8bdf30310fb9e35a51fc88e48887bf189fc14bc886ae4c8435b47ca",
-          "pdf_pages": 4,
-          "page": 3,
-          "crop": [
-            42.519691467285156,
-            200.592041015625,
-            265.4960021972656,
-            386.2198181152344
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 400,
-          "height": 333,
-          "source_sha256": "f611ea780761c79e73269e1af8629e83b93bb0e8a291d6c1c4b6ecbe66079c85",
-          "source_image_sha256": "93a6a6c14d817116a766f1e5c6119545eb4ef0346ee83ba254b3d2495646f708",
-          "source_image_rgb_sha256": "d8553915d48e610d4c8259a5b95f4936c12fee6bb8e4611783b1b45e53847b9e",
-          "original_url": "files/93a6a6c14d817116a766f1e5c6119545eb4ef0346ee83ba254b3d2495646f708.jpg",
-          "original_class": "reviewed-figure",
-          "additional_published_image_bytes": 0,
-          "source_member": "matrix.jpg",
-          "original_image_bytes": 17981,
-          "encoded_image_offset": 23594,
-          "encoded_image_bytes": 17981,
-          "encoded_image_mime": "image/jpeg"
-        }
-      ],
-      "web_reading": "files/b5fc1260f0fe1f225c08506bb10aef09f741407dd87e78ed549892e7e47d7997.html"
-    },
-    {
       "id": "b91e57f35b8ec6ef4237",
       "title": "两页遍历论",
       "course": "遍历论",
@@ -2733,8 +2651,8 @@
   ],
   "packs": [
     {
-      "name": "notes-7d939ed3546aca93.zip",
-      "sha": "7d939ed3546aca9314413d32071790e254bcb6a24606cef1b97e5e45e4ecab65",
+      "name": "notes-a3a2efda4b70a80a.zip",
+      "sha": "a3a2efda4b70a80a399dbc6466bbcc0594d0f579e85775e5d95ffd6e912265e3",
       "members": {
         "f2232057e1af0aebc878880ea90199e2a5544f5dd7a873a09724ce22799bb2cb.pdf": "f2232057e1af0aebc878880ea90199e2a5544f5dd7a873a09724ce22799bb2cb",
         "800a2d329ce1284e0a1863548e787ef0f550ad58a351f7cd7933cd6514531770.pdf": "800a2d329ce1284e0a1863548e787ef0f550ad58a351f7cd7933cd6514531770",
@@ -2746,7 +2664,6 @@
         "ec563cef9856d3dfd09332ed0c716de1b85e745ca191ba4ab0b97ad5522c1f4a.pdf": "ec563cef9856d3dfd09332ed0c716de1b85e745ca191ba4ab0b97ad5522c1f4a",
         "55e0942b1d8845fcd68bba23295cebdb09688c91d43d3854abe32f0093013621.pdf": "55e0942b1d8845fcd68bba23295cebdb09688c91d43d3854abe32f0093013621",
         "91f97ec420c55aa9a3a78ab2488b403286bd057602f319da81986c30f0ea02fb.pdf": "91f97ec420c55aa9a3a78ab2488b403286bd057602f319da81986c30f0ea02fb",
-        "95c96c3be8bdf30310fb9e35a51fc88e48887bf189fc14bc886ae4c8435b47ca.pdf": "95c96c3be8bdf30310fb9e35a51fc88e48887bf189fc14bc886ae4c8435b47ca",
         "1177af5c320c353e82034289af9570a0c2e446ab37536736c2c40c8d61ab8d25.pdf": "1177af5c320c353e82034289af9570a0c2e446ab37536736c2c40c8d61ab8d25",
         "d527d86991647a17eb27b9d3774434e95c5d323b401525564b32fbbda574f110.pdf": "d527d86991647a17eb27b9d3774434e95c5d323b401525564b32fbbda574f110",
         "109c22e5a1ff315644927a1d59700af3752eaeba6a6b5d192d2a4ee4b59bca46.pdf": "109c22e5a1ff315644927a1d59700af3752eaeba6a6b5d192d2a4ee4b59bca46",
@@ -2768,8 +2685,8 @@
       }
     },
     {
-      "name": "notes-66188a3240ea6418.zip",
-      "sha": "66188a3240ea64182e3a231a0d04e67cc9686b768b71c33c1d73cbdf25d640e9",
+      "name": "notes-740141cc9ab7a98a.zip",
+      "sha": "740141cc9ab7a98a27de66055a9294602fff41e3551340c57d2b22ce653410e7",
       "members": {
         "3d01f795c8df9ca744eabe8440ebfb335c60c23ddc57fe2721314ec36089f848.html": "3d01f795c8df9ca744eabe8440ebfb335c60c23ddc57fe2721314ec36089f848",
         "f4c42b8a8d755381dc2bacd9db5d4b30471d8e8b01e181b58e06eb3b26291120.html": "f4c42b8a8d755381dc2bacd9db5d4b30471d8e8b01e181b58e06eb3b26291120",
@@ -2780,7 +2697,6 @@
         "71d93c52ef2bbf7e77d734055076aca3bb61bd3d2fd8b3d82cd54da3f05dfa66.html": "71d93c52ef2bbf7e77d734055076aca3bb61bd3d2fd8b3d82cd54da3f05dfa66",
         "d6686c076a520dfe61b032858f38ba41b7270406f27d28fb4ef801d2fd8715fb.html": "d6686c076a520dfe61b032858f38ba41b7270406f27d28fb4ef801d2fd8715fb",
         "e75ca6f8dd8987d5eac162d8ea97811d5b502d62dbc98ac293b516e146f99873.html": "e75ca6f8dd8987d5eac162d8ea97811d5b502d62dbc98ac293b516e146f99873",
-        "b5fc1260f0fe1f225c08506bb10aef09f741407dd87e78ed549892e7e47d7997.html": "b5fc1260f0fe1f225c08506bb10aef09f741407dd87e78ed549892e7e47d7997",
         "00f2df251fbf4b856555052ccc32f2532c2b2f5d46c7c6a7790f3024d25a76f2.html": "00f2df251fbf4b856555052ccc32f2532c2b2f5d46c7c6a7790f3024d25a76f2",
         "8d25c6cf82af535a195244822f74a68db076258b9a6f5fd0f903c18eacc9c684.html": "8d25c6cf82af535a195244822f74a68db076258b9a6f5fd0f903c18eacc9c684",
         "fa15194113a713794011732efef3889eb2214c381259d67af0ee08123482eb4d.html": "fa15194113a713794011732efef3889eb2214c381259d67af0ee08123482eb4d",
