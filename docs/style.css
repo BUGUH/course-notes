@@ -189,3 +189,41 @@ h1 {
 .prose .source-pdf-figure[data-embedded-image]{display:contents}
 .prose .source-pdf-figure[data-embedded-image]>.source-figure-caption{display:none}
 .prose .source-pdf-figure[data-embedded-image][data-rendered=error]>.source-figure-caption{display:inline}
+
+/* Reviewed revision trio: original pen colors and figure scale. */
+:root{--pen-trio-0:rgb(8,109,177);--pen-trio-1:rgb(200,50,57);--pen-trio-2:rgb(33,125,53);--pen-trio-3:rgb(128,58,184);--pen-trio-4:rgb(8,116,184);--pen-trio-5:rgb(67,132,61);--pen-trio-6:rgb(199,52,54);--pen-trio-7:rgb(24,114,166);--pen-trio-8:rgb(191,56,57)}
+:root[data-theme=dark]{--pen-trio-0:#91c9f2;--pen-trio-1:#f5aab0;--pen-trio-2:#a0d6ac;--pen-trio-3:#d3b0ee;--pen-trio-4:#92c9ef;--pen-trio-5:#acd4a8;--pen-trio-6:#f3abb0;--pen-trio-7:#94cbee;--pen-trio-8:#f1acac}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--pen-trio-0:#91c9f2;--pen-trio-1:#f5aab0;--pen-trio-2:#a0d6ac;--pen-trio-3:#d3b0ee;--pen-trio-4:#92c9ef;--pen-trio-5:#acd4a8;--pen-trio-6:#f3abb0;--pen-trio-7:#94cbee;--pen-trio-8:#f1acac}}
+.prose :is(.source-trio-highlight,.source-trio-math-highlight){color:#000}
+.prose [style="color: rgb(8,109,177)"]{color:var(--pen-trio-0)!important}
+.prose [style="color: rgb(8,109,177)"] :is(.source-trio-highlight,.source-trio-math-highlight),.prose :is(.source-trio-highlight,.source-trio-math-highlight) [style="color: rgb(8,109,177)"]{color:rgb(8,109,177)!important}
+.prose [style="color: rgb(200,50,57)"]{color:var(--pen-trio-1)!important}
+.prose [style="color: rgb(200,50,57)"] :is(.source-trio-highlight,.source-trio-math-highlight),.prose :is(.source-trio-highlight,.source-trio-math-highlight) [style="color: rgb(200,50,57)"]{color:rgb(200,50,57)!important}
+.prose [style="color: rgb(33,125,53)"]{color:var(--pen-trio-2)!important}
+.prose [style="color: rgb(33,125,53)"] :is(.source-trio-highlight,.source-trio-math-highlight),.prose :is(.source-trio-highlight,.source-trio-math-highlight) [style="color: rgb(33,125,53)"]{color:rgb(33,125,53)!important}
+.prose [style="color: rgb(128,58,184)"]{color:var(--pen-trio-3)!important}
+.prose [style="color: rgb(128,58,184)"] :is(.source-trio-highlight,.source-trio-math-highlight),.prose :is(.source-trio-highlight,.source-trio-math-highlight) [style="color: rgb(128,58,184)"]{color:rgb(128,58,184)!important}
+.prose [style="color: rgb(8,116,184)"]{color:var(--pen-trio-4)!important}
+.prose [style="color: rgb(8,116,184)"] :is(.source-trio-highlight,.source-trio-math-highlight),.prose :is(.source-trio-highlight,.source-trio-math-highlight) [style="color: rgb(8,116,184)"]{color:rgb(8,116,184)!important}
+.prose [style="color: rgb(67,132,61)"]{color:var(--pen-trio-5)!important}
+.prose [style="color: rgb(67,132,61)"] :is(.source-trio-highlight,.source-trio-math-highlight),.prose :is(.source-trio-highlight,.source-trio-math-highlight) [style="color: rgb(67,132,61)"]{color:rgb(67,132,61)!important}
+.prose [style="color: rgb(199,52,54)"]{color:var(--pen-trio-6)!important}
+.prose [style="color: rgb(199,52,54)"] :is(.source-trio-highlight,.source-trio-math-highlight),.prose :is(.source-trio-highlight,.source-trio-math-highlight) [style="color: rgb(199,52,54)"]{color:rgb(199,52,54)!important}
+.prose [style="color: rgb(24,114,166)"]{color:var(--pen-trio-7)!important}
+.prose [style="color: rgb(24,114,166)"] :is(.source-trio-highlight,.source-trio-math-highlight),.prose :is(.source-trio-highlight,.source-trio-math-highlight) [style="color: rgb(24,114,166)"]{color:rgb(24,114,166)!important}
+.prose [style="color: rgb(191,56,57)"]{color:var(--pen-trio-8)!important}
+.prose [style="color: rgb(191,56,57)"] :is(.source-trio-highlight,.source-trio-math-highlight),.prose :is(.source-trio-highlight,.source-trio-math-highlight) [style="color: rgb(191,56,57)"]{color:rgb(191,56,57)!important}
+.prose :is(img,canvas).source-trio-inline{display:inline-block;height:auto;vertical-align:middle}
+.prose :is(img,canvas).source-trio-inverse{display:inline-block;height:auto;vertical-align:-.4em}
+.prose .source-pdf-figure[data-embedded-image][data-figure-zoomable]>.source-figure-caption{display:block;text-align:center}
+.prose :is(img[src$="421d216e8f19b808b4856af53b86ce93bde0dc5ed44b956a444c0ab3d294ce44.png"],canvas[data-original-img-src$="421d216e8f19b808b4856af53b86ce93bde0dc5ed44b956a444c0ab3d294ce44.png"]){width:92.16px}
+.prose :is(img[src$="3c6486439aca5fe63bb041e296267dea911d4a2f760df714ca269ed9c265287b.png"],canvas[data-original-img-src$="3c6486439aca5fe63bb041e296267dea911d4a2f760df714ca269ed9c265287b.png"]){width:46.08px}
+.prose :is(img[src$="fc7573b490e7d2fe17ce3c321a3235ea559acaf08566d26bcb70d804555e99bc.jpg"],canvas[data-original-img-src$="fc7573b490e7d2fe17ce3c321a3235ea559acaf08566d26bcb70d804555e99bc.jpg"]){width:261.12px}
+.prose :is(img[src$="c1ce39ed07196e6f0f7cca1bddcc66f395fca0dafea2e56b1ee369e3f12ab822.png"],canvas[data-original-img-src$="c1ce39ed07196e6f0f7cca1bddcc66f395fca0dafea2e56b1ee369e3f12ab822.png"]){width:660.48px}
+.prose :is(img[src$="bbac3682c5b7777f491596955a59383e66518bf1552c15cdb175b9b91c88515b.png"],canvas[data-original-img-src$="bbac3682c5b7777f491596955a59383e66518bf1552c15cdb175b9b91c88515b.png"]){width:752.64px}
+.prose :is(img[src$="d8424b8ca8b435808c22f0fbe0a36907ef69c269d9bf12ea63d9f4e198d9fe29.png"],canvas[data-original-img-src$="d8424b8ca8b435808c22f0fbe0a36907ef69c269d9bf12ea63d9f4e198d9fe29.png"]){width:122.88px}
+.prose :is(img[src$="b8915e6cc07e38e461331db1b85617f54993917854ba2e149fcdacb7f2eff630.png"],canvas[data-original-img-src$="b8915e6cc07e38e461331db1b85617f54993917854ba2e149fcdacb7f2eff630.png"]){width:192px}
+.prose :is(img[src$="f01171eaf197ffa907dbb5afa372bc3cfaf2c216ebbc61dd6b2cf37ff6bfd0b0.png"],canvas[data-original-img-src$="f01171eaf197ffa907dbb5afa372bc3cfaf2c216ebbc61dd6b2cf37ff6bfd0b0.png"]){width:752.64px}
+.prose :is(img[src$="a9d86f6d07c330586f040e25e863119fa9cdf25cb6d2a3c43e4e427f69c5e346.png"],canvas[data-original-img-src$="a9d86f6d07c330586f040e25e863119fa9cdf25cb6d2a3c43e4e427f69c5e346.png"]){width:49.13385827px}
+.prose :is(img[src$="1b9c47b562fc4bf2d7337a4ff09549791d6d6cd5329c1bfc490b0d178dc33410.png"],canvas[data-original-img-src$="1b9c47b562fc4bf2d7337a4ff09549791d6d6cd5329c1bfc490b0d178dc33410.png"]){width:76.8px}
+/* End reviewed revision trio. */

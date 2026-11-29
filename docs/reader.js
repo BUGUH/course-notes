@@ -296,7 +296,9 @@ async function showPdfFigure(host) {
     if(host.hasAttribute('data-encoded-offset'))await drawEncodedSourceImage(canvas,host.dataset.pdf,host.dataset.pdfSha256,
       {offset:Number(host.dataset.encodedOffset),length:Number(host.dataset.encodedLength),mime:'image/jpeg',sha256:host.dataset.sourceImageSha256},host.dataset.sourceImageRgb);
     else await drawEmbeddedSourceImage(canvas,host.dataset.pdf,host.dataset.pdfSha256,pageNumber,count,host.dataset.sourceImageRgb);
-    host.dataset.rendered='true';host.querySelector('.source-figure-status').hidden=true;return;
+    host.dataset.rendered='true';host.querySelector('.source-figure-status').hidden=true;
+    const zoom=host.querySelector('.source-figure-zoom');if(zoom)zoom.disabled=false;
+    return;
   }
   const pdf = await figureDocument(host.dataset.pdf,host.dataset.pdfSha256);
   if (pdf.numPages!==count) throw Error('Original figure page count changed');

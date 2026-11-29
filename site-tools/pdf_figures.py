@@ -44,7 +44,7 @@ def figure_html(f):
     uri='../'+f['pdf_url'];page=str(f['page'])
     if f.get('kind')=='embedded_image':
         encoded=('data-encoded-offset="'+str(f['encoded_image_offset'])+'" data-encoded-length="'+str(f['encoded_image_bytes'])+'" ') if 'encoded_image_offset' in f else ''
-        return (f'<span class="source-pdf-figure" data-figure="{escape(f["key"],quote=True)}" data-embedded-image="true" '+
+        result=(f'<span class="source-pdf-figure" data-figure="{escape(f["key"],quote=True)}" data-embedded-image="true" '+
             f'data-pdf="{escape(uri,quote=True)}" data-pdf-sha256="{f["pdf_sha256"]}" data-pdf-pages="{f["pdf_pages"]}" '+
             f'data-pdf-page="{page}" data-pdf-crop="{crop}" data-source-image-sha256="{f["source_image_sha256"]}" '+
             f'data-source-image-rgb="{f["source_image_rgb_sha256"]}" '+encoded+'>'+
@@ -52,6 +52,12 @@ def figure_html(f):
             f'width="{f["width"]}" height="{f["height"]}" role="img" aria-label="原图"></canvas>'+
             '<span class="source-figure-caption"><span class="source-figure-status" role="status">正在载入原图。</span> '+
             f'<a href="{escape(uri,quote=True)}#page={page}">打开原图所在PDF页</a></span></span>')
+        if f.get('zoomable'):
+            result=result.replace('data-embedded-image="true" ',
+                'data-embedded-image="true" data-figure-zoomable="true" data-figure-title="'+escape(f.get('original_title','原图'),quote=True)+'" ')
+            result=result.replace(f'<a href="{escape(uri,quote=True)}#page={page}">',
+                '<button class="source-figure-zoom" type="button" disabled>放大原图</button> '+f'<a href="{escape(uri,quote=True)}#page={page}">')
+        return result
     title=('data-figure-title="'+escape(f.get('original_title','原图'),quote=True)+'" ') if f.get('zoomable') else ''
     zoom='<button class="source-figure-zoom" type="button" disabled>放大原图</button> ' if f.get('zoomable') else ''
     return (f'<span class="source-pdf-figure" data-figure="{escape(f["key"],quote=True)}" '+title+

@@ -3820,5 +3820,1369 @@
         "original_image_bytes": 177677
       }
     ]
+  },
+  "7fa174f6b41a6f914bb5": {
+    "source_sha256": "2256ac2c12c166a74cfef9643d04a7dde36a1ad0f98eead71a905f62f93c7f23",
+    "digest": "f4c42b8a8d755381dc2bacd9db5d4b30471d8e8b01e181b58e06eb3b26291120",
+    "headings": [
+      {
+        "id": "欧氏空间与基本定理",
+        "name": "欧氏空间与基本定理",
+        "level": 1
+      },
+      {
+        "id": "多元函数的极限",
+        "name": "2. 多元函数的极限",
+        "level": 2
+      },
+      {
+        "id": "函数的连续",
+        "name": "3. 函数的连续",
+        "level": 2
+      },
+      {
+        "id": "连续函数的性质",
+        "name": "4. 连续函数的性质",
+        "level": 2
+      },
+      {
+        "id": "振幅开集与连续性",
+        "name": "振幅、开集与连续性",
+        "level": 1
+      },
+      {
+        "id": "section",
+        "name": "2",
+        "level": 2
+      },
+      {
+        "id": "section-1",
+        "name": "2",
+        "level": 2
+      },
+      {
+        "id": "section-2",
+        "name": "2",
+        "level": 2
+      },
+      {
+        "id": "section-3",
+        "name": "3",
+        "level": 2
+      },
+      {
+        "id": "section-4",
+        "name": "5",
+        "level": 2
+      },
+      {
+        "id": "开集边界与紧集",
+        "name": "开集边界与紧集",
+        "level": 1
+      },
+      {
+        "id": "section-5",
+        "name": "2",
+        "level": 2
+      },
+      {
+        "id": "section-6",
+        "name": "3",
+        "level": 2
+      },
+      {
+        "id": "section-7",
+        "name": "4",
+        "level": 2
+      },
+      {
+        "id": "偏导与可微",
+        "name": "2.27 · 偏导与可微",
+        "level": 1
+      },
+      {
+        "id": "section-8",
+        "name": "3",
+        "level": 2
+      },
+      {
+        "id": "section-9",
+        "name": "4",
+        "level": 2
+      },
+      {
+        "id": "section-10",
+        "name": "5",
+        "level": 2
+      },
+      {
+        "id": "多元函数微分",
+        "name": "多元函数微分",
+        "level": 1
+      },
+      {
+        "id": "偏导数全微分和方向导数",
+        "name": "1. 偏导数、全微分和方向导数",
+        "level": 2
+      },
+      {
+        "id": "多元函数的求导法则",
+        "name": "2. 多元函数的求导法则",
+        "level": 2
+      },
+      {
+        "id": "微分中值定理和-taylor",
+        "name": "3. 微分中值定理和 Taylor",
+        "level": 2
+      },
+      {
+        "id": "隐函数存在定理",
+        "name": "4. 隐函数存在定理",
+        "level": 2
+      },
+      {
+        "id": "极值问题",
+        "name": "5. 极值问题",
+        "level": 2
+      },
+      {
+        "id": "几何应用",
+        "name": "6. 几何应用",
+        "level": 2
+      },
+      {
+        "id": "可积性理论广义重积分",
+        "name": "可积性理论、广义重积分",
+        "level": 1
+      },
+      {
+        "id": "可积性理论",
+        "name": "可积性理论",
+        "level": 2
+      },
+      {
+        "id": "n-重积分",
+        "name": "n 重积分",
+        "level": 2
+      },
+      {
+        "id": "广义重积分",
+        "name": "广义重积分",
+        "level": 2
+      },
+      {
+        "id": "外微分与外积",
+        "name": "① 外微分与外积",
+        "level": 2
+      },
+      {
+        "id": "方向导数梯度流量",
+        "name": "② 方向导数、梯度、流量",
+        "level": 2
+      },
+      {
+        "id": "曲线积分曲面积分",
+        "name": "曲线积分、曲面积分",
+        "level": 1
+      },
+      {
+        "id": "曲线-i",
+        "name": "曲线 I",
+        "level": 2
+      },
+      {
+        "id": "曲线-ii",
+        "name": "曲线 II",
+        "level": 2
+      },
+      {
+        "id": "曲面-i",
+        "name": "曲面 I",
+        "level": 2
+      },
+      {
+        "id": "曲面-ii",
+        "name": "曲面 II",
+        "level": 2
+      },
+      {
+        "id": "greenstokesgauss",
+        "name": "Green、Stokes、Gauss",
+        "level": 2
+      },
+      {
+        "id": "重积分例题",
+        "name": "重积分例题",
+        "level": 1
+      },
+      {
+        "id": "section-11",
+        "name": "（4）",
+        "level": 2
+      },
+      {
+        "id": "section-12",
+        "name": "1",
+        "level": 2
+      },
+      {
+        "id": "section-13",
+        "name": "4",
+        "level": 2
+      },
+      {
+        "id": "section-14",
+        "name": "5",
+        "level": 2
+      },
+      {
+        "id": "section-15",
+        "name": "3",
+        "level": 2
+      },
+      {
+        "id": "曲线曲面积分例题",
+        "name": "曲线、曲面积分例题",
+        "level": 1
+      },
+      {
+        "id": "第一积分中值定理",
+        "name": "第一积分中值定理",
+        "level": 2
+      },
+      {
+        "id": "板书-计算题-6",
+        "name": "板书 · 计算题 6",
+        "level": 2
+      },
+      {
+        "id": "section-16",
+        "name": "4",
+        "level": 2
+      },
+      {
+        "id": "section-17",
+        "name": "3",
+        "level": 2
+      },
+      {
+        "id": "section-18",
+        "name": "1",
+        "level": 2
+      },
+      {
+        "id": "section-19",
+        "name": "2",
+        "level": 2
+      },
+      {
+        "id": "section-20",
+        "name": "1",
+        "level": 2
+      },
+      {
+        "id": "一致收敛与幂级数",
+        "name": "一致收敛与幂级数",
+        "level": 1
+      },
+      {
+        "id": "一致收敛",
+        "name": "一致收敛",
+        "level": 2
+      },
+      {
+        "id": "性质",
+        "name": "性质",
+        "level": 2
+      },
+      {
+        "id": "幂级数",
+        "name": "幂级数",
+        "level": 2
+      },
+      {
+        "id": "taylor",
+        "name": "Taylor",
+        "level": 2
+      },
+      {
+        "id": "一致收敛例题",
+        "name": "一致收敛例题",
+        "level": 1
+      },
+      {
+        "id": "section-21",
+        "name": "2",
+        "level": 2
+      },
+      {
+        "id": "section-22",
+        "name": "3",
+        "level": 2
+      },
+      {
+        "id": "section-23",
+        "name": "1",
+        "level": 2
+      },
+      {
+        "id": "section-24",
+        "name": "3",
+        "level": 2
+      },
+      {
+        "id": "section-25",
+        "name": "5",
+        "level": 2
+      },
+      {
+        "id": "近似恒等核zeta-函数lipschitz-条件",
+        "name": "近似恒等核、ζ 函数、Lipschitz 条件",
+        "level": 1
+      },
+      {
+        "id": "section-26",
+        "name": "1",
+        "level": 2
+      },
+      {
+        "id": "section-27",
+        "name": "4",
+        "level": 2
+      },
+      {
+        "id": "section-28",
+        "name": "6",
+        "level": 2
+      },
+      {
+        "id": "函数项级数和函数列的收敛性",
+        "name": "函数项级数和函数列的收敛性",
+        "level": 1
+      },
+      {
+        "id": "section-29",
+        "name": "2",
+        "level": 2
+      },
+      {
+        "id": "section-30",
+        "name": "4",
+        "level": 2
+      },
+      {
+        "id": "section-31",
+        "name": "4",
+        "level": 2
+      },
+      {
+        "id": "section-32",
+        "name": "5",
+        "level": 2
+      },
+      {
+        "id": "section-33",
+        "name": "5",
+        "level": 2
+      },
+      {
+        "id": "section-34",
+        "name": "1",
+        "level": 2
+      },
+      {
+        "id": "section-35",
+        "name": "5",
+        "level": 2
+      },
+      {
+        "id": "section-36",
+        "name": "2",
+        "level": 2
+      },
+      {
+        "id": "section-37",
+        "name": "4",
+        "level": 2
+      },
+      {
+        "id": "幂级数-1",
+        "name": "幂级数",
+        "level": 1
+      },
+      {
+        "id": "section-38",
+        "name": "4",
+        "level": 2
+      },
+      {
+        "id": "section-39",
+        "name": "4",
+        "level": 2
+      },
+      {
+        "id": "section-40",
+        "name": "5",
+        "level": 2
+      },
+      {
+        "id": "section-41",
+        "name": "1",
+        "level": 2
+      },
+      {
+        "id": "section-42",
+        "name": "2",
+        "level": 2
+      }
+    ],
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "pdf_figures": [
+      {
+        "key": "embedded-421d216e8f19",
+        "kind": "embedded_image",
+        "pdf_url": "previews/7fa174f6b41a6f914bb5.pdf",
+        "pdf_sha256": "800a2d329ce1284e0a1863548e787ef0f550ad58a351f7cd7933cd6514531770",
+        "pdf_pages": 14,
+        "page": 2,
+        "crop": [
+          200.7108154296875,
+          336.6354064941406,
+          260.57623291015625,
+          368.99920654296875
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 394,
+        "height": 213,
+        "source_sha256": "2256ac2c12c166a74cfef9643d04a7dde36a1ad0f98eead71a905f62f93c7f23",
+        "source_image_sha256": "421d216e8f19b808b4856af53b86ce93bde0dc5ed44b956a444c0ab3d294ce44",
+        "source_image_rgb_sha256": "c708ee0441071fdb8b20fac4ba714205ff70c168ff8a0a063ec758f3c7a2f74c",
+        "source_member": "distance.png",
+        "original_url": "files/421d216e8f19b808b4856af53b86ce93bde0dc5ed44b956a444c0ab3d294ce44.png",
+        "original_class": "source-trio-inline",
+        "original_image_bytes": 65765,
+        "additional_published_image_bytes": 0
+      },
+      {
+        "key": "embedded-3c6486439aca",
+        "kind": "embedded_image",
+        "pdf_url": "previews/7fa174f6b41a6f914bb5.pdf",
+        "pdf_sha256": "800a2d329ce1284e0a1863548e787ef0f550ad58a351f7cd7933cd6514531770",
+        "pdf_pages": 14,
+        "page": 4,
+        "crop": [
+          132.619873046875,
+          348.8105163574219,
+          162.55258178710938,
+          368.6308288574219
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 74,
+        "height": 49,
+        "source_sha256": "2256ac2c12c166a74cfef9643d04a7dde36a1ad0f98eead71a905f62f93c7f23",
+        "source_image_sha256": "3c6486439aca5fe63bb041e296267dea911d4a2f760df714ca269ed9c265287b",
+        "source_image_rgb_sha256": "12f8e4c542282176eeb712badd2bc37e45eab68729eacc267bbb343059b195da",
+        "source_member": "margin4.png",
+        "original_url": "files/3c6486439aca5fe63bb041e296267dea911d4a2f760df714ca269ed9c265287b.png",
+        "original_class": "source-trio-inline",
+        "original_image_bytes": 5205,
+        "additional_published_image_bytes": 0
+      },
+      {
+        "key": "embedded-fc7573b490e7",
+        "kind": "embedded_image",
+        "pdf_url": "previews/7fa174f6b41a6f914bb5.pdf",
+        "pdf_sha256": "800a2d329ce1284e0a1863548e787ef0f550ad58a351f7cd7933cd6514531770",
+        "pdf_pages": 14,
+        "page": 9,
+        "crop": [
+          212.8261260986328,
+          245.7496337890625,
+          382.44989013671875,
+          323.517822265625
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 1180,
+        "height": 541,
+        "source_sha256": "2256ac2c12c166a74cfef9643d04a7dde36a1ad0f98eead71a905f62f93c7f23",
+        "source_image_sha256": "fc7573b490e7d2fe17ce3c321a3235ea559acaf08566d26bcb70d804555e99bc",
+        "source_image_rgb_sha256": "d281268ba1c8326f6e7cbaa3199c1e28c037cf43b85baeced40b5fa69c89dd41",
+        "source_member": "blackboard.jpg",
+        "original_url": "files/fc7573b490e7d2fe17ce3c321a3235ea559acaf08566d26bcb70d804555e99bc.jpg",
+        "original_class": "reviewed-figure",
+        "original_image_bytes": 116801,
+        "additional_published_image_bytes": 0,
+        "encoded_image_offset": 87955,
+        "encoded_image_bytes": 116801,
+        "encoded_image_mime": "image/jpeg"
+      },
+      {
+        "key": "embedded-c1ce39ed0719",
+        "kind": "embedded_image",
+        "pdf_url": "previews/7fa174f6b41a6f914bb5.pdf",
+        "pdf_sha256": "800a2d329ce1284e0a1863548e787ef0f550ad58a351f7cd7933cd6514531770",
+        "pdf_pages": 14,
+        "page": 14,
+        "crop": [
+          83.1116714477539,
+          202.7349395751953,
+          512.1649780273438,
+          230.3648681640625
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 1087,
+        "height": 70,
+        "source_sha256": "2256ac2c12c166a74cfef9643d04a7dde36a1ad0f98eead71a905f62f93c7f23",
+        "source_image_sha256": "c1ce39ed07196e6f0f7cca1bddcc66f395fca0dafea2e56b1ee369e3f12ab822",
+        "source_image_rgb_sha256": "8261c60a697aa22ab725a1b127bb599ff9e61813d8d1c50b462630e9127256ee",
+        "source_member": "crossed.png",
+        "original_url": "files/c1ce39ed07196e6f0f7cca1bddcc66f395fca0dafea2e56b1ee369e3f12ab822.png",
+        "original_class": "reviewed-figure",
+        "original_image_bytes": 114970,
+        "additional_published_image_bytes": 0
+      }
+    ]
+  },
+  "4b73c1ce362f275eab64": {
+    "source_sha256": "d4b03045a46c879d40f8fb60ecc9654c64bceec3f48d9f51f871bc03575d36a3",
+    "digest": "c780d940214f5e9ca8f6deba190ec7f5136ccca993c68898ab077343d2ba9eba",
+    "headings": [
+      {
+        "id": "九-多元函数的极限与连续",
+        "name": "九　多元函数的极限与连续",
+        "level": 1
+      },
+      {
+        "id": "欧式空间与基本定理",
+        "name": "欧式空间与基本定理",
+        "level": 2
+      },
+      {
+        "id": "多元函数的极限",
+        "name": "多元函数的极限",
+        "level": 2
+      },
+      {
+        "id": "函数的连续",
+        "name": "函数的连续",
+        "level": 2
+      },
+      {
+        "id": "连续函数在紧集上的性质",
+        "name": "连续函数在紧集上的性质",
+        "level": 2
+      },
+      {
+        "id": "定理-9.1.1-距离",
+        "name": "定理 9.1.1　距离",
+        "level": 2
+      },
+      {
+        "id": "命题-9.1.1",
+        "name": "命题 9.1.1",
+        "level": 2
+      },
+      {
+        "id": "定理-9.1.3",
+        "name": "定理 9.1.3",
+        "level": 2
+      },
+      {
+        "id": "定理-9.1.4-cauchy-收敛准则",
+        "name": "定理 9.1.4　Cauchy 收敛准则",
+        "level": 2
+      },
+      {
+        "id": "定理-8.2.2",
+        "name": "定理 8.2.2",
+        "level": 2
+      },
+      {
+        "id": "定理-9.1.5-闭矩形套",
+        "name": "定理 9.1.5　闭矩形套",
+        "level": 2
+      },
+      {
+        "id": "定理-9.1.6-闭集套",
+        "name": "定理 9.1.6　闭集套",
+        "level": 2
+      },
+      {
+        "id": "定理-9.1.7-bolzanoweierstrass",
+        "name": "定理 9.1.7　Bolzano–Weierstrass",
+        "level": 2
+      },
+      {
+        "id": "定理-9.1.8-聚点定理",
+        "name": "定理 9.1.8　聚点定理",
+        "level": 2
+      },
+      {
+        "id": "定理-9.1.9-heineborel",
+        "name": "定理 9.1.9　Heine–Borel",
+        "level": 2
+      },
+      {
+        "id": "定理-9.2.1",
+        "name": "定理 9.2.1",
+        "level": 2
+      },
+      {
+        "id": "推论-9.2.19.2.2",
+        "name": "推论 9.2.1、9.2.2",
+        "level": 2
+      },
+      {
+        "id": "定理-9.2.2",
+        "name": "定理 9.2.2",
+        "level": 2
+      },
+      {
+        "id": "定理-9.3.1",
+        "name": "定理 9.3.1",
+        "level": 2
+      },
+      {
+        "id": "定理-9.3.2",
+        "name": "定理 9.3.2",
+        "level": 2
+      },
+      {
+        "id": "定理-9.3.3",
+        "name": "定理 9.3.3",
+        "level": 2
+      },
+      {
+        "id": "定理-9.4.1",
+        "name": "定理 9.4.1",
+        "level": 2
+      },
+      {
+        "id": "定理-9.4.29.4.3",
+        "name": "定理 9.4.2、9.4.3",
+        "level": 2
+      },
+      {
+        "id": "定理-9.4.4-cantor",
+        "name": "定理 9.4.4　Cantor",
+        "level": 2
+      },
+      {
+        "id": "定理-9.4.5",
+        "name": "定理 9.4.5",
+        "level": 2
+      },
+      {
+        "id": "定理",
+        "name": "定理",
+        "level": 2
+      },
+      {
+        "id": "定理-9.4.6",
+        "name": "定理 9.4.6",
+        "level": 2
+      },
+      {
+        "id": "定理-9.4.6介值性",
+        "name": "定理 9.4.6（介值性）",
+        "level": 2
+      },
+      {
+        "id": "定理-9.4.7",
+        "name": "定理 9.4.7",
+        "level": 2
+      },
+      {
+        "id": "证明-凸区域上的凸函数连续",
+        "name": "证明　凸区域上的凸函数连续",
+        "level": 2
+      },
+      {
+        "id": "十-多元函数微分学",
+        "name": "十　多元函数微分学",
+        "level": 1
+      },
+      {
+        "id": "偏导数全微分和方向导数",
+        "name": "偏导数、全微分和方向导数",
+        "level": 2
+      },
+      {
+        "id": "多元函数的求导法则",
+        "name": "多元函数的求导法则",
+        "level": 2
+      },
+      {
+        "id": "微分中值定理和-taylor",
+        "name": "微分中值定理和 Taylor",
+        "level": 2
+      },
+      {
+        "id": "隐函数存在定理",
+        "name": "隐函数存在定理",
+        "level": 2
+      },
+      {
+        "id": "极值问题",
+        "name": "极值问题",
+        "level": 2
+      },
+      {
+        "id": "定理-10.1.1",
+        "name": "定理 10.1.1",
+        "level": 2
+      },
+      {
+        "id": "定理-10.1.2",
+        "name": "定理 10.1.2",
+        "level": 2
+      },
+      {
+        "id": "定理-10.1.3",
+        "name": "定理 10.1.3",
+        "level": 2
+      },
+      {
+        "id": "旁证对维数归纳",
+        "name": "旁证（对维数归纳）",
+        "level": 2
+      },
+      {
+        "id": "jacobi-矩阵",
+        "name": "Jacobi 矩阵",
+        "level": 2
+      },
+      {
+        "id": "定理-10.1.4",
+        "name": "定理 10.1.4",
+        "level": 2
+      },
+      {
+        "id": "定理-10.1.5",
+        "name": "定理 10.1.5",
+        "level": 2
+      },
+      {
+        "id": "定理-10.1.6",
+        "name": "定理 10.1.6",
+        "level": 2
+      },
+      {
+        "id": "定理-10.2.1-链式法则",
+        "name": "定理 10.2.1　链式法则",
+        "level": 2
+      },
+      {
+        "id": "定理-10.2.2",
+        "name": "定理 10.2.2",
+        "level": 2
+      },
+      {
+        "id": "例",
+        "name": "例",
+        "level": 2
+      },
+      {
+        "id": "定理-10.2.3",
+        "name": "定理 10.2.3",
+        "level": 2
+      },
+      {
+        "id": "例-1",
+        "name": "例",
+        "level": 2
+      },
+      {
+        "id": "隐函数存在定理-1",
+        "name": "10.3.1　隐函数存在定理",
+        "level": 1
+      },
+      {
+        "id": "定理-10.3.1一元隐函数",
+        "name": "定理 10.3.1（一元隐函数）",
+        "level": 2
+      },
+      {
+        "id": "定理-10.3.2多元隐函数",
+        "name": "定理 10.3.2（多元隐函数）",
+        "level": 2
+      },
+      {
+        "id": "例-2",
+        "name": "例",
+        "level": 2
+      },
+      {
+        "id": "定理-10.3.3隐映射",
+        "name": "定理 10.3.3（隐映射）",
+        "level": 2
+      },
+      {
+        "id": "定理-10.3.4反函数存在性",
+        "name": "定理 10.3.4（反函数存在性）",
+        "level": 2
+      },
+      {
+        "id": "定理-10.3.5逆映射存在性",
+        "name": "定理 10.3.5（逆映射存在性）",
+        "level": 2
+      },
+      {
+        "id": "逆映射的偏导数",
+        "name": "逆映射的偏导数",
+        "level": 2
+      },
+      {
+        "id": "定理-9.10.2",
+        "name": "定理 9.10.2",
+        "level": 2
+      },
+      {
+        "id": "定理-10.5.1微分中值定理",
+        "name": "定理 10.5.1（微分中值定理）",
+        "level": 1
+      },
+      {
+        "id": "推论-10.5.1",
+        "name": "推论 10.5.1",
+        "level": 2
+      },
+      {
+        "id": "证明拟微分中值定理",
+        "name": "证明拟微分中值定理",
+        "level": 2
+      },
+      {
+        "id": "拟微分中值定理的证明",
+        "name": "拟微分中值定理的证明",
+        "level": 2
+      },
+      {
+        "id": "定理-10.5.2taylor",
+        "name": "定理 10.5.2（Taylor）",
+        "level": 1
+      },
+      {
+        "id": "定理-10.5.3peano-型余项",
+        "name": "定理 10.5.3（Peano 型余项）",
+        "level": 2
+      },
+      {
+        "id": "peano-型余项的证明",
+        "name": "Peano 型余项的证明",
+        "level": 2
+      },
+      {
+        "id": "定理-10.5.4必要条件",
+        "name": "定理 10.5.4（必要条件）",
+        "level": 1
+      },
+      {
+        "id": "定理-10.5.5充分条件及推论-10.5.2",
+        "name": "定理 10.5.5（充分条件）及推论 10.5.2",
+        "level": 1
+      },
+      {
+        "id": "板书例-1",
+        "name": "板书例 1",
+        "level": 2
+      },
+      {
+        "id": "板书例-3",
+        "name": "板书例 3",
+        "level": 2
+      },
+      {
+        "id": "板书例-2",
+        "name": "板书例 2",
+        "level": 2
+      }
+    ],
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "pdf_figures": [
+      {
+        "key": "embedded-bbac3682c5b7",
+        "kind": "embedded_image",
+        "pdf_url": "previews/4b73c1ce362f275eab64.pdf",
+        "pdf_sha256": "846c13c6a5412b5bd0a92b286798329f9a8bc72cac0668da74790843a995a814",
+        "pdf_pages": 17,
+        "page": 1,
+        "crop": [
+          53.179019927978516,
+          56.62396240234375,
+          542.0977783203125,
+          315.52508544921875
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 1862,
+        "height": 986,
+        "source_sha256": "d4b03045a46c879d40f8fb60ecc9654c64bceec3f48d9f51f871bc03575d36a3",
+        "source_image_sha256": "bbac3682c5b7777f491596955a59383e66518bf1552c15cdb175b9b91c88515b",
+        "source_image_rgb_sha256": "92313b247c5011e66363d8f8a38660871d187a4ae8c723705ab11758e02f1969",
+        "source_member": "map9.png",
+        "original_url": "files/bbac3682c5b7777f491596955a59383e66518bf1552c15cdb175b9b91c88515b.png",
+        "original_class": "reviewed-figure",
+        "original_image_bytes": 508796,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图"
+      },
+      {
+        "key": "embedded-d8424b8ca8b4",
+        "kind": "embedded_image",
+        "pdf_url": "previews/4b73c1ce362f275eab64.pdf",
+        "pdf_sha256": "846c13c6a5412b5bd0a92b286798329f9a8bc72cac0668da74790843a995a814",
+        "pdf_pages": 17,
+        "page": 6,
+        "crop": [
+          467.2611999511719,
+          42.52265930175781,
+          547.0868530273438,
+          105.58932495117188
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 181,
+        "height": 143,
+        "source_sha256": "d4b03045a46c879d40f8fb60ecc9654c64bceec3f48d9f51f871bc03575d36a3",
+        "source_image_sha256": "d8424b8ca8b435808c22f0fbe0a36907ef69c269d9bf12ea63d9f4e198d9fe29",
+        "source_image_rgb_sha256": "5e79a1230a7387c45a1b679491b53d3fd419358a76645ef5d5a4e748dca0868e",
+        "source_member": "boundary.png",
+        "original_url": "files/d8424b8ca8b435808c22f0fbe0a36907ef69c269d9bf12ea63d9f4e198d9fe29.png",
+        "original_class": "reviewed-figure",
+        "original_image_bytes": 34314,
+        "additional_published_image_bytes": 0
+      },
+      {
+        "key": "embedded-b8915e6cc07e",
+        "kind": "embedded_image",
+        "pdf_url": "previews/4b73c1ce362f275eab64.pdf",
+        "pdf_sha256": "846c13c6a5412b5bd0a92b286798329f9a8bc72cac0668da74790843a995a814",
+        "pdf_pages": 17,
+        "page": 6,
+        "crop": [
+          422.36224365234375,
+          410.6055908203125,
+          547.0869140625,
+          538.8036499023438
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 395,
+        "height": 406,
+        "source_sha256": "d4b03045a46c879d40f8fb60ecc9654c64bceec3f48d9f51f871bc03575d36a3",
+        "source_image_sha256": "b8915e6cc07e38e461331db1b85617f54993917854ba2e149fcdacb7f2eff630",
+        "source_image_rgb_sha256": "f4b068bc1b40648bd3592292eeb453adad30115185053c8b5f5dd954b67c90eb",
+        "source_member": "convexball.png",
+        "original_url": "files/b8915e6cc07e38e461331db1b85617f54993917854ba2e149fcdacb7f2eff630.png",
+        "original_class": "reviewed-figure",
+        "original_image_bytes": 46459,
+        "additional_published_image_bytes": 0
+      },
+      {
+        "key": "embedded-f01171eaf197",
+        "kind": "embedded_image",
+        "pdf_url": "previews/4b73c1ce362f275eab64.pdf",
+        "pdf_sha256": "846c13c6a5412b5bd0a92b286798329f9a8bc72cac0668da74790843a995a814",
+        "pdf_pages": 17,
+        "page": 7,
+        "crop": [
+          53.179019927978516,
+          56.621917724609375,
+          542.0977783203125,
+          261.55169677734375
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 1880,
+        "height": 788,
+        "source_sha256": "d4b03045a46c879d40f8fb60ecc9654c64bceec3f48d9f51f871bc03575d36a3",
+        "source_image_sha256": "f01171eaf197ffa907dbb5afa372bc3cfaf2c216ebbc61dd6b2cf37ff6bfd0b0",
+        "source_image_rgb_sha256": "b358d176c55f900ba438cf6e9b14c49ad78f6425ec1c6790889619037955d1ad",
+        "source_member": "map10.png",
+        "original_url": "files/f01171eaf197ffa907dbb5afa372bc3cfaf2c216ebbc61dd6b2cf37ff6bfd0b0.png",
+        "original_class": "reviewed-figure",
+        "original_image_bytes": 409523,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图"
+      },
+      {
+        "key": "embedded-a9d86f6d07c3",
+        "kind": "embedded_image",
+        "pdf_url": "previews/4b73c1ce362f275eab64.pdf",
+        "pdf_sha256": "846c13c6a5412b5bd0a92b286798329f9a8bc72cac0668da74790843a995a814",
+        "pdf_pages": 17,
+        "page": 12,
+        "crop": [
+          162.406494140625,
+          381.6199951171875,
+          199.2569580078125,
+          406.1869812011719
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 72,
+        "height": 48,
+        "source_sha256": "d4b03045a46c879d40f8fb60ecc9654c64bceec3f48d9f51f871bc03575d36a3",
+        "source_image_sha256": "a9d86f6d07c330586f040e25e863119fa9cdf25cb6d2a3c43e4e427f69c5e346",
+        "source_image_rgb_sha256": "3a18318999db9235b726f859efa27fd0ccec22888a14c8102cc8549addaacd18",
+        "source_member": "inverse-graph.png",
+        "original_url": "files/a9d86f6d07c330586f040e25e863119fa9cdf25cb6d2a3c43e4e427f69c5e346.png",
+        "original_class": "source-trio-inverse",
+        "original_image_bytes": 4079,
+        "additional_published_image_bytes": 0
+      },
+      {
+        "key": "embedded-1b9c47b562fc",
+        "kind": "embedded_image",
+        "pdf_url": "previews/4b73c1ce362f275eab64.pdf",
+        "pdf_sha256": "846c13c6a5412b5bd0a92b286798329f9a8bc72cac0668da74790843a995a814",
+        "pdf_pages": 17,
+        "page": 15,
+        "crop": [
+          48.18898010253906,
+          42.521385192871094,
+          98.08190155029297,
+          90.73723602294922
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 119,
+        "height": 115,
+        "source_sha256": "d4b03045a46c879d40f8fb60ecc9654c64bceec3f48d9f51f871bc03575d36a3",
+        "source_image_sha256": "1b9c47b562fc4bf2d7337a4ff09549791d6d6cd5329c1bfc490b0d178dc33410",
+        "source_image_rgb_sha256": "0e519e21e3b3afe137d2fd0bd56e8a8a3fb014dd9689fdf100d1e718ecd7eaa8",
+        "source_member": "localball.png",
+        "original_url": "files/1b9c47b562fc4bf2d7337a4ff09549791d6d6cd5329c1bfc490b0d178dc33410.png",
+        "original_class": "reviewed-figure",
+        "original_image_bytes": 24396,
+        "additional_published_image_bytes": 0
+      }
+    ]
+  },
+  "b4255c39e113ceb9f24b": {
+    "source_sha256": "ab09900910002acf5b83e0435b643bef08dd89944fe0a8d9beeff6ba26f199e5",
+    "digest": "d6686c076a520dfe61b032858f38ba41b7270406f27d28fb4ef801d2fd8715fb",
+    "headings": [
+      {
+        "id": "frenet-formula",
+        "name": "Frenet formula",
+        "level": 1
+      },
+      {
+        "id": "一空间曲线局部理论",
+        "name": "一、空间曲线局部理论",
+        "level": 1
+      },
+      {
+        "id": "正则参数曲线弧长参数",
+        "name": "1. 正则参数曲线，弧长参数",
+        "level": 2
+      },
+      {
+        "id": "正则曲线的一些数值及-frenet-标架",
+        "name": "2. 正则曲线的一些数值及 Frenet 标架",
+        "level": 2
+      },
+      {
+        "id": "空间曲线的标准形式",
+        "name": "3. 空间曲线的标准形式",
+        "level": 2
+      },
+      {
+        "id": "平面曲线",
+        "name": "4. 平面曲线",
+        "level": 1
+      },
+      {
+        "id": "空间曲线的基本定理",
+        "name": "5. 空间曲线的基本定理",
+        "level": 1
+      },
+      {
+        "id": "证",
+        "name": "证",
+        "level": 2
+      },
+      {
+        "id": "习题-1.1",
+        "name": "习题 1.1",
+        "level": 2
+      },
+      {
+        "id": "习题-1.2",
+        "name": "习题 1.2",
+        "level": 2
+      },
+      {
+        "id": "习题-1.3",
+        "name": "习题 1.3",
+        "level": 2
+      },
+      {
+        "id": "习题-1.4",
+        "name": "习题 1.4",
+        "level": 2
+      },
+      {
+        "id": "习题-1.5",
+        "name": "习题 1.5　???",
+        "level": 2
+      },
+      {
+        "id": "习题-1.6",
+        "name": "习题 1.6",
+        "level": 2
+      },
+      {
+        "id": "二正则参数曲面局部理论",
+        "name": "二、正则参数曲面（局部理论）",
+        "level": 1
+      },
+      {
+        "id": "正则参数曲面",
+        "name": "1. 正则参数曲面",
+        "level": 2
+      },
+      {
+        "id": "第一基本形式",
+        "name": "第一基本形式",
+        "level": 2
+      },
+      {
+        "id": "gauss-映照",
+        "name": "2. Gauss 映照",
+        "level": 2
+      },
+      {
+        "id": "命题",
+        "name": "命题",
+        "level": 2
+      },
+      {
+        "id": "第二基本形式",
+        "name": "第二基本形式",
+        "level": 1
+      },
+      {
+        "id": "曲面的局部标准形式",
+        "name": "曲面的局部标准形式",
+        "level": 1
+      },
+      {
+        "id": "命题-1",
+        "name": "命题",
+        "level": 2
+      },
+      {
+        "id": "曲面上的特殊曲线",
+        "name": "3. 曲面上的特殊曲线",
+        "level": 1
+      },
+      {
+        "id": "曲率线",
+        "name": "（1）曲率线",
+        "level": 2
+      },
+      {
+        "id": "渐近线",
+        "name": "（2）渐近线",
+        "level": 2
+      },
+      {
+        "id": "测地线",
+        "name": "（3）测地线",
+        "level": 2
+      },
+      {
+        "id": "一些特殊曲面",
+        "name": "4. 一些特殊曲面",
+        "level": 1
+      },
+      {
+        "id": "极小曲面",
+        "name": "极小曲面",
+        "level": 2
+      },
+      {
+        "id": "定理几何意义",
+        "name": "定理（几何意义）",
+        "level": 2
+      },
+      {
+        "id": "等温参数",
+        "name": "等温参数",
+        "level": 2
+      },
+      {
+        "id": "推论",
+        "name": "推论",
+        "level": 2
+      },
+      {
+        "id": "推论构造极小曲面",
+        "name": "推论（构造极小曲面）",
+        "level": 2
+      },
+      {
+        "id": "向量场",
+        "name": "5. 向量场",
+        "level": 1
+      },
+      {
+        "id": "定理",
+        "name": "定理",
+        "level": 2
+      },
+      {
+        "id": "首积分",
+        "name": "首积分",
+        "level": 2
+      },
+      {
+        "id": "特殊参数的构造",
+        "name": "特殊参数的构造",
+        "level": 2
+      },
+      {
+        "id": "section",
+        "name": "2.1（2）",
+        "level": 1
+      },
+      {
+        "id": "tchebyshef-网",
+        "name": "2.2 Tchebyshef 网",
+        "level": 1
+      },
+      {
+        "id": "section-1",
+        "name": "2.3",
+        "level": 1
+      },
+      {
+        "id": "旋转曲面",
+        "name": "2.4 旋转曲面",
+        "level": 1
+      },
+      {
+        "id": "section-2",
+        "name": "2.5",
+        "level": 1
+      },
+      {
+        "id": "euler",
+        "name": "2.6 Euler",
+        "level": 1
+      },
+      {
+        "id": "section-3",
+        "name": "2.7",
+        "level": 1
+      },
+      {
+        "id": "section-4",
+        "name": "2.8",
+        "level": 1
+      },
+      {
+        "id": "section-5",
+        "name": "2.9",
+        "level": 1
+      },
+      {
+        "id": "section-6",
+        "name": "2.13",
+        "level": 1
+      },
+      {
+        "id": "section-7",
+        "name": "2.11",
+        "level": 1
+      },
+      {
+        "id": "section-8",
+        "name": "2.12",
+        "level": 1
+      }
+    ],
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
   }
 }
