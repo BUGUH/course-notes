@@ -69,66 +69,6 @@
       }
     ]
   },
-  "cff61faa3d04bcce4648": {
-    "ratio": 0.70708,
-    "outline": [
-      {
-        "label": "2.24",
-        "page": 1,
-        "level": 1
-      },
-      {
-        "label": "3.3",
-        "page": 2,
-        "level": 1
-      },
-      {
-        "label": "3.23",
-        "page": 8,
-        "level": 1
-      },
-      {
-        "label": "3.31",
-        "page": 11,
-        "level": 1
-      },
-      {
-        "label": "4.7 二重积分与二次积分",
-        "page": 13,
-        "level": 1
-      },
-      {
-        "label": "4.14 反常重积分",
-        "page": 15,
-        "level": 1
-      },
-      {
-        "label": "5.5 曲线积分与曲面积分",
-        "page": 17,
-        "level": 1
-      },
-      {
-        "label": "二、曲面积分",
-        "page": 18,
-        "level": 2
-      },
-      {
-        "label": "三维版本的 Green 公式",
-        "page": 19,
-        "level": 2
-      },
-      {
-        "label": "5.19",
-        "page": 20,
-        "level": 1
-      },
-      {
-        "label": "6.2",
-        "page": 23,
-        "level": 1
-      }
-    ]
-  },
   "7fa174f6b41a6f914bb5": {
     "ratio": 0.70708,
     "outline": []
