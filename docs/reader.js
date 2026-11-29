@@ -301,7 +301,7 @@ async function showPdfFigure(host) {
   if (!Number.isInteger(count)||count<1||!Number.isInteger(pageNumber) || pageNumber<1 || pageNumber>count || crop.length!==4 || crop.some(n=>!Number.isFinite(n)) || canvas.width<1 || canvas.width>4096 || canvas.height<1 || canvas.height>4096) throw Error('Invalid original figure bounds');
   if(host.dataset.embeddedImage==='true') {
     if(host.hasAttribute('data-encoded-offset'))await drawEncodedSourceImage(canvas,host.dataset.pdf,host.dataset.pdfSha256,
-      {offset:Number(host.dataset.encodedOffset),length:Number(host.dataset.encodedLength),mime:'image/jpeg',sha256:host.dataset.sourceImageSha256},host.dataset.sourceImageRgb);
+      {offset:Number(host.dataset.encodedOffset),length:Number(host.dataset.encodedLength),mime:'image/jpeg',sha256:host.dataset.encodedSha256||host.dataset.sourceImageSha256},host.dataset.sourceImageRgb);
     else await drawEmbeddedSourceImage(canvas,host.dataset.pdf,host.dataset.pdfSha256,pageNumber,count,host.dataset.sourceImageRgb);
     host.dataset.rendered='true';host.querySelector('.source-figure-status').hidden=true;
     const zoom=host.querySelector('.source-figure-zoom');if(zoom)zoom.disabled=false;

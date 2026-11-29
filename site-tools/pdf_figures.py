@@ -31,6 +31,8 @@ def validate(figures,row):
                     assert type(f['encoded_image_offset']) is int and f['encoded_image_offset']>=0
                     assert type(f['encoded_image_bytes']) is int and f['encoded_image_bytes']>0
                     assert f['encoded_image_mime']=='image/jpeg'
+                    if 'encoded_image_sha256' in f:
+                        assert re.fullmatch(r'[0-9a-f]{64}',f['encoded_image_sha256'])
         else:
             assert f['kind']=='vector_page'
             assert re.fullmatch(r'[0-9a-f]{64}',f['source_tikz_sha256'])
@@ -44,6 +46,8 @@ def figure_html(f):
     uri='../'+f['pdf_url'];page=str(f['page'])
     if f.get('kind')=='embedded_image':
         encoded=('data-encoded-offset="'+str(f['encoded_image_offset'])+'" data-encoded-length="'+str(f['encoded_image_bytes'])+'" ') if 'encoded_image_offset' in f else ''
+        if 'encoded_image_sha256' in f:
+            encoded+='data-encoded-sha256="'+f['encoded_image_sha256']+'" '
         result=(f'<span class="source-pdf-figure" data-figure="{escape(f["key"],quote=True)}" data-embedded-image="true" '+
             f'data-pdf="{escape(uri,quote=True)}" data-pdf-sha256="{f["pdf_sha256"]}" data-pdf-pages="{f["pdf_pages"]}" '+
             f'data-pdf-page="{page}" data-pdf-crop="{crop}" data-source-image-sha256="{f["source_image_sha256"]}" '+

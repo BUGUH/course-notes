@@ -14,6 +14,11 @@ from urllib.parse import quote, unquote
 
 def esc(val):return escape(str(val),quote=True)
 def size(n):return f"{n/1_000_000:.2f} MB" if n>=1_000_000 else f"{max(1,round(n/1000))} KB"
+
+def versioned_asset(root,name):
+    assert name in ('style.css','reader.js')
+    data=(Path(__file__).resolve().parent.parent/'docs'/name).read_bytes().replace(b'\r\n',b'\n')
+    return root+name+'?v='+hashlib.sha256(data).hexdigest()[:16]
 def opts(values):return "".join(f'<option value="{esc(v)}">{esc(v)}</option>' for v in values)
 def ranges(nums):
     spans=[]
@@ -39,7 +44,7 @@ def document(title,body,root="",article=False):
     nav=f'<nav class="mainnav" id="site-navigation" aria-label="站点导航"><a href="{root}index.html">资料库</a><a href="{root}courses.html">课程</a><a href="{root}series.html">系列</a><a href="{root}categories.html">分类</a><a href="{root}tags.html">标签</a></nav>'
     tools=f'<div class="tools"><a class="search-link" href="{root}index.html#q" aria-label="搜索资料">⌕</a><button type="button" id="theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button><button type="button" class="menu-toggle" id="menu-toggle" aria-label="展开站点导航" aria-expanded="false" aria-controls="site-navigation">☰</button></div>'
     header=f'<header class="site-head"><div class="head-inner">{brand}{nav}{tools}</div></header>'
-    return f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>{esc(title)} · BUGUH 学习笔记</title><link rel="stylesheet" href="{root}style.css"><link rel="alternate" type="application/rss+xml" title="BUGUH 学习笔记" href="{root}feed.xml"><script src="{root}preferences.js"></script></head><body><a class="skip" href="#main">跳到正文</a>{header}<main id="main" class="shell">{body}</main><footer><span>BUGUH · 学习笔记</span><nav aria-label="更多入口"><a href="{root}archive.html">归档</a> · <a href="{root}feed.xml">RSS</a> · <a href="https://github.com/BUGUH/course-notes">GitHub</a></nav></footer></body></html>'
+    return f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>{esc(title)} · BUGUH 学习笔记</title><link rel="stylesheet" href="{versioned_asset(root,"style.css")}"><link rel="alternate" type="application/rss+xml" title="BUGUH 学习笔记" href="{root}feed.xml"><script src="{root}preferences.js"></script></head><body><a class="skip" href="#main">跳到正文</a>{header}<main id="main" class="shell">{body}</main><footer><span>BUGUH · 学习笔记</span><nav aria-label="更多入口"><a href="{root}archive.html">归档</a> · <a href="{root}feed.xml">RSS</a> · <a href="https://github.com/BUGUH/course-notes">GitHub</a></nav></footer></body></html>'
 
 def linkrow(name,url,count):
     return f'<a class="listlink" href="{esc(url)}"><span>{esc(name)}</span><small>{count} 份</small></a>'
@@ -229,7 +234,7 @@ def article(docs,r,group,previews,meta,fragment,discovery=None,book=None,chapter
             other=book[index]
             return f'<a href="{other["slug"]}.html"><small>{label}</small><strong>{esc(other["name"])}</strong></a>'
         prevnext='<nav class="prevnext chapter-nav" aria-label="本份资料上下节">'+next_section(chapter["position"]-2,"上一节")+next_section(chapter["position"],"下一节")+'</nav>'
-    script='<script type="module" src="../reader.js"></script>'
+    script=f'<script type="module" src="{versioned_asset("../","reader.js")}"></script>'
     page=back+'<div class="reading-grid"><article>'+top+html+download+prevnext+'</article>'+toc+'</div>'+script
     filename=chapter["slug"] if chapter else rid
     (docs/"articles"/(filename+".html")).write_text(document(title,page,base,True),encoding="utf8")

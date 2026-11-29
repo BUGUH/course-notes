@@ -396,3 +396,5 @@ h1 {
 .prose .source-hw6-empty-template mtd{border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:.2rem .7rem}
 .prose .source-hw6-empty-template mtr:first-child>mtd{border-top:1px solid var(--ink)}
 .prose .source-hw6-empty-template mtd:first-child{border-left:1px solid var(--ink)}
+.source-pdf-figure[data-figure="embedded-18bef734f2e0"] canvas.source-homework-complete-figure{width:min(100%,407.04px)}
+.source-pdf-figure[data-figure="embedded-e4c3301dacf6"] canvas.source-homework-complete-figure{width:min(100%,368.64px)}
