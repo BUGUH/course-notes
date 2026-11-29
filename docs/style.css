@@ -402,3 +402,12 @@ h1 {
 .source-pdf-figure[data-figure="embedded-2a847d20a7e4"] canvas.source-homework-complete-figure{width:min(100%,368.64px)}
 .source-pdf-figure[data-figure="embedded-4e7133c71fa5"] canvas.source-homework-complete-figure{width:min(100%,368.64px)}
 .source-pdf-figure[data-figure="embedded-318f39d1d015"] canvas.source-homework-complete-figure{width:min(100%,368.64px)}
+
+.prose .source-fluid-original-frame{display:inline-block;border:1px solid rgb(0,133,255);padding:.02em .24em;line-height:1.2}
+.prose{--fluid-paper-ink:rgb(0,0,0)}
+.prose [style="color: rgb(0,0,0)"]{--fluid-paper-ink:rgb(0,0,0)}
+.prose [style="color: rgb(0,85,164)"]{--fluid-paper-ink:rgb(0,85,164)}
+.prose [style="color: rgb(0,133,255)"]{--fluid-paper-ink:rgb(0,133,255)}
+.prose [style="color: rgb(191,85,255)"]{--fluid-paper-ink:rgb(191,85,255)}
+.prose [data-fluid-paper],.prose [data-fluid-paper] *{color:var(--fluid-paper-ink)!important}
+:root[data-theme=dark] .prose .source-fluid-gray{color:#bdc3ce!important}
