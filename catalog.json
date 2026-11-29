@@ -2917,21 +2917,6 @@
           "height": 91
         }
       ]
-    },
-    {
-      "id": "3dbf400f974d7988744d",
-      "title": "E-I 平衡网络与图像的重构",
-      "course": "专业研讨课（三）",
-      "term": "Overleaf",
-      "type": "大作业",
-      "format": "PDF",
-      "ext": ".pdf",
-      "bytes": 3372579,
-      "pages": 18,
-      "sha256": "d78b1f0ec236b9d71aace3d1499cd176677f2a6127e2af2d4e566373385d6b85",
-      "url": "files/d78b1f0ec236b9d71aace3d1499cd176677f2a6127e2af2d4e566373385d6b85.pdf",
-      "reviewed": true,
-      "coauthored": true
     }
   ],
   "packs": [
@@ -2996,13 +2981,6 @@
         "b5f34d6244101962916158125dcbec2fab6ad5f141ec08f7ab84e1ae2c52ed14.pdf": "b5f34d6244101962916158125dcbec2fab6ad5f141ec08f7ab84e1ae2c52ed14",
         "c8a4bd1681e316e2a18c1490d8a2dd40897b4b9c0bd7508cc1d2bebceec2acf0.pdf": "c8a4bd1681e316e2a18c1490d8a2dd40897b4b9c0bd7508cc1d2bebceec2acf0",
         "d527d86991647a17eb27b9d3774434e95c5d323b401525564b32fbbda574f110.pdf": "d527d86991647a17eb27b9d3774434e95c5d323b401525564b32fbbda574f110"
-      }
-    },
-    {
-      "name": "notes-6e26588eb9ed50fe.zip",
-      "sha": "6e26588eb9ed50fee79a0a5deed8092c477662b59e9873a2654d84b9afa64b7c",
-      "members": {
-        "d78b1f0ec236b9d71aace3d1499cd176677f2a6127e2af2d4e566373385d6b85.pdf": "d78b1f0ec236b9d71aace3d1499cd176677f2a6127e2af2d4e566373385d6b85"
       }
     },
     {
