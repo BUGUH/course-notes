@@ -1545,39 +1545,64 @@
     },
     {
       "id": "1b4be49019fc8fc6abc9",
-      "title": "HW3（选页）",
+      "title": "HW3",
       "course": "科学计算",
       "term": "大四上",
       "type": "作业",
       "format": "PDF",
       "ext": ".pdf",
-      "bytes": 105085,
-      "pages": 3,
-      "sha256": "d80ee2ddfe0aeda20c347e344fb368e072a3947ed86e2d3e1516fd2b0745256a",
+      "bytes": 179452,
+      "pages": 7,
+      "sha256": "e8cdb63509b39d5f96d8e56653c80afb0327aee9a5201886be62246648543b2b",
       "original_pages": 6,
-      "source_pages": [
-        2,
-        3,
-        4
-      ],
       "url": "previews/1b4be49019fc8fc6abc9.pdf",
       "corrected": true,
-      "typeset_source_sha256": "3fcc4620a03d781341c04f848e4fc97f9e12f9d433173d405aced884b44a7211",
-      "asset_name": "d80ee2ddfe0aeda20c347e344fb368e072a3947ed86e2d3e1516fd2b0745256a.pdf",
+      "typeset_source_sha256": "d7d8e17f4b57b52a6d64e99c16d4cae8ea19fa964b3ecb0676d9546a16e89400",
+      "asset_name": "e8cdb63509b39d5f96d8e56653c80afb0327aee9a5201886be62246648543b2b.pdf",
       "reviewed": true,
       "web_pdf_figures": [
+        {
+          "key": "embedded-44a32510068e",
+          "kind": "embedded_image",
+          "pdf_url": "previews/1b4be49019fc8fc6abc9.pdf",
+          "pdf_sha256": "e8cdb63509b39d5f96d8e56653c80afb0327aee9a5201886be62246648543b2b",
+          "pdf_pages": 7,
+          "page": 3,
+          "crop": [
+            195.25213623046875,
+            571.68212890625,
+            400.0239562988281,
+            767.9806518554688
+          ],
+          "page_size": [
+            595.280029296875,
+            841.8900146484375
+          ],
+          "width": 580,
+          "height": 556,
+          "source_sha256": "d7d8e17f4b57b52a6d64e99c16d4cae8ea19fa964b3ecb0676d9546a16e89400",
+          "source_image_sha256": "44a32510068ee7cf33f84fe40b4ec36d84cdfb4c2324ca06b2d73a1658ab9927",
+          "source_image_rgb_sha256": "8a900b70bd697dc322dec1481f8cea711c25e5b7b9f3058d42145649ade179ac",
+          "source_member": "question6-original-springs.png",
+          "original_url": "files/44a32510068ee7cf33f84fe40b4ec36d84cdfb4c2324ca06b2d73a1658ab9927.png",
+          "original_class": "source-homework-complete-figure",
+          "original_image_bytes": 62911,
+          "additional_published_image_bytes": 0,
+          "zoomable": true,
+          "original_title": "原题弹簧连接图"
+        },
         {
           "key": "embedded-3fd3d82a6e52",
           "kind": "embedded_image",
           "pdf_url": "previews/1b4be49019fc8fc6abc9.pdf",
-          "pdf_sha256": "d80ee2ddfe0aeda20c347e344fb368e072a3947ed86e2d3e1516fd2b0745256a",
-          "pdf_pages": 3,
-          "page": 3,
+          "pdf_sha256": "e8cdb63509b39d5f96d8e56653c80afb0327aee9a5201886be62246648543b2b",
+          "pdf_pages": 7,
+          "page": 6,
           "crop": [
-            302.39739990234375,
-            89.44180297851562,
-            535.7485961914062,
-            272.6737060546875
+            59.52756118774414,
+            207.78656005859375,
+            292.8787841796875,
+            391.0184631347656
           ],
           "page_size": [
             595.280029296875,
@@ -1585,17 +1610,19 @@
           ],
           "width": 866,
           "height": 680,
-          "source_sha256": "3fcc4620a03d781341c04f848e4fc97f9e12f9d433173d405aced884b44a7211",
+          "source_sha256": "d7d8e17f4b57b52a6d64e99c16d4cae8ea19fa964b3ecb0676d9546a16e89400",
           "source_image_sha256": "3fd3d82a6e52ebe547233f1100d0a9a935bd4d5048e834a833893894730c6ea1",
           "source_image_rgb_sha256": "84cbe8cdf39c1b8621e24d81d8a506f022f3971f69bbb9f2e2775cc0008555c2",
-          "original_url": "files/3fd3d82a6e52ebe547233f1100d0a9a935bd4d5048e834a833893894730c6ea1.png",
-          "original_class": "reviewed-figure",
-          "additional_published_image_bytes": 0,
           "source_member": "1b4be49019fc8fc6abc9-fig1.png",
-          "original_image_bytes": 67663
+          "original_url": "files/3fd3d82a6e52ebe547233f1100d0a9a935bd4d5048e834a833893894730c6ea1.png",
+          "original_class": "source-homework-complete-figure",
+          "original_image_bytes": 67663,
+          "additional_published_image_bytes": 0,
+          "zoomable": true,
+          "original_title": "原作答特征向量图"
         }
       ],
-      "web_reading": "files/2869c5cba63e08a5188b7a588fbf52e97dd54264b556813bb8a1fe5bb85e037c.html"
+      "web_reading": "files/fa15194113a713794011732efef3889eb2214c381259d67af0ee08123482eb4d.html"
     },
     {
       "id": "aef3eb03334733878679",
@@ -2750,8 +2777,8 @@
   ],
   "packs": [
     {
-      "name": "notes-3fc6bc0249c1a3bf.zip",
-      "sha": "3fc6bc0249c1a3bfd8f2def9eb147b844c652b329338b74e652fa653482a82be",
+      "name": "notes-92480098728d06d4.zip",
+      "sha": "92480098728d06d4b2540e0c1e15c572d8d8c08250f99a236da30b049801c8b1",
       "members": {
         "f2232057e1af0aebc878880ea90199e2a5544f5dd7a873a09724ce22799bb2cb.pdf": "f2232057e1af0aebc878880ea90199e2a5544f5dd7a873a09724ce22799bb2cb",
         "8be222d24f863da38777bf088bc82cccaa2cb424ef267f4cb6dd24b40d821b0d.pdf": "8be222d24f863da38777bf088bc82cccaa2cb424ef267f4cb6dd24b40d821b0d",
@@ -2768,7 +2795,7 @@
         "1177af5c320c353e82034289af9570a0c2e446ab37536736c2c40c8d61ab8d25.pdf": "1177af5c320c353e82034289af9570a0c2e446ab37536736c2c40c8d61ab8d25",
         "d527d86991647a17eb27b9d3774434e95c5d323b401525564b32fbbda574f110.pdf": "d527d86991647a17eb27b9d3774434e95c5d323b401525564b32fbbda574f110",
         "109c22e5a1ff315644927a1d59700af3752eaeba6a6b5d192d2a4ee4b59bca46.pdf": "109c22e5a1ff315644927a1d59700af3752eaeba6a6b5d192d2a4ee4b59bca46",
-        "d80ee2ddfe0aeda20c347e344fb368e072a3947ed86e2d3e1516fd2b0745256a.pdf": "d80ee2ddfe0aeda20c347e344fb368e072a3947ed86e2d3e1516fd2b0745256a",
+        "e8cdb63509b39d5f96d8e56653c80afb0327aee9a5201886be62246648543b2b.pdf": "e8cdb63509b39d5f96d8e56653c80afb0327aee9a5201886be62246648543b2b",
         "2b50ab0bcd7658884c2ca2c1fdf3590761fa560d161bc486343a278fe79e37b5.pdf": "2b50ab0bcd7658884c2ca2c1fdf3590761fa560d161bc486343a278fe79e37b5",
         "9ca9511e5f6222b8c076475d7bdc07d610411b63f86f931500cd334afb75c4a4.pdf": "9ca9511e5f6222b8c076475d7bdc07d610411b63f86f931500cd334afb75c4a4",
         "d8a64e020eba48d41cd881d9d26cd23ea7796f059bbe13c1e8f1e3ec907347ed.pdf": "d8a64e020eba48d41cd881d9d26cd23ea7796f059bbe13c1e8f1e3ec907347ed",
@@ -2786,8 +2813,8 @@
       }
     },
     {
-      "name": "notes-1cfe2d1b18399eda.zip",
-      "sha": "1cfe2d1b18399eda2bbfd467659b96b48f5b2b2e603d68a1cbf432579e13a2f7",
+      "name": "notes-d337c463aa5788a8.zip",
+      "sha": "d337c463aa5788a8220fa466ec3784f3ac4c32a13a239fbcf7b53a8ee04b27a0",
       "members": {
         "3d01f795c8df9ca744eabe8440ebfb335c60c23ddc57fe2721314ec36089f848.html": "3d01f795c8df9ca744eabe8440ebfb335c60c23ddc57fe2721314ec36089f848",
         "f4c42b8a8d755381dc2bacd9db5d4b30471d8e8b01e181b58e06eb3b26291120.html": "f4c42b8a8d755381dc2bacd9db5d4b30471d8e8b01e181b58e06eb3b26291120",
@@ -2801,7 +2828,7 @@
         "b5fc1260f0fe1f225c08506bb10aef09f741407dd87e78ed549892e7e47d7997.html": "b5fc1260f0fe1f225c08506bb10aef09f741407dd87e78ed549892e7e47d7997",
         "00f2df251fbf4b856555052ccc32f2532c2b2f5d46c7c6a7790f3024d25a76f2.html": "00f2df251fbf4b856555052ccc32f2532c2b2f5d46c7c6a7790f3024d25a76f2",
         "8d25c6cf82af535a195244822f74a68db076258b9a6f5fd0f903c18eacc9c684.html": "8d25c6cf82af535a195244822f74a68db076258b9a6f5fd0f903c18eacc9c684",
-        "2869c5cba63e08a5188b7a588fbf52e97dd54264b556813bb8a1fe5bb85e037c.html": "2869c5cba63e08a5188b7a588fbf52e97dd54264b556813bb8a1fe5bb85e037c",
+        "fa15194113a713794011732efef3889eb2214c381259d67af0ee08123482eb4d.html": "fa15194113a713794011732efef3889eb2214c381259d67af0ee08123482eb4d",
         "7852908fc0162c4634373f1dc015474e2f2bfb7e28b90e71be92af04af3843b2.html": "7852908fc0162c4634373f1dc015474e2f2bfb7e28b90e71be92af04af3843b2",
         "1ff69d9625cbac65c75eff515cea3aac1da8a9c37395cc79ed213746d1a72850.html": "1ff69d9625cbac65c75eff515cea3aac1da8a9c37395cc79ed213746d1a72850",
         "1c395ec6cdffb71c1aabb8172a5f46538189fc6a5169508c4ad939381add10e4.html": "1c395ec6cdffb71c1aabb8172a5f46538189fc6a5169508c4ad939381add10e4",

@@ -48,7 +48,7 @@ def restore(pack):
         with zipfile.ZipFile(archive) as z:
             if set(z.namelist())!=set(pack["members"]): raise ValueError("Unexpected bundle contents")
             for name, expected in pack["members"].items():
-                if not re.fullmatch(r"[0-9a-f]{64}\.(pdf|zip|tex|goodnotes|html|png|jpg)",name): raise ValueError("Invalid asset name")
+                if not re.fullmatch(r"[0-9a-f]{64}\.(pdf|zip|tex|goodnotes|html|png|jpg|webp)",name): raise ValueError("Invalid asset name")
                 dst=DOCS/"files"/name
                 with z.open(name) as src,dst.open("wb") as out: shutil.copyfileobj(src,out)
                 if sha(dst)!=expected: raise ValueError("Asset digest mismatch")

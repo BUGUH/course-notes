@@ -19,20 +19,7 @@ const doc = document.querySelector('.facsimile');
 for (const figure of document.querySelectorAll('.source-pdf-figure')) {
   figure.querySelector('.source-figure-zoom')?.addEventListener('click',event=>{
     if (figure.dataset.rendered!=='true') return;
-    const source=figure.querySelector('canvas'),dialog=document.createElement('dialog');
-    dialog.className='source-figure-dialog';dialog.setAttribute('aria-label',figure.dataset.figureTitle||'原图');
-    const header=document.createElement('div');header.className='source-figure-dialog-head';
-    const title=document.createElement('strong');title.textContent=figure.dataset.figureTitle||'原图';
-    const close=document.createElement('button');close.type='button';close.textContent='关闭';
-    close.addEventListener('click',()=>dialog.close());header.append(title,close);
-    const area=document.createElement('div');area.className='source-figure-zoom-area';
-    const image=document.createElement('canvas');image.width=source.width;image.height=source.height;
-    image.setAttribute('role','img');image.setAttribute('aria-label',title.textContent);
-    image.getContext('2d',{alpha:false}).drawImage(source,0,0);area.append(image);dialog.append(header,area);
-    const previousOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
-    const trigger=event.currentTarget;
-    dialog.addEventListener('close',()=>{document.body.style.overflow=previousOverflow;dialog.remove();trigger.focus({preventScroll:true});},{once:true});
-    document.body.append(dialog);dialog.showModal();close.focus();
+    openOriginalImage(figure.querySelector('canvas'),event.currentTarget,figure.dataset.figureTitle||'原图');
   });
   const observer = new IntersectionObserver(entries => {
     if (!entries.some(entry => entry.isIntersecting)) return;
@@ -45,6 +32,26 @@ for (const figure of document.querySelectorAll('.source-pdf-figure')) {
     });
   }, {rootMargin:'80% 0px'});
   observer.observe(figure.querySelector('canvas'));
+}
+for(const host of document.querySelectorAll('.source-image-view')) {
+  const image=host.querySelector('img'),button=host.querySelector('.source-image-zoom');
+  const loaded=()=>{if(image.naturalWidth>0&&image.naturalHeight>0)button.disabled=false;};
+  image.addEventListener('load',loaded);if(image.complete)loaded();
+  button.addEventListener('click',event=>{if(image.complete&&image.naturalWidth>0)openOriginalImage(image,event.currentTarget,host.dataset.imageTitle||'原图');});
+}
+function openOriginalImage(source,trigger,label) {
+  const dialog=document.createElement('dialog');dialog.className='source-figure-dialog';dialog.setAttribute('aria-label',label);
+  const header=document.createElement('div');header.className='source-figure-dialog-head';
+  const title=document.createElement('strong');title.textContent=label;
+  const close=document.createElement('button');close.type='button';close.textContent='关闭';
+  close.addEventListener('click',()=>dialog.close());header.append(title,close);
+  const area=document.createElement('div');area.className='source-figure-zoom-area';
+  const image=document.createElement('canvas');image.width=source.naturalWidth||source.width;image.height=source.naturalHeight||source.height;
+  image.setAttribute('role','img');image.setAttribute('aria-label',label);
+  image.getContext('2d',{alpha:false}).drawImage(source,0,0);area.append(image);dialog.append(header,area);
+  const previousOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
+  dialog.addEventListener('close',()=>{document.body.style.overflow=previousOverflow;dialog.remove();trigger.focus({preventScroll:true});},{once:true});
+  document.body.append(dialog);dialog.showModal();close.focus();
 }
 if (!doc) {
   const headings = tocLinks.map(a => document.getElementById(decodeURIComponent(a.hash.slice(1)))).filter(Boolean);

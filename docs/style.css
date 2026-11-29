@@ -227,3 +227,152 @@ h1 {
 .prose :is(img[src$="a9d86f6d07c330586f040e25e863119fa9cdf25cb6d2a3c43e4e427f69c5e346.png"],canvas[data-original-img-src$="a9d86f6d07c330586f040e25e863119fa9cdf25cb6d2a3c43e4e427f69c5e346.png"]){width:49.13385827px}
 .prose :is(img[src$="1b9c47b562fc4bf2d7337a4ff09549791d6d6cd5329c1bfc490b0d178dc33410.png"],canvas[data-original-img-src$="1b9c47b562fc4bf2d7337a4ff09549791d6d6cd5329c1bfc490b0d178dc33410.png"]){width:76.8px}
 /* End reviewed revision trio. */
+
+/* Reviewed final four readings: original colors and figure dimensions. */
+:root{--pen-course-0:rgb(23,107,167);--pen-course-1:rgb(189,48,59);--pen-course-2:rgb(33,68,129);--pen-course-3:rgb(8,123,208);--pen-course-4:rgb(20,105,166);--pen-course-5:rgb(22,133,62);--pen-course-6:rgb(150,82,172);--pen-course-7:rgb(189,56,55);--source-report-reference:rgb(128,0,0)}
+:root[data-theme=dark]{--pen-course-0:#92c7f4;--pen-course-1:#f3a9b0;--pen-course-2:#a6bff3;--pen-course-3:#94ccf7;--pen-course-4:#92c7f4;--pen-course-5:#9acb9f;--pen-course-6:#d3b1e3;--pen-course-7:#f1aaa7;--source-report-reference:#f1aaa7}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--pen-course-0:#92c7f4;--pen-course-1:#f3a9b0;--pen-course-2:#a6bff3;--pen-course-3:#94ccf7;--pen-course-4:#92c7f4;--pen-course-5:#9acb9f;--pen-course-6:#d3b1e3;--pen-course-7:#f1aaa7;--source-report-reference:#f1aaa7}}
+.prose :is(.source-course-highlight,.source-course-math-highlight){color:#000}
+.prose [style="color: rgb(23,107,167)"]{color:var(--pen-course-0)!important}
+.prose [style="color: rgb(23,107,167)"] :is(.source-course-highlight,.source-course-math-highlight),.prose :is(.source-course-highlight,.source-course-math-highlight) [style="color: rgb(23,107,167)"]{color:rgb(23,107,167)!important}
+.prose [style="color: rgb(189,48,59)"]{color:var(--pen-course-1)!important}
+.prose [style="color: rgb(189,48,59)"] :is(.source-course-highlight,.source-course-math-highlight),.prose :is(.source-course-highlight,.source-course-math-highlight) [style="color: rgb(189,48,59)"]{color:rgb(189,48,59)!important}
+.prose [style="color: rgb(33,68,129)"]{color:var(--pen-course-2)!important}
+.prose [style="color: rgb(33,68,129)"] :is(.source-course-highlight,.source-course-math-highlight),.prose :is(.source-course-highlight,.source-course-math-highlight) [style="color: rgb(33,68,129)"]{color:rgb(33,68,129)!important}
+.prose [style="color: rgb(8,123,208)"]{color:var(--pen-course-3)!important}
+.prose [style="color: rgb(8,123,208)"] :is(.source-course-highlight,.source-course-math-highlight),.prose :is(.source-course-highlight,.source-course-math-highlight) [style="color: rgb(8,123,208)"]{color:rgb(8,123,208)!important}
+.prose [style="color: rgb(20,105,166)"]{color:var(--pen-course-4)!important}
+.prose [style="color: rgb(20,105,166)"] :is(.source-course-highlight,.source-course-math-highlight),.prose :is(.source-course-highlight,.source-course-math-highlight) [style="color: rgb(20,105,166)"]{color:rgb(20,105,166)!important}
+.prose [style="color: rgb(22,133,62)"]{color:var(--pen-course-5)!important}
+.prose [style="color: rgb(22,133,62)"] :is(.source-course-highlight,.source-course-math-highlight),.prose :is(.source-course-highlight,.source-course-math-highlight) [style="color: rgb(22,133,62)"]{color:rgb(22,133,62)!important}
+.prose [style="color: rgb(150,82,172)"]{color:var(--pen-course-6)!important}
+.prose [style="color: rgb(150,82,172)"] :is(.source-course-highlight,.source-course-math-highlight),.prose :is(.source-course-highlight,.source-course-math-highlight) [style="color: rgb(150,82,172)"]{color:rgb(150,82,172)!important}
+.prose [style="color: rgb(189,56,55)"]{color:var(--pen-course-7)!important}
+.prose [style="color: rgb(189,56,55)"] :is(.source-course-highlight,.source-course-math-highlight),.prose :is(.source-course-highlight,.source-course-math-highlight) [style="color: rgb(189,56,55)"]{color:rgb(189,56,55)!important}
+.prose :is(img,canvas).source-course-figure{display:block;max-width:100%;height:auto;margin:1.25rem auto}
+.prose .source-course-pair{display:flex;flex-wrap:wrap;justify-content:center;align-items:start;row-gap:1rem}
+.prose .source-course-pair>.source-pdf-figure[data-embedded-image]{display:flex;flex-direction:column;align-items:center;max-width:100%}
+.prose .source-course-pair .source-course-figure{width:100%;margin:.25rem 0}
+.prose .source-report-group{margin:1.8rem 0;padding:0}
+.prose .source-report-group>p:last-child{font-size:1rem;line-height:1.7;text-align:center}
+.prose .source-report-panels{display:flex;flex-wrap:wrap;justify-content:center;align-items:start;gap:1rem}
+.prose .source-report-panels>.source-pdf-figure[data-embedded-image],.prose .source-image-view{display:flex;flex-direction:column;align-items:center;max-width:100%}
+.prose :is(img,canvas).source-report-image{display:block;width:100%;max-width:100%;height:auto;margin:0}
+.prose .source-image-caption{display:block;text-align:center;font-size:.875rem;line-height:1.6;margin-top:.4rem;color:var(--muted)}
+.source-image-zoom{margin-right:.5rem;border:1px solid var(--line);border-radius:.4rem;background:var(--paper);color:var(--teal);padding:.35rem .6rem;min-height:44px}
+.prose :is(img[src$="e8a85ddc3362c1010d2b40aa7c2eab56e036e6ec1dae483951874b45490692b3.jpg"],canvas[data-original-img-src$="e8a85ddc3362c1010d2b40aa7c2eab56e036e6ec1dae483951874b45490692b3.jpg"]){width:245.7528622px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-e8a85ddc3362"]{width:245.7528622px}
+.prose :is(img[src$="afd7ecfadabac8ea484026a5c924c7667b2cedece1444a881843913f14248756.jpg"],canvas[data-original-img-src$="afd7ecfadabac8ea484026a5c924c7667b2cedece1444a881843913f14248756.jpg"]){width:122.88356px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-afd7ecfadaba"]{width:122.88356px}
+.prose :is(img[src$="e93fdc794c1b446830fd77e7d1009248e993e7d71d6a98e8c94d674386221186.jpg"],canvas[data-original-img-src$="e93fdc794c1b446830fd77e7d1009248e993e7d71d6a98e8c94d674386221186.jpg"]){width:168.9609577px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-e93fdc794c1b"]{width:168.9609577px}
+.prose :is(img[src$="71b6f7c06c3005cdba7b1315e0b0422de02041b9191f88c71646a5ae4ce1aea1.jpg"],canvas[data-original-img-src$="71b6f7c06c3005cdba7b1315e0b0422de02041b9191f88c71646a5ae4ce1aea1.jpg"]){width:207.3709564px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-71b6f7c06c30"]{width:207.3709564px}
+.prose :is(img[src$="8ccf3e66a9404f09390b911614847bcfcc8a1e92093a5c532eeb1ae26f8f8471.jpg"],canvas[data-original-img-src$="8ccf3e66a9404f09390b911614847bcfcc8a1e92093a5c532eeb1ae26f8f8471.jpg"]){width:504.6328543px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-8ccf3e66a940"]{width:504.6328543px}
+.prose :is(img[src$="037d064800c39597b50f92a8c81cef487c02e59e461489abf947228f6924bba6.jpg"],canvas[data-original-img-src$="037d064800c39597b50f92a8c81cef487c02e59e461489abf947228f6924bba6.jpg"]){width:345.595445px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-037d064800c3"]{width:345.595445px}
+.prose :is(img[src$="603b4653b5347e5a588bb8dd5019b148adba944db9b4ed3c6cb7682e66779f3f.jpg"],canvas[data-original-img-src$="603b4653b5347e5a588bb8dd5019b148adba944db9b4ed3c6cb7682e66779f3f.jpg"]){width:383.9975749px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-603b4653b534"]{width:383.9975749px}
+.prose :is(img[src$="f356313e78313de7b59ee4bea328c56ba24c0535e63201f9547790d8ee26a642.jpg"],canvas[data-original-img-src$="f356313e78313de7b59ee4bea328c56ba24c0535e63201f9547790d8ee26a642.jpg"]){width:377.1184459px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-f356313e7831"]{width:377.1184459px}
+.prose :is(img[src$="2cb1795ef8a4093fbfe8068664c09b31cc20e1ef117b7c0f998976b1c27837b0.jpg"],canvas[data-original-img-src$="2cb1795ef8a4093fbfe8068664c09b31cc20e1ef117b7c0f998976b1c27837b0.jpg"]){width:552.953271px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-2cb1795ef8a4"]{width:552.953271px}
+.prose :is(img[src$="f4c1d51dbe6569c2b8effd703712df9710da4b879e01026c526b94e360d021f0.jpg"],canvas[data-original-img-src$="f4c1d51dbe6569c2b8effd703712df9710da4b879e01026c526b94e360d021f0.jpg"]){width:184.3106946px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-f4c1d51dbe65"]{width:184.3106946px}
+.prose :is(img[src$="0607f91725c929b4ccbad3b63ad16bbfed108788960716176ce107453d9fca89.jpg"],canvas[data-original-img-src$="0607f91725c929b4ccbad3b63ad16bbfed108788960716176ce107453d9fca89.jpg"]){width:460.8038312px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-0607f91725c9"]{width:460.8038312px}
+.prose :is(img[src$="24dcd83bab652436df101a58729540abe44666c2e510d4fe93008b04420c6fa3.jpg"],canvas[data-original-img-src$="24dcd83bab652436df101a58729540abe44666c2e510d4fe93008b04420c6fa3.jpg"]){width:130.5599318px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-24dcd83bab65"]{width:130.5599318px}
+.prose :is(img[src$="174ed2910c87adcd8b4caedd2dfb9a7c98fd6e3a98b91a6ce6094f45122b980f.jpg"],canvas[data-original-img-src$="174ed2910c87adcd8b4caedd2dfb9a7c98fd6e3a98b91a6ce6094f45122b980f.jpg"]){width:191.999727px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-174ed2910c87"]{width:191.999727px}
+.prose :is(img[src$="7b20e80854466a75579ccd7f451767c4e29fde14efdf9491c0cd751f4a69f9d1.jpg"],canvas[data-original-img-src$="7b20e80854466a75579ccd7f451767c4e29fde14efdf9491c0cd751f4a69f9d1.jpg"]){width:176.6349336px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-7b20e8085446"]{width:176.6349336px}
+.prose :is(img[src$="5a5d707dfa3d68102e3862ac0accc982b4d9667507418f790ed920691f34173a.jpg"],canvas[data-original-img-src$="5a5d707dfa3d68102e3862ac0accc982b4d9667507418f790ed920691f34173a.jpg"]){width:184.3168018px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-5a5d707dfa3d"]{width:184.3168018px}
+.prose :is(img[src$="95257aed78e57dd7ed45e3a9fc4a00fcf8335f434ffdf67b131646a7762ebfa3.jpg"],canvas[data-original-img-src$="95257aed78e57dd7ed45e3a9fc4a00fcf8335f434ffdf67b131646a7762ebfa3.jpg"]){width:192.0017236px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-95257aed78e5"]{width:192.0017236px}
+.prose :is(img[src$="604ace10f1cc86133b228bbf05c78bb6306b896e5af4ffe2563c6d135243a0cb.jpg"],canvas[data-original-img-src$="604ace10f1cc86133b228bbf05c78bb6306b896e5af4ffe2563c6d135243a0cb.jpg"]){width:176.6382221px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-604ace10f1cc"]{width:176.6382221px}
+.prose :is(img[src$="9973deff48d3690a9cb4f1e858991ce59ea05a48272f7062bfe9ce8bb6c55c27.jpg"],canvas[data-original-img-src$="9973deff48d3690a9cb4f1e858991ce59ea05a48272f7062bfe9ce8bb6c55c27.jpg"]){width:326.4828213px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-9973deff48d3"]{width:326.4828213px}
+.prose :is(img[src$="abaf1ac257add41750d569b7cd90721fec0d13c0cc4150dab39fdd96fd36051f.jpg"],canvas[data-original-img-src$="abaf1ac257add41750d569b7cd90721fec0d13c0cc4150dab39fdd96fd36051f.jpg"]){width:271.3531175px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-abaf1ac257ad"]{width:271.3531175px}
+.prose :is(img[src$="b7a61d8ae7bd7326acb9721d65f52a0a2a2f4586fdbefb5e41505f4a9507aa6d.jpg"],canvas[data-original-img-src$="b7a61d8ae7bd7326acb9721d65f52a0a2a2f4586fdbefb5e41505f4a9507aa6d.jpg"]){width:412.6247817px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-b7a61d8ae7bd"]{width:412.6247817px}
+.prose :is(img[src$="cc9e8639092dfa11c47c2d4ecc36c23410db520d5a60761a8cb396bb96dc49a6.jpg"],canvas[data-original-img-src$="cc9e8639092dfa11c47c2d4ecc36c23410db520d5a60761a8cb396bb96dc49a6.jpg"]){width:179.3980503px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-cc9e8639092d"]{width:179.3980503px}
+.prose :is(img[src$="c9c0d38c8e428a9d614185257ad7061979404af367e2d163962ae041a1af8010.jpg"],canvas[data-original-img-src$="c9c0d38c8e428a9d614185257ad7061979404af367e2d163962ae041a1af8010.jpg"]){width:522.2280114px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-c9c0d38c8e42"]{width:522.2280114px}
+.prose :is(img[src$="338554d306cf087e46750a3362c95453e4b9ee08bad1474082944b0a3cb2309b.jpg"],canvas[data-original-img-src$="338554d306cf087e46750a3362c95453e4b9ee08bad1474082944b0a3cb2309b.jpg"]){width:489.1948799px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-338554d306cf"]{width:489.1948799px}
+.prose :is(img[src$="0a13f1b2491562d7049311203f219a4c0d70e4e9783ba241071b05cd9ed7adec.jpg"],canvas[data-original-img-src$="0a13f1b2491562d7049311203f219a4c0d70e4e9783ba241071b05cd9ed7adec.jpg"]){width:226.4156013px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-0a13f1b24915"]{width:226.4156013px}
+.prose :is(img[src$="4595448935ffbbcdae2d24757bc6428e551bd68145c31fd47fbb0a600d021dfa.jpg"],canvas[data-original-img-src$="4595448935ffbbcdae2d24757bc6428e551bd68145c31fd47fbb0a600d021dfa.jpg"]){width:421.1672111px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-4595448935ff"]{width:421.1672111px}
+.prose :is(img[src$="19875bf2f31972556451b509dac07c5eb19549d1173f32fbdd888487f3121227.jpg"],canvas[data-original-img-src$="19875bf2f31972556451b509dac07c5eb19549d1173f32fbdd888487f3121227.jpg"]){width:191.0775316px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-19875bf2f319"]{width:191.0775316px}
+.prose :is(img[src$="2961a1b301e6d30aa48de0d4c4404836955dbe2d8820c5219b8119e5d1c5da48.jpg"],canvas[data-original-img-src$="2961a1b301e6d30aa48de0d4c4404836955dbe2d8820c5219b8119e5d1c5da48.jpg"]){width:522.2497272px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-2961a1b301e6"]{width:522.2497272px}
+.prose :is(img[src$="8d589f8bc5ec8b8c5ed9640aa370495ce093f836e92a71b2cee22874d05b9009.jpg"],canvas[data-original-img-src$="8d589f8bc5ec8b8c5ed9640aa370495ce093f836e92a71b2cee22874d05b9009.jpg"]){width:522.2867438px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-8d589f8bc5ec"]{width:522.2867438px}
+.prose :is(img[src$="9b043600401781adf2228b02d2b49f1ea65e70506729f49307c8572d65daf910.png"],canvas[data-original-img-src$="9b043600401781adf2228b02d2b49f1ea65e70506729f49307c8572d65daf910.png"]){width:261.1154144px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-9b0436004017"]{width:261.1154144px}
+.prose :is(img[src$="739551bf4bf0f3bc04b36a9b34a28dbb682eba79992f3d99dd1b13617e003d5d.png"],canvas[data-original-img-src$="739551bf4bf0f3bc04b36a9b34a28dbb682eba79992f3d99dd1b13617e003d5d.png"]){width:337.9195938px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-739551bf4bf0"]{width:337.9195938px}
+.prose :is(img[src$="81fa68ac05dc5f2698a6e27549032b42ab6d3fef0b732656e03c4f6598e84849.png"],canvas[data-original-img-src$="81fa68ac05dc5f2698a6e27549032b42ab6d3fef0b732656e03c4f6598e84849.png"]){width:376.3217076px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-81fa68ac05dc"]{width:376.3217076px}
+.prose :is(img[src$="6e038738d8e7a29a5b02c6fed7d6d93def85c0c9ee49588318fbe3a48a5a7a32.png"],canvas[data-original-img-src$="6e038738d8e7a29a5b02c6fed7d6d93def85c0c9ee49588318fbe3a48a5a7a32.png"]){width:115.1945159px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-6e038738d8e7"]{width:115.1945159px}
+.prose :is(img[src$="699a122d4d8cc8f7c7481640946fa26248793001905346b64e1af0d1eac3cc82.png"],canvas[data-original-img-src$="699a122d4d8cc8f7c7481640946fa26248793001905346b64e1af0d1eac3cc82.png"]){width:222.7133487px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-699a122d4d8c"]{width:222.7133487px}
+.prose :is(img[src$="4b0cb11fcb11e4336e304617f4e2c0f8393906100503dafb25d6c68cc15d075c.png"],canvas[data-original-img-src$="4b0cb11fcb11e4336e304617f4e2c0f8393906100503dafb25d6c68cc15d075c.png"]){width:215.0376417px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-4b0cb11fcb11"]{width:215.0376417px}
+.prose :is(img[src$="6e28a43a108f680ffee135e94879d0f19623f327d59816281c34064b2f26481b.png"],canvas[data-original-img-src$="6e28a43a108f680ffee135e94879d0f19623f327d59816281c34064b2f26481b.png"]){width:199.6744263px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-6e28a43a108f"]{width:199.6744263px}
+.prose :is(img[src$="18d693ec3a1a9aeea236eef7c351c2861aa1d42ba7c5aff30f7b563205156859.png"],canvas[data-original-img-src$="18d693ec3a1a9aeea236eef7c351c2861aa1d42ba7c5aff30f7b563205156859.png"]){width:122.8819762px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-18d693ec3a1a"]{width:122.8819762px}
+.prose :is(img[src$="bd5cb9f6c441c5d00867ac6e680af15a38f9db41181420aad9f8a52371896b1f.png"],canvas[data-original-img-src$="bd5cb9f6c441c5d00867ac6e680af15a38f9db41181420aad9f8a52371896b1f.png"]){width:207.3618866px}
+.prose .source-course-pair>.source-pdf-figure[data-figure="embedded-bd5cb9f6c441"]{width:207.3618866px}
+.prose .source-report-reference{color:var(--source-report-reference)}
+.prose .source-report-panels>.source-pdf-figure[data-figure="embedded-f10f3e71d79d"]{width:445.44px}
+.prose .source-report-panels>.source-pdf-figure[data-figure="embedded-ef9e4c434ec2"]{width:307.2px}
+.prose .source-report-panels>.source-pdf-figure[data-figure="embedded-4805bbf32098"]{width:460.8px}
+.prose .source-report-panels>.source-pdf-figure[data-figure="embedded-893eba7cc63b"]{width:268.8px}
+.prose .source-report-panels>.source-pdf-figure[data-figure="embedded-6193ac99dec4"]{width:422.4px}
+.prose .source-image-view[data-image-sha="dbc42d97e14b9b03d8fda59fd3dbf6eb9bae4bae3c5a198c1d802be31b1e93b8"]{width:144.7221946px}
+.prose .source-image-view[data-image-sha="dbc42d97e14b9b03d8fda59fd3dbf6eb9bae4bae3c5a198c1d802be31b1e93b8"] img{aspect-ratio:1;height:auto}
+.prose .source-image-view[data-image-sha="117b500b51c48fa82486ef01822002cab271bc772271b88d8ef597ac5b70458b"]{width:289.4443892px}
+.prose .source-image-view[data-image-sha="117b500b51c48fa82486ef01822002cab271bc772271b88d8ef597ac5b70458b"] img{aspect-ratio:2;height:auto}
+.prose .source-image-view[data-image-sha="a6b1d4a651b870b905a05ad136a817381ea5471b50a5ce254bea9586aef8dd32"]{width:345.6px}
+.prose .source-image-view[data-image-sha="f8afce616614b93843bdc26e2ce953443d5bfd6c4d7881aae9244aa7d22650f9"]{width:307.2px}
+.prose .source-image-view[data-image-sha="2eb96f1ef130d9e28614084d252e21fb761d183804726b49ebe4448654e2caaa"]{width:307.2px}
+.prose .source-image-view[data-image-sha="7966e618b08e9616170d13c00cb9a9fa2428528a81283c219b86325949214bf7"]{width:614.4px}
+.prose .source-image-view[data-image-sha="b0e5a659abcc237bacaf3822e777ad11684f5ad5acdf7eb99207445607ffd1be"]{width:460.8px}
+.prose .source-image-view[data-image-sha="1b031bb6e06c615aad35cc0db6bb83c858fcf75d85d61d78e46e3e7a9e2afbce"]{width:614.4px}
+.prose .source-image-view[data-image-sha="f5790209377ea8e4e5d7156a22a850364d5be1a4186adbe7369503fd7a9b90a0"]{width:460.8px}
+.prose .source-image-view[data-image-sha="a13e74f9800da4f5bc4f9fb4168819cf6e716f239f5b5ec9346021d6957d6098"]{width:460.8px}
+.prose .source-image-view[data-image-sha="bde503c9b6eaea49c266a0fa1105ba4687f8ac27ccbeb0470ad50f7ca7e3d0a0"]{width:460.8px}
+.prose .source-image-view[data-image-sha="9477d9010d8a95a165fcef979062eba6720bbe1ee09e5736f0d9d87cece3c470"]{width:460.8px}
+.prose .source-image-view[data-image-sha="7d1940dcbc539cda22983a5d40960824defe233809edf718762e13ca170ac0f1"]{width:307.2px}
+.prose .source-image-view[data-image-sha="1ced54914345a00cd0e8ed5e3037a89fb568b82ca9bf8bf2a49dd920e8e07f5d"]{width:307.2px}
+.prose .source-image-view[data-image-sha="5a93881fdc00961014c8ee38399ad0ab7dc8e0c52c0fee6d96c38e5e1541243f"]{width:307.2px}
+.prose .source-image-view[data-image-sha="58a02f3220363e869f4dd7747906edd87bd4dbc02286004539bf7cbc994bdc54"]{width:307.2px}
+.prose .source-image-view[data-image-sha="24e865172eb64dcd493c362b4f0c1badc3e2e4a93686f4ea3f83113fac677009"]{width:307.2px}
+.prose .source-image-view[data-image-sha="6c86b82b143b45521b71c0ea5c64a8a7f4e3667796b2655efb98ffae3a0186ff"]{width:153.6px}
+.prose .source-image-view[data-image-sha="3caac7cf2e8950a3676885fbd5ca14935fb6a7fc3ef2a9566df4f3063fc3c4ba"]{width:153.6px}
+.prose .source-image-view[data-image-sha="4ab639386d28e2cc75c041f2e6d9223a705cf222f1d2cde6986b6a1854d582c1"]{width:153.6px}
+.prose .source-image-view[data-image-sha="6bd7091b3ac06d6b9b33a379d589cf7c42c37e3d287d63626639ebcec66ff223"]{width:153.6px}
+.prose .source-image-view[data-image-sha="ec5f1eaf68c13970c521313b04643ec6119fe53800d5ed57b3e5041a03b6107d"]{width:307.2px}
+.prose .source-image-view[data-image-sha="53efb8c63499c98939f9988d928d187a860f5b193bcbb98bad5a817db4b90b0f"]{width:307.2px}
+.prose .source-image-view[data-image-sha="c60f62900214a51baaca08817d1044a05dc5941a25e7853cec571bc75d910816"]{width:307.2px}
+.prose .source-image-view[data-image-sha="68bacc907cdd66cfd16d0f067f36aa36c91d898ea53a48906f3a665a8e19e9ec"]{width:307.2px}
+.prose .source-image-view[data-image-sha="740f3830e0a791c74e0439932ab12454bb16f4fc47535f7ba0ebb7e736ec8d46"]{width:537.6px}
+.prose .source-image-view[data-image-sha="fda9ae5a9d00d3aeed0dc8da7f14644b275724f9e26880d1bbb7a6f32b043cd3"]{width:537.6px}
+.prose .source-image-view[data-image-sha="95b1b02b3d3e65fa9e348f9565810998623787071e3e69cad21929df4eb86bae"]{width:537.6px}
+.prose .source-image-view[data-image-sha="a35b3839844886be52622ce79fe46965212db1460334c34b7762ba332f1d3454"]{width:537.6px}
+/* End reviewed final four readings. */
+/* Complete original HW3: preserve source figure proportions and readable zoom. */
+.source-pdf-figure canvas.source-homework-complete-figure{display:block;max-width:100%;height:auto}
+.source-pdf-figure[data-figure="embedded-44a32510068e"] canvas.source-homework-complete-figure{width:min(100%,330.24px)}
+.source-pdf-figure[data-figure="embedded-3fd3d82a6e52"] canvas.source-homework-complete-figure{width:min(100%,376.32px)}
