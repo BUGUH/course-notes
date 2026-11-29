@@ -376,3 +376,13 @@ h1 {
 .source-pdf-figure canvas.source-homework-complete-figure{display:block;max-width:100%;height:auto}
 .source-pdf-figure[data-figure="embedded-44a32510068e"] canvas.source-homework-complete-figure{width:min(100%,330.24px)}
 .source-pdf-figure[data-figure="embedded-3fd3d82a6e52"] canvas.source-homework-complete-figure{width:min(100%,376.32px)}
+.source-pdf-figure[data-figure="embedded-09c31ed133ab"] canvas.source-homework-complete-figure{width:min(100%,399.36px)}
+.source-pdf-figure[data-figure="embedded-ed418deba312"] canvas.source-homework-complete-figure{width:min(100%,476.16px)}
+.source-pdf-figure[data-figure="embedded-eaf52cc6a6f4"] canvas.source-homework-complete-figure{width:min(100%,376.32px)}
+:root{--source-hw7-purple:rgb(202,118,239)}
+:root[data-theme=dark]{--source-hw7-purple:rgb(225,176,245)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--source-hw7-purple:rgb(225,176,245)}}
+.prose [style="color: rgb(202,118,239)"]{color:var(--source-hw7-purple)!important}
+.prose .source-hw7-empty-template mtd{border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:.2rem .45rem}
+.prose .source-hw7-empty-template mtr:first-child>mtd{border-top:1px solid var(--ink)}
+.prose .source-hw7-empty-template mtd:first-child{border-left:1px solid var(--ink)}

@@ -3215,6 +3215,143 @@
       5
     ]
   },
+  "f45e22a9a12d0128d551": {
+    "source_sha256": "ea2ca028ba37b73b49b30dfc5d69a9487d794e1ba0ba2961cce20f5ce97f4093",
+    "digest": "a390bc14e7560f37079652fed4531e6853a23ea6bd05a32d436867ec2008be23",
+    "headings": [
+      {
+        "id": "section",
+        "name": "1.",
+        "level": 1
+      },
+      {
+        "id": "section-1",
+        "name": "2.",
+        "level": 1
+      },
+      {
+        "id": "section-2",
+        "name": "3.",
+        "level": 1
+      },
+      {
+        "id": "section-3",
+        "name": "4.",
+        "level": 1
+      },
+      {
+        "id": "section-4",
+        "name": "5.",
+        "level": 1
+      },
+      {
+        "id": "section-5",
+        "name": "6.",
+        "level": 1
+      }
+    ],
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pdf_figures": [
+      {
+        "key": "embedded-09c31ed133ab",
+        "kind": "embedded_image",
+        "pdf_url": "previews/f45e22a9a12d0128d551.pdf",
+        "pdf_sha256": "ef35481f31440a955dee0adbfb69f09b90392b935cd68fd8f2d79d3e30ec57b7",
+        "pdf_pages": 7,
+        "page": 1,
+        "crop": [
+          287.7711181640625,
+          455.14892578125,
+          544.2525634765625,
+          635.8344116210938
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 1005,
+        "height": 708,
+        "source_sha256": "ea2ca028ba37b73b49b30dfc5d69a9487d794e1ba0ba2961cce20f5ce97f4093",
+        "source_image_sha256": "09c31ed133ab20339cb9d7526786f285871473cf140b0d5213bfe7bb080a288a",
+        "source_image_rgb_sha256": "cd4a72ff7b03133ca9542549e932a04c7c1fd7c5cf779acd906f3e1ea66f5a70",
+        "source_member": "f45e22a9a12d0128d551-fig1.png",
+        "original_url": "files/09c31ed133ab20339cb9d7526786f285871473cf140b0d5213bfe7bb080a288a.png",
+        "original_class": "source-homework-complete-figure",
+        "original_image_bytes": 93009,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图"
+      },
+      {
+        "key": "embedded-ed418deba312",
+        "kind": "embedded_image",
+        "pdf_url": "previews/f45e22a9a12d0128d551.pdf",
+        "pdf_sha256": "ef35481f31440a955dee0adbfb69f09b90392b935cd68fd8f2d79d3e30ec57b7",
+        "pdf_pages": 7,
+        "page": 3,
+        "crop": [
+          144.73822021484375,
+          215.28018188476562,
+          450.53814697265625,
+          427.17303466796875
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 1016,
+        "height": 704,
+        "source_sha256": "ea2ca028ba37b73b49b30dfc5d69a9487d794e1ba0ba2961cce20f5ce97f4093",
+        "source_image_sha256": "ed418deba31209dce9d7a80539d1fde12a3dc2e1382dd53cfb1960803bbfc0c2",
+        "source_image_rgb_sha256": "afc306f004ecc64e1b373ba69dc8318fd0cbee4b22aaf89b9c6836c30eb596b8",
+        "source_member": "f45e22a9a12d0128d551-fig2.png",
+        "original_url": "files/ed418deba31209dce9d7a80539d1fde12a3dc2e1382dd53cfb1960803bbfc0c2.png",
+        "original_class": "source-homework-complete-figure",
+        "original_image_bytes": 189435,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图"
+      },
+      {
+        "key": "embedded-eaf52cc6a6f4",
+        "kind": "embedded_image",
+        "pdf_url": "previews/f45e22a9a12d0128d551.pdf",
+        "pdf_sha256": "ef35481f31440a955dee0adbfb69f09b90392b935cd68fd8f2d79d3e30ec57b7",
+        "pdf_pages": 7,
+        "page": 5,
+        "crop": [
+          176.79550170898438,
+          217.67706298828125,
+          418.48065185546875,
+          366.6880798339844
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 858,
+        "height": 529,
+        "source_sha256": "ea2ca028ba37b73b49b30dfc5d69a9487d794e1ba0ba2961cce20f5ce97f4093",
+        "source_image_sha256": "eaf52cc6a6f4c4350795e63199d585371ec7a9dc0781bf044b0b10b8645fb9c0",
+        "source_image_rgb_sha256": "344837334086f14a2d0b72f53088da6d692f29b848d702f85fe75c0794800e22",
+        "source_member": "f45e22a9a12d0128d551-fig3.png",
+        "original_url": "files/eaf52cc6a6f4c4350795e63199d585371ec7a9dc0781bf044b0b10b8645fb9c0.png",
+        "original_class": "source-homework-complete-figure",
+        "original_image_bytes": 54359,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图"
+      }
+    ]
+  },
   "5ed524f8f5393903afe7": {
     "source_sha256": "4c5b8159c86628d5040098ea2d3bb6ce86997ccbc17234df88e8b0bc85d4ddc9",
     "digest": "fef79ac7a759c504bd00a148fa137c44dd232b966fb667c99cc5734dfe4ad9bd",
