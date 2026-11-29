@@ -147,3 +147,40 @@ h1 {
 .source-figure-dialog-head button{padding:.4rem .8rem;min-height:44px;border:1px solid var(--line);border-radius:.4rem;background:var(--paper);color:var(--ink)}
 .source-figure-zoom-area{overflow:auto;max-height:80vh;max-width:100%;overscroll-behavior:contain}
 .source-figure-zoom-area canvas{display:block;max-width:none}
+
+/* Reviewed multifile editions: source colors, highlights and figure scale. */
+:root{--pen-multifile-0:rgb(8,120,192);--pen-multifile-1:rgb(45,135,54);--pen-multifile-2:rgb(172,104,0);--pen-multifile-3:rgb(193,54,50);--pen-multifile-4:rgb(20,105,166);--pen-multifile-5:rgb(22,133,62);--pen-multifile-6:rgb(150,82,172);--pen-multifile-7:rgb(127,128,127)}
+:root[data-theme=dark]{--pen-multifile-0:#92c7f4;--pen-multifile-1:#9acb9f;--pen-multifile-2:#e0ba7d;--pen-multifile-3:#f1aaa7;--pen-multifile-4:#92c7f4;--pen-multifile-5:#9acb9f;--pen-multifile-6:#d3b1e3;--pen-multifile-7:#babfba}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--pen-multifile-0:#92c7f4;--pen-multifile-1:#9acb9f;--pen-multifile-2:#e0ba7d;--pen-multifile-3:#f1aaa7;--pen-multifile-4:#92c7f4;--pen-multifile-5:#9acb9f;--pen-multifile-6:#d3b1e3;--pen-multifile-7:#babfba}}
+.prose :is(.source-multifile-highlight,.source-multifile-math-highlight){color:#000}
+.source-statistics-answer-blank{display:inline-block;width:3em}
+.prose .source-original-page-caption{font-size:.875rem;color:var(--muted);margin-top:-.75rem}
+.prose [style="color: rgb(8,120,192)"]{color:var(--pen-multifile-0)!important}
+.prose [style="color: rgb(8,120,192)"] :is(.source-multifile-highlight,.source-multifile-math-highlight),.prose :is(.source-multifile-highlight,.source-multifile-math-highlight) [style="color: rgb(8,120,192)"]{color:rgb(8,120,192)!important}
+.prose [style="color: rgb(45,135,54)"]{color:var(--pen-multifile-1)!important}
+.prose [style="color: rgb(45,135,54)"] :is(.source-multifile-highlight,.source-multifile-math-highlight),.prose :is(.source-multifile-highlight,.source-multifile-math-highlight) [style="color: rgb(45,135,54)"]{color:rgb(45,135,54)!important}
+.prose [style="color: rgb(172,104,0)"]{color:var(--pen-multifile-2)!important}
+.prose [style="color: rgb(172,104,0)"] :is(.source-multifile-highlight,.source-multifile-math-highlight),.prose :is(.source-multifile-highlight,.source-multifile-math-highlight) [style="color: rgb(172,104,0)"]{color:rgb(172,104,0)!important}
+.prose [style="color: rgb(193,54,50)"]{color:var(--pen-multifile-3)!important}
+.prose [style="color: rgb(193,54,50)"] :is(.source-multifile-highlight,.source-multifile-math-highlight),.prose :is(.source-multifile-highlight,.source-multifile-math-highlight) [style="color: rgb(193,54,50)"]{color:rgb(193,54,50)!important}
+.prose [style="color: rgb(20,105,166)"]{color:var(--pen-multifile-4)!important}
+.prose [style="color: rgb(20,105,166)"] :is(.source-multifile-highlight,.source-multifile-math-highlight),.prose :is(.source-multifile-highlight,.source-multifile-math-highlight) [style="color: rgb(20,105,166)"]{color:rgb(20,105,166)!important}
+.prose [style="color: rgb(22,133,62)"]{color:var(--pen-multifile-5)!important}
+.prose [style="color: rgb(22,133,62)"] :is(.source-multifile-highlight,.source-multifile-math-highlight),.prose :is(.source-multifile-highlight,.source-multifile-math-highlight) [style="color: rgb(22,133,62)"]{color:rgb(22,133,62)!important}
+.prose [style="color: rgb(150,82,172)"]{color:var(--pen-multifile-6)!important}
+.prose [style="color: rgb(150,82,172)"] :is(.source-multifile-highlight,.source-multifile-math-highlight),.prose :is(.source-multifile-highlight,.source-multifile-math-highlight) [style="color: rgb(150,82,172)"]{color:rgb(150,82,172)!important}
+.prose [style="color: rgb(127,128,127)"]{color:var(--pen-multifile-7)!important}
+.prose [style="color: rgb(127,128,127)"] :is(.source-multifile-highlight,.source-multifile-math-highlight),.prose :is(.source-multifile-highlight,.source-multifile-math-highlight) [style="color: rgb(127,128,127)"]{color:rgb(127,128,127)!important}
+.prose img[src$="b59c1abd45c266010ec4273a5f941391644c9c6578e416270c1126beee022ec0.png"]{width:145.92px}
+.prose img[src$="32d85b54f45860dc8564af767cc569194442c7bf9e7137b6d1e55291146e7ea4.png"]{width:207.36px}
+.prose img[src$="6d3d3573a74f7eb5343029ccd425fa7ae5e0047f37783229f073643e5a6e1905.png"]{width:138.24px}
+.prose img[src$="37f84caf947d39bdb848a91cac2f2c44fcd8bb639fc26490509772722b28ff82.png"]{width:199.68px}
+.prose img[src$="c4bb0d001991ae9fbe2d3d0ae9bc63b8b189531f5ceb54d6dcf6fb70885b6d14.png"]{width:276.48px}
+.prose img[src$="f286f9a02bca35c532d1ad1aae8d29dcabe481bd95024777366604639c6824a1.png"]{width:153.6px}
+.prose img[src$="a434355e31f61a6da92c92e6dbf2255921478116396670a2796fad079fdbfd96.png"]{width:192px}
+.prose img[src$="e3b8cfe18bbecac67308b8afa024702b6479e86e29bd275b7eb62458066cf310.png"]{width:84.48px}
+.prose img[src$="5d2b42f4a3c174b9627ce9d6d8ca30eedd6b7543a8f696cf61308db482431a1d.png"]{width:153.6px}
+.prose img[src$="78e2d3190007d3ed470ca7797e7fbe89851730616c2d93692a8521a3ef369a2d.png"]{width:153.6px}
+.prose img[src$="6a58da456b927df52b29ed5a1f768def9ea277bbc1f07a23e452560ac2165379.png"]{width:222.72px}
+.prose img[src$="856451adcf15e2012ae21e746445f12a7d1c9a929da926958b2ef70f28e49b5a.png"]{width:184.32px}
+/* End reviewed multifile editions. */
