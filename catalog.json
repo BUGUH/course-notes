@@ -1160,6 +1160,113 @@
       "web_reading": "files/00f2df251fbf4b856555052ccc32f2532c2b2f5d46c7c6a7790f3024d25a76f2.html"
     },
     {
+      "id": "4fea398ba41ef5145595",
+      "title": "数理统计复习",
+      "course": "概率论与数理统计",
+      "term": "大二下",
+      "type": "复习资料",
+      "format": "PDF",
+      "ext": ".pdf",
+      "bytes": 542934,
+      "pages": 31,
+      "sha256": "d23c82e6b5187f1429aee5343296ba8cac0c20f9aad8ad24537546e7ccee2845",
+      "url": "previews/4fea398ba41ef5145595.pdf",
+      "corrected": true,
+      "typeset_source_sha256": "941b39b0eb57e2dc695fb490b6e18a56597807cac7df5308af2e93427ded87cd",
+      "asset_name": "d23c82e6b5187f1429aee5343296ba8cac0c20f9aad8ad24537546e7ccee2845.pdf",
+      "reviewed": true,
+      "original_pages": 31,
+      "web_pdf_figures": [
+        {
+          "key": "embedded-6a58da456b92",
+          "kind": "embedded_image",
+          "pdf_url": "previews/4fea398ba41ef5145595.pdf",
+          "pdf_sha256": "d23c82e6b5187f1429aee5343296ba8cac0c20f9aad8ad24537546e7ccee2845",
+          "pdf_pages": 31,
+          "page": 28,
+          "crop": [
+            400.02850341796875,
+            168.872802734375,
+            541.4176635742188,
+            251.61502075195312
+          ],
+          "page_size": [
+            595.280029296875,
+            841.8900146484375
+          ],
+          "width": 622,
+          "height": 364,
+          "source_sha256": "941b39b0eb57e2dc695fb490b6e18a56597807cac7df5308af2e93427ded87cd",
+          "source_image_sha256": "6a58da456b927df52b29ed5a1f768def9ea277bbc1f07a23e452560ac2165379",
+          "source_image_rgb_sha256": "37fb2e7bb89f819ab333af5c01a0c24920b630e69e797bf25fe2f82a541ec376",
+          "source_member": "righttail.png",
+          "original_url": "files/6a58da456b927df52b29ed5a1f768def9ea277bbc1f07a23e452560ac2165379.png",
+          "original_class": "reviewed-figure",
+          "original_image_bytes": 18295,
+          "additional_published_image_bytes": 0,
+          "display_width_em": 13.919999999999998
+        },
+        {
+          "key": "embedded-856451adcf15",
+          "kind": "embedded_image",
+          "pdf_url": "previews/4fea398ba41ef5145595.pdf",
+          "pdf_sha256": "d23c82e6b5187f1429aee5343296ba8cac0c20f9aad8ad24537546e7ccee2845",
+          "pdf_pages": 31,
+          "page": 28,
+          "crop": [
+            424.4005126953125,
+            390.52679443359375,
+            541.4176635742188,
+            509.49420166015625
+          ],
+          "page_size": [
+            595.280029296875,
+            841.8900146484375
+          ],
+          "width": 480,
+          "height": 488,
+          "source_sha256": "941b39b0eb57e2dc695fb490b6e18a56597807cac7df5308af2e93427ded87cd",
+          "source_image_sha256": "856451adcf15e2012ae21e746445f12a7d1c9a929da926958b2ef70f28e49b5a",
+          "source_image_rgb_sha256": "6d41ee59544283a0b2ddf48535a976e38dd725fb656b6dd162cac36e51e0422b",
+          "source_member": "waiting.png",
+          "original_url": "files/856451adcf15e2012ae21e746445f12a7d1c9a929da926958b2ef70f28e49b5a.png",
+          "original_class": "reviewed-figure",
+          "original_image_bytes": 21724,
+          "additional_published_image_bytes": 0,
+          "display_width_em": 11.52
+        },
+        {
+          "key": "original-variance-curve",
+          "kind": "raster",
+          "pdf_url": "previews/4fea398ba41ef5145595.pdf",
+          "pdf_sha256": "d23c82e6b5187f1429aee5343296ba8cac0c20f9aad8ad24537546e7ccee2845",
+          "pdf_pages": 31,
+          "page": 30,
+          "crop": [
+            219.626584370931,
+            325.5030152952516,
+            375.6478042602539,
+            481.1092529296875
+          ],
+          "page_size": [
+            595.280029296875,
+            841.8900146484375
+          ],
+          "width": 376,
+          "height": 375,
+          "display_width_em": 15.36,
+          "source_sha256": "941b39b0eb57e2dc695fb490b6e18a56597807cac7df5308af2e93427ded87cd",
+          "source_image_sha256": "b29e2a8f1a2c10840eccd8611f4357080009146be86ba7c815ac8afc9c2d0560",
+          "source_figure_pdf_sha256": "8d6705d20ca507e0a3b190f5ff93e5f3318733f5a43febed383ff58e0e54a2e2",
+          "source_member": "variance-lrt-original.pdf",
+          "source_original_embedded_rgb_sha256": "7dac60f88dfa50b01151bb3bac931d1ea53fbdc88042cadc6a36cf9dd0b13912",
+          "source_repeated_placements": 5,
+          "additional_published_image_bytes": 0
+        }
+      ],
+      "web_reading": "files/40a35b56c0e4d323e97c1d24846a88bd4ca5bfd2708e24258cd551fc4262dede.html"
+    },
+    {
       "id": "84ec0d9c8f6c22849786",
       "title": "数理统计笔记（个人课堂笔记选页）",
       "course": "概率论与数理统计",
@@ -2680,6 +2787,13 @@
       }
     },
     {
+      "name": "notes-699b01659b94ac9f.zip",
+      "sha": "699b01659b94ac9f132d5f481bcecc54d29b844c92ae2be5251d33e5e535afe3",
+      "members": {
+        "d23c82e6b5187f1429aee5343296ba8cac0c20f9aad8ad24537546e7ccee2845.pdf": "d23c82e6b5187f1429aee5343296ba8cac0c20f9aad8ad24537546e7ccee2845"
+      }
+    },
+    {
       "name": "notes-d4e3bf092ac6716a.zip",
       "sha": "d4e3bf092ac6716a96f4e56e69dd3311ad1f24435a433d483ad56a7f017e569a",
       "members": {
@@ -2736,6 +2850,13 @@
         "db82ed2ba0f3a092184fb7dccb4a00a02af17c2ae816e1c0313951b273942d50.html": "db82ed2ba0f3a092184fb7dccb4a00a02af17c2ae816e1c0313951b273942d50",
         "e3ac7fdcd2ea71846e3cd9b40cb29e4f7c1190ad286e51fa653cbd39eb85edb4.html": "e3ac7fdcd2ea71846e3cd9b40cb29e4f7c1190ad286e51fa653cbd39eb85edb4",
         "fe8533e4c77cbdee4373e9d5c2ffb1521f9ae84839889f117420f20a4ed9193d.html": "fe8533e4c77cbdee4373e9d5c2ffb1521f9ae84839889f117420f20a4ed9193d"
+      }
+    },
+    {
+      "name": "notes-5d2455f0f4b03162.zip",
+      "sha": "5d2455f0f4b03162c96c62835470a51ca50683cd1a4f0a34be7be6d717d2e1bb",
+      "members": {
+        "40a35b56c0e4d323e97c1d24846a88bd4ca5bfd2708e24258cd551fc4262dede.html": "40a35b56c0e4d323e97c1d24846a88bd4ca5bfd2708e24258cd551fc4262dede"
       }
     }
   ]
