@@ -1160,201 +1160,6 @@
       "web_reading": "files/00f2df251fbf4b856555052ccc32f2532c2b2f5d46c7c6a7790f3024d25a76f2.html"
     },
     {
-      "id": "4fea398ba41ef5145595",
-      "title": "数理统计复习（个人笔记选页）",
-      "course": "概率论与数理统计",
-      "term": "大二下",
-      "type": "复习资料",
-      "format": "PDF",
-      "ext": ".pdf",
-      "bytes": 361875,
-      "pages": 27,
-      "sha256": "d527d86991647a17eb27b9d3774434e95c5d323b401525564b32fbbda574f110",
-      "url": "previews/4fea398ba41ef5145595.pdf",
-      "corrected": true,
-      "typeset_source_sha256": "7e1688d399ff29fc3a212725ebf9f640f08f1b52272d1c659e62ae5a197e2a00",
-      "asset_name": "d527d86991647a17eb27b9d3774434e95c5d323b401525564b32fbbda574f110.pdf",
-      "reviewed": true,
-      "source_pages": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        28,
-        29,
-        30,
-        31
-      ],
-      "original_pages": 31,
-      "source_page_map": [
-        [
-          1
-        ],
-        [
-          2
-        ],
-        [
-          3
-        ],
-        [
-          4
-        ],
-        [
-          5
-        ],
-        [
-          6
-        ],
-        [
-          7
-        ],
-        [
-          8
-        ],
-        [
-          9
-        ],
-        [
-          10
-        ],
-        [
-          11,
-          12
-        ],
-        [
-          13
-        ],
-        [
-          14
-        ],
-        [
-          15
-        ],
-        [
-          16
-        ],
-        [
-          17
-        ],
-        [
-          18
-        ],
-        [
-          19
-        ],
-        [
-          20
-        ],
-        [
-          21
-        ],
-        [
-          22,
-          23
-        ],
-        [
-          24
-        ],
-        [
-          25,
-          26
-        ],
-        [
-          28
-        ],
-        [
-          29
-        ],
-        [
-          30
-        ],
-        [
-          31
-        ]
-      ],
-      "web_pdf_figures": [
-        {
-          "key": "embedded-6a58da456b92",
-          "kind": "embedded_image",
-          "pdf_url": "previews/4fea398ba41ef5145595.pdf",
-          "pdf_sha256": "d527d86991647a17eb27b9d3774434e95c5d323b401525564b32fbbda574f110",
-          "pdf_pages": 27,
-          "page": 24,
-          "crop": [
-            400.02850341796875,
-            168.872802734375,
-            541.4176635742188,
-            251.61502075195312
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 622,
-          "height": 364,
-          "source_sha256": "7e1688d399ff29fc3a212725ebf9f640f08f1b52272d1c659e62ae5a197e2a00",
-          "source_image_sha256": "6a58da456b927df52b29ed5a1f768def9ea277bbc1f07a23e452560ac2165379",
-          "source_image_rgb_sha256": "37fb2e7bb89f819ab333af5c01a0c24920b630e69e797bf25fe2f82a541ec376",
-          "original_url": "files/6a58da456b927df52b29ed5a1f768def9ea277bbc1f07a23e452560ac2165379.png",
-          "original_class": "reviewed-figure",
-          "additional_published_image_bytes": 0,
-          "source_member": "righttail.png",
-          "original_image_bytes": 18295
-        },
-        {
-          "key": "embedded-856451adcf15",
-          "kind": "embedded_image",
-          "pdf_url": "previews/4fea398ba41ef5145595.pdf",
-          "pdf_sha256": "d527d86991647a17eb27b9d3774434e95c5d323b401525564b32fbbda574f110",
-          "pdf_pages": 27,
-          "page": 24,
-          "crop": [
-            424.4005126953125,
-            347.6022644042969,
-            541.4176635742188,
-            466.5696716308594
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 480,
-          "height": 488,
-          "source_sha256": "7e1688d399ff29fc3a212725ebf9f640f08f1b52272d1c659e62ae5a197e2a00",
-          "source_image_sha256": "856451adcf15e2012ae21e746445f12a7d1c9a929da926958b2ef70f28e49b5a",
-          "source_image_rgb_sha256": "6d41ee59544283a0b2ddf48535a976e38dd725fb656b6dd162cac36e51e0422b",
-          "original_url": "files/856451adcf15e2012ae21e746445f12a7d1c9a929da926958b2ef70f28e49b5a.png",
-          "original_class": "reviewed-figure",
-          "additional_published_image_bytes": 0,
-          "source_member": "waiting.png",
-          "original_image_bytes": 21724
-        }
-      ],
-      "web_reading": "files/8d25c6cf82af535a195244822f74a68db076258b9a6f5fd0f903c18eacc9c684.html"
-    },
-    {
       "id": "84ec0d9c8f6c22849786",
       "title": "数理统计笔记（个人课堂笔记选页）",
       "course": "概率论与数理统计",
@@ -2853,15 +2658,6 @@
       }
     },
     {
-      "name": "notes-d39c96d63b4cd2d2.zip",
-      "sha": "d39c96d63b4cd2d28a4202103539bd7d4dbd8683b85a1e4c5159ea5ab6552645",
-      "members": {
-        "b5f34d6244101962916158125dcbec2fab6ad5f141ec08f7ab84e1ae2c52ed14.pdf": "b5f34d6244101962916158125dcbec2fab6ad5f141ec08f7ab84e1ae2c52ed14",
-        "c8a4bd1681e316e2a18c1490d8a2dd40897b4b9c0bd7508cc1d2bebceec2acf0.pdf": "c8a4bd1681e316e2a18c1490d8a2dd40897b4b9c0bd7508cc1d2bebceec2acf0",
-        "d527d86991647a17eb27b9d3774434e95c5d323b401525564b32fbbda574f110.pdf": "d527d86991647a17eb27b9d3774434e95c5d323b401525564b32fbbda574f110"
-      }
-    },
-    {
       "name": "notes-65eb0deba2c9b839.zip",
       "sha": "65eb0deba2c9b839d4e0c49973c343b3abd76d191f33a32c277d91a93b453dc0",
       "members": {
@@ -2876,28 +2672,18 @@
       }
     },
     {
+      "name": "notes-168dbf682cf368cb.zip",
+      "sha": "168dbf682cf368cbc51a2c5168a2ad632af90f63e75c644c0fab65ec25f14156",
+      "members": {
+        "b5f34d6244101962916158125dcbec2fab6ad5f141ec08f7ab84e1ae2c52ed14.pdf": "b5f34d6244101962916158125dcbec2fab6ad5f141ec08f7ab84e1ae2c52ed14",
+        "c8a4bd1681e316e2a18c1490d8a2dd40897b4b9c0bd7508cc1d2bebceec2acf0.pdf": "c8a4bd1681e316e2a18c1490d8a2dd40897b4b9c0bd7508cc1d2bebceec2acf0"
+      }
+    },
+    {
       "name": "notes-d4e3bf092ac6716a.zip",
       "sha": "d4e3bf092ac6716a96f4e56e69dd3311ad1f24435a433d483ad56a7f017e569a",
       "members": {
         "8829db790b1dbe96dfefec2857f332c0560cc2d528f9a1f8b55539043e0aabab.html": "8829db790b1dbe96dfefec2857f332c0560cc2d528f9a1f8b55539043e0aabab"
-      }
-    },
-    {
-      "name": "notes-46afef5797632773.zip",
-      "sha": "46afef5797632773d7575f813f408e79bf97dcf49de34bb25d49d342e996ff9c",
-      "members": {
-        "80d8163c7ef10ef337a96d31f18fa264180793a0447b0850fe53567c756e014a.html": "80d8163c7ef10ef337a96d31f18fa264180793a0447b0850fe53567c756e014a",
-        "8d25c6cf82af535a195244822f74a68db076258b9a6f5fd0f903c18eacc9c684.html": "8d25c6cf82af535a195244822f74a68db076258b9a6f5fd0f903c18eacc9c684",
-        "9c4356419c80cf9bad760c529c83a82907c900b2f00c490828ec12805fa0d71f.html": "9c4356419c80cf9bad760c529c83a82907c900b2f00c490828ec12805fa0d71f",
-        "a390bc14e7560f37079652fed4531e6853a23ea6bd05a32d436867ec2008be23.html": "a390bc14e7560f37079652fed4531e6853a23ea6bd05a32d436867ec2008be23",
-        "b17af262510f5566c5108d75298891f265079981fda1a3b4df42ebcb2205c326.png": "b17af262510f5566c5108d75298891f265079981fda1a3b4df42ebcb2205c326",
-        "b329920d0d81e0a330b37524eda66099a3950ef5ef0fd72ecb8997ae5a221119.png": "b329920d0d81e0a330b37524eda66099a3950ef5ef0fd72ecb8997ae5a221119",
-        "b7c1dc35788348a9395e2ba787406b9bf41f2cc1efe5815a3616754d51f39af0.html": "b7c1dc35788348a9395e2ba787406b9bf41f2cc1efe5815a3616754d51f39af0",
-        "b801b84df9dcfaed8db997aaf0ace02a10aef470668af8d16fc5c1b83d19bd97.png": "b801b84df9dcfaed8db997aaf0ace02a10aef470668af8d16fc5c1b83d19bd97",
-        "ba410ae4491574488fb0632da8a7d7d13b9bb772e5323fd3a26007967613303d.html": "ba410ae4491574488fb0632da8a7d7d13b9bb772e5323fd3a26007967613303d",
-        "db82ed2ba0f3a092184fb7dccb4a00a02af17c2ae816e1c0313951b273942d50.html": "db82ed2ba0f3a092184fb7dccb4a00a02af17c2ae816e1c0313951b273942d50",
-        "e3ac7fdcd2ea71846e3cd9b40cb29e4f7c1190ad286e51fa653cbd39eb85edb4.html": "e3ac7fdcd2ea71846e3cd9b40cb29e4f7c1190ad286e51fa653cbd39eb85edb4",
-        "fe8533e4c77cbdee4373e9d5c2ffb1521f9ae84839889f117420f20a4ed9193d.html": "fe8533e4c77cbdee4373e9d5c2ffb1521f9ae84839889f117420f20a4ed9193d"
       }
     },
     {
@@ -2933,6 +2719,23 @@
       "members": {
         "fa15194113a713794011732efef3889eb2214c381259d67af0ee08123482eb4d.html": "fa15194113a713794011732efef3889eb2214c381259d67af0ee08123482eb4d",
         "fef79ac7a759c504bd00a148fa137c44dd232b966fb667c99cc5734dfe4ad9bd.html": "fef79ac7a759c504bd00a148fa137c44dd232b966fb667c99cc5734dfe4ad9bd"
+      }
+    },
+    {
+      "name": "notes-e0115606d45694f7.zip",
+      "sha": "e0115606d45694f731ed42418e8b8dfea80fe92825d92d35bd181da5e378a2e4",
+      "members": {
+        "80d8163c7ef10ef337a96d31f18fa264180793a0447b0850fe53567c756e014a.html": "80d8163c7ef10ef337a96d31f18fa264180793a0447b0850fe53567c756e014a",
+        "9c4356419c80cf9bad760c529c83a82907c900b2f00c490828ec12805fa0d71f.html": "9c4356419c80cf9bad760c529c83a82907c900b2f00c490828ec12805fa0d71f",
+        "a390bc14e7560f37079652fed4531e6853a23ea6bd05a32d436867ec2008be23.html": "a390bc14e7560f37079652fed4531e6853a23ea6bd05a32d436867ec2008be23",
+        "b17af262510f5566c5108d75298891f265079981fda1a3b4df42ebcb2205c326.png": "b17af262510f5566c5108d75298891f265079981fda1a3b4df42ebcb2205c326",
+        "b329920d0d81e0a330b37524eda66099a3950ef5ef0fd72ecb8997ae5a221119.png": "b329920d0d81e0a330b37524eda66099a3950ef5ef0fd72ecb8997ae5a221119",
+        "b7c1dc35788348a9395e2ba787406b9bf41f2cc1efe5815a3616754d51f39af0.html": "b7c1dc35788348a9395e2ba787406b9bf41f2cc1efe5815a3616754d51f39af0",
+        "b801b84df9dcfaed8db997aaf0ace02a10aef470668af8d16fc5c1b83d19bd97.png": "b801b84df9dcfaed8db997aaf0ace02a10aef470668af8d16fc5c1b83d19bd97",
+        "ba410ae4491574488fb0632da8a7d7d13b9bb772e5323fd3a26007967613303d.html": "ba410ae4491574488fb0632da8a7d7d13b9bb772e5323fd3a26007967613303d",
+        "db82ed2ba0f3a092184fb7dccb4a00a02af17c2ae816e1c0313951b273942d50.html": "db82ed2ba0f3a092184fb7dccb4a00a02af17c2ae816e1c0313951b273942d50",
+        "e3ac7fdcd2ea71846e3cd9b40cb29e4f7c1190ad286e51fa653cbd39eb85edb4.html": "e3ac7fdcd2ea71846e3cd9b40cb29e4f7c1190ad286e51fa653cbd39eb85edb4",
+        "fe8533e4c77cbdee4373e9d5c2ffb1521f9ae84839889f117420f20a4ed9193d.html": "fe8533e4c77cbdee4373e9d5c2ffb1521f9ae84839889f117420f20a4ed9193d"
       }
     }
   ]
