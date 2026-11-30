@@ -625,358 +625,508 @@
     ]
   },
   "4b73c1ce362f275eab64": {
-    "source_sha256": "d4b03045a46c879d40f8fb60ecc9654c64bceec3f48d9f51f871bc03575d36a3",
-    "digest": "c780d940214f5e9ca8f6deba190ec7f5136ccca993c68898ab077343d2ba9eba",
+    "source_sha256": "203b572009c864226227d45f1a2e5f03a0de5fa47eb79daa9818b9449a2c1acb",
+    "digest": "ba410ae4491574488fb0632da8a7d7d13b9bb772e5323fd3a26007967613303d",
     "headings": [
+      {
+        "id": "原稿第2页",
+        "name": "原稿第2页",
+        "level": 1
+      },
       {
         "id": "九-多元函数的极限与连续",
         "name": "九　多元函数的极限与连续",
-        "level": 1
+        "level": 2
       },
       {
         "id": "欧式空间与基本定理",
         "name": "欧式空间与基本定理",
-        "level": 2
+        "level": 3
       },
       {
         "id": "多元函数的极限",
         "name": "多元函数的极限",
-        "level": 2
+        "level": 3
       },
       {
         "id": "函数的连续",
         "name": "函数的连续",
-        "level": 2
+        "level": 3
       },
       {
         "id": "连续函数在紧集上的性质",
         "name": "连续函数在紧集上的性质",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第3页",
+        "name": "原稿第3页",
+        "level": 1
       },
       {
         "id": "定理-9.1.1-距离",
         "name": "定理 9.1.1　距离",
-        "level": 2
+        "level": 3
       },
       {
         "id": "命题-9.1.1",
         "name": "命题 9.1.1",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-9.1.3",
         "name": "定理 9.1.3",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-9.1.4-cauchy-收敛准则",
         "name": "定理 9.1.4　Cauchy 收敛准则",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-8.2.2",
         "name": "定理 8.2.2",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第4页",
+        "name": "原稿第4页",
+        "level": 1
       },
       {
         "id": "定理-9.1.5-闭矩形套",
         "name": "定理 9.1.5　闭矩形套",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-9.1.6-闭集套",
         "name": "定理 9.1.6　闭集套",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-9.1.7-bolzanoweierstrass",
         "name": "定理 9.1.7　Bolzano–Weierstrass",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-9.1.8-聚点定理",
         "name": "定理 9.1.8　聚点定理",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-9.1.9-heineborel",
         "name": "定理 9.1.9　Heine–Borel",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第5页",
+        "name": "原稿第5页",
+        "level": 1
       },
       {
         "id": "定理-9.2.1",
         "name": "定理 9.2.1",
-        "level": 2
+        "level": 3
       },
       {
         "id": "推论-9.2.19.2.2",
         "name": "推论 9.2.1、9.2.2",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-9.2.2",
         "name": "定理 9.2.2",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-9.3.1",
         "name": "定理 9.3.1",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-9.3.2",
         "name": "定理 9.3.2",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-9.3.3",
         "name": "定理 9.3.3",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第6页",
+        "name": "原稿第6页",
+        "level": 1
       },
       {
         "id": "定理-9.4.1",
         "name": "定理 9.4.1",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-9.4.29.4.3",
         "name": "定理 9.4.2、9.4.3",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-9.4.4-cantor",
         "name": "定理 9.4.4　Cantor",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-9.4.5",
         "name": "定理 9.4.5",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理",
         "name": "定理",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第7页",
+        "name": "原稿第7页",
+        "level": 1
       },
       {
         "id": "定理-9.4.6",
         "name": "定理 9.4.6",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-9.4.6介值性",
         "name": "定理 9.4.6（介值性）",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-9.4.7",
         "name": "定理 9.4.7",
-        "level": 2
+        "level": 3
       },
       {
         "id": "证明-凸区域上的凸函数连续",
         "name": "证明　凸区域上的凸函数连续",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第8页",
+        "name": "原稿第8页",
+        "level": 1
       },
       {
         "id": "十-多元函数微分学",
         "name": "十　多元函数微分学",
-        "level": 1
+        "level": 2
       },
       {
         "id": "偏导数全微分和方向导数",
         "name": "偏导数、全微分和方向导数",
-        "level": 2
+        "level": 3
       },
       {
         "id": "多元函数的求导法则",
         "name": "多元函数的求导法则",
-        "level": 2
+        "level": 3
       },
       {
         "id": "微分中值定理和-taylor",
         "name": "微分中值定理和 Taylor",
-        "level": 2
+        "level": 3
       },
       {
         "id": "隐函数存在定理",
         "name": "隐函数存在定理",
-        "level": 2
+        "level": 3
       },
       {
         "id": "极值问题",
         "name": "极值问题",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第9页",
+        "name": "原稿第9页",
+        "level": 1
       },
       {
         "id": "定理-10.1.1",
         "name": "定理 10.1.1",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-10.1.2",
         "name": "定理 10.1.2",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-10.1.3",
         "name": "定理 10.1.3",
-        "level": 2
+        "level": 3
       },
       {
         "id": "旁证对维数归纳",
         "name": "旁证（对维数归纳）",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第10页",
+        "name": "原稿第10页",
+        "level": 1
       },
       {
         "id": "jacobi-矩阵",
         "name": "Jacobi 矩阵",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-10.1.4",
         "name": "定理 10.1.4",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-10.1.5",
         "name": "定理 10.1.5",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第11页",
+        "name": "原稿第11页",
+        "level": 1
       },
       {
         "id": "定理-10.1.6",
         "name": "定理 10.1.6",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-10.2.1-链式法则",
         "name": "定理 10.2.1　链式法则",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第12页",
+        "name": "原稿第12页",
+        "level": 1
       },
       {
         "id": "定理-10.2.2",
         "name": "定理 10.2.2",
-        "level": 2
+        "level": 3
       },
       {
         "id": "例",
         "name": "例",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-10.2.3",
         "name": "定理 10.2.3",
-        "level": 2
+        "level": 3
       },
       {
         "id": "例-1",
         "name": "例",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第13页",
+        "name": "原稿第13页",
+        "level": 1
       },
       {
         "id": "隐函数存在定理-1",
         "name": "10.3.1　隐函数存在定理",
-        "level": 1
+        "level": 2
       },
       {
         "id": "定理-10.3.1一元隐函数",
         "name": "定理 10.3.1（一元隐函数）",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-10.3.2多元隐函数",
         "name": "定理 10.3.2（多元隐函数）",
-        "level": 2
+        "level": 3
       },
       {
-        "id": "例-2",
-        "name": "例",
-        "level": 2
+        "id": "例原稿首行",
+        "name": "例·原稿首行",
+        "level": 3
       },
       {
         "id": "定理-10.3.3隐映射",
         "name": "定理 10.3.3（隐映射）",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第14页",
+        "name": "原稿第14页",
+        "level": 1
       },
       {
         "id": "定理-10.3.4反函数存在性",
         "name": "定理 10.3.4（反函数存在性）",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-10.3.5逆映射存在性",
         "name": "定理 10.3.5（逆映射存在性）",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第15页",
+        "name": "原稿第15页",
+        "level": 1
       },
       {
         "id": "逆映射的偏导数",
         "name": "逆映射的偏导数",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-9.10.2",
         "name": "定理 9.10.2",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-10.5.1微分中值定理",
         "name": "定理 10.5.1（微分中值定理）",
-        "level": 1
+        "level": 3
       },
       {
         "id": "推论-10.5.1",
         "name": "推论 10.5.1",
-        "level": 2
+        "level": 3
       },
       {
         "id": "证明拟微分中值定理",
         "name": "证明拟微分中值定理",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第16页",
+        "name": "原稿第16页",
+        "level": 1
       },
       {
         "id": "拟微分中值定理的证明",
         "name": "拟微分中值定理的证明",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-10.5.2taylor",
         "name": "定理 10.5.2（Taylor）",
-        "level": 1
+        "level": 3
       },
       {
         "id": "定理-10.5.3peano-型余项",
         "name": "定理 10.5.3（Peano 型余项）",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第17页",
+        "name": "原稿第17页",
+        "level": 1
       },
       {
         "id": "peano-型余项的证明",
         "name": "Peano 型余项的证明",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理-10.5.4必要条件",
         "name": "定理 10.5.4（必要条件）",
-        "level": 1
+        "level": 3
       },
       {
         "id": "定理-10.5.5充分条件及推论-10.5.2",
         "name": "定理 10.5.5（充分条件）及推论 10.5.2",
-        "level": 1
+        "level": 3
+      },
+      {
+        "id": "原板书图例1",
+        "name": "原板书图：例1",
+        "level": 3
       },
       {
         "id": "板书例-1",
         "name": "板书例 1",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原板书图例3例2",
+        "name": "原板书图：例3、例2",
+        "level": 3
       },
       {
         "id": "板书例-3",
         "name": "板书例 3",
-        "level": 2
+        "level": 3
       },
       {
         "id": "板书例-2",
         "name": "板书例 2",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "勘校说明与原笔记分开",
+        "name": "勘校说明（与原笔记分开）",
+        "level": 1
+      },
+      {
+        "id": "n01-原式与适用条件",
+        "name": "N01　原式与适用条件",
+        "level": 3
+      },
+      {
+        "id": "n02-边界极限证明的范围",
+        "name": "N02　边界极限证明的范围",
+        "level": 3
+      },
+      {
+        "id": "n03-凸函数估计的记号",
+        "name": "N03　凸函数估计的记号",
+        "level": 3
+      },
+      {
+        "id": "n04-可微推出连续的估计",
+        "name": "N04　可微推出连续的估计",
+        "level": 3
+      },
+      {
+        "id": "n05-链式法则中的余项",
+        "name": "N05　链式法则中的余项",
+        "level": 3
+      },
+      {
+        "id": "n06-极坐标题目的定义域",
+        "name": "N06　极坐标题目的定义域",
+        "level": 3
+      },
+      {
+        "id": "n07-隐函数证明与例题",
+        "name": "N07　隐函数证明与例题",
+        "level": 3
+      },
+      {
+        "id": "n08-区域常值的两段记录",
+        "name": "N08　区域常值的两段记录",
+        "level": 3
+      },
+      {
+        "id": "n09-拟微分中值不等式的范数",
+        "name": "N09　拟微分中值不等式的范数",
+        "level": 3
+      },
+      {
+        "id": "n10-taylor-与极值的局部范围",
+        "name": "N10　Taylor 与极值的局部范围",
+        "level": 3
+      },
+      {
+        "id": "n11-板书例3的乘子符号",
+        "name": "N11　板书例3的乘子符号",
+        "level": 3
       }
     ],
     "page_anchors": [
@@ -996,21 +1146,24 @@
       14,
       15,
       16,
-      17
+      17,
+      18,
+      19,
+      20
     ],
     "pdf_figures": [
       {
         "key": "embedded-bbac3682c5b7",
         "kind": "embedded_image",
         "pdf_url": "previews/4b73c1ce362f275eab64.pdf",
-        "pdf_sha256": "846c13c6a5412b5bd0a92b286798329f9a8bc72cac0668da74790843a995a814",
-        "pdf_pages": 17,
+        "pdf_sha256": "16351a836c0fdf2797088b05521238e6fb7643ad28c6a5e7b5dfcf6b82d344c0",
+        "pdf_pages": 20,
         "page": 1,
         "crop": [
           53.179019927978516,
-          56.62396240234375,
+          156.6490478515625,
           542.0977783203125,
-          315.52508544921875
+          415.5501708984375
         ],
         "page_size": [
           595.280029296875,
@@ -1018,7 +1171,7 @@
         ],
         "width": 1862,
         "height": 986,
-        "source_sha256": "d4b03045a46c879d40f8fb60ecc9654c64bceec3f48d9f51f871bc03575d36a3",
+        "source_sha256": "203b572009c864226227d45f1a2e5f03a0de5fa47eb79daa9818b9449a2c1acb",
         "source_image_sha256": "bbac3682c5b7777f491596955a59383e66518bf1552c15cdb175b9b91c88515b",
         "source_image_rgb_sha256": "92313b247c5011e66363d8f8a38660871d187a4ae8c723705ab11758e02f1969",
         "source_member": "map9.png",
@@ -1033,14 +1186,14 @@
         "key": "embedded-d8424b8ca8b4",
         "kind": "embedded_image",
         "pdf_url": "previews/4b73c1ce362f275eab64.pdf",
-        "pdf_sha256": "846c13c6a5412b5bd0a92b286798329f9a8bc72cac0668da74790843a995a814",
-        "pdf_pages": 17,
+        "pdf_sha256": "16351a836c0fdf2797088b05521238e6fb7643ad28c6a5e7b5dfcf6b82d344c0",
+        "pdf_pages": 20,
         "page": 6,
         "crop": [
           467.2611999511719,
-          42.52265930175781,
+          69.36824035644531,
           547.0868530273438,
-          105.58932495117188
+          132.43490600585938
         ],
         "page_size": [
           595.280029296875,
@@ -1048,27 +1201,29 @@
         ],
         "width": 181,
         "height": 143,
-        "source_sha256": "d4b03045a46c879d40f8fb60ecc9654c64bceec3f48d9f51f871bc03575d36a3",
+        "source_sha256": "203b572009c864226227d45f1a2e5f03a0de5fa47eb79daa9818b9449a2c1acb",
         "source_image_sha256": "d8424b8ca8b435808c22f0fbe0a36907ef69c269d9bf12ea63d9f4e198d9fe29",
         "source_image_rgb_sha256": "5e79a1230a7387c45a1b679491b53d3fd419358a76645ef5d5a4e748dca0868e",
         "source_member": "boundary.png",
         "original_url": "files/d8424b8ca8b435808c22f0fbe0a36907ef69c269d9bf12ea63d9f4e198d9fe29.png",
         "original_class": "reviewed-figure",
         "original_image_bytes": 34314,
-        "additional_published_image_bytes": 0
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图"
       },
       {
         "key": "embedded-b8915e6cc07e",
         "kind": "embedded_image",
         "pdf_url": "previews/4b73c1ce362f275eab64.pdf",
-        "pdf_sha256": "846c13c6a5412b5bd0a92b286798329f9a8bc72cac0668da74790843a995a814",
-        "pdf_pages": 17,
+        "pdf_sha256": "16351a836c0fdf2797088b05521238e6fb7643ad28c6a5e7b5dfcf6b82d344c0",
+        "pdf_pages": 20,
         "page": 6,
         "crop": [
-          422.36224365234375,
-          410.6055908203125,
-          547.0869140625,
-          538.8036499023438
+          418.7294921875,
+          446.34808349609375,
+          543.4542236328125,
+          574.546142578125
         ],
         "page_size": [
           595.280029296875,
@@ -1076,27 +1231,29 @@
         ],
         "width": 395,
         "height": 406,
-        "source_sha256": "d4b03045a46c879d40f8fb60ecc9654c64bceec3f48d9f51f871bc03575d36a3",
+        "source_sha256": "203b572009c864226227d45f1a2e5f03a0de5fa47eb79daa9818b9449a2c1acb",
         "source_image_sha256": "b8915e6cc07e38e461331db1b85617f54993917854ba2e149fcdacb7f2eff630",
         "source_image_rgb_sha256": "f4b068bc1b40648bd3592292eeb453adad30115185053c8b5f5dd954b67c90eb",
         "source_member": "convexball.png",
         "original_url": "files/b8915e6cc07e38e461331db1b85617f54993917854ba2e149fcdacb7f2eff630.png",
         "original_class": "reviewed-figure",
         "original_image_bytes": 46459,
-        "additional_published_image_bytes": 0
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图"
       },
       {
         "key": "embedded-f01171eaf197",
         "kind": "embedded_image",
         "pdf_url": "previews/4b73c1ce362f275eab64.pdf",
-        "pdf_sha256": "846c13c6a5412b5bd0a92b286798329f9a8bc72cac0668da74790843a995a814",
-        "pdf_pages": 17,
+        "pdf_sha256": "16351a836c0fdf2797088b05521238e6fb7643ad28c6a5e7b5dfcf6b82d344c0",
+        "pdf_pages": 20,
         "page": 7,
         "crop": [
           53.179019927978516,
-          56.621917724609375,
+          78.22097778320312,
           542.0977783203125,
-          261.55169677734375
+          283.1507568359375
         ],
         "page_size": [
           595.280029296875,
@@ -1104,7 +1261,7 @@
         ],
         "width": 1880,
         "height": 788,
-        "source_sha256": "d4b03045a46c879d40f8fb60ecc9654c64bceec3f48d9f51f871bc03575d36a3",
+        "source_sha256": "203b572009c864226227d45f1a2e5f03a0de5fa47eb79daa9818b9449a2c1acb",
         "source_image_sha256": "f01171eaf197ffa907dbb5afa372bc3cfaf2c216ebbc61dd6b2cf37ff6bfd0b0",
         "source_image_rgb_sha256": "b358d176c55f900ba438cf6e9b14c49ad78f6425ec1c6790889619037955d1ad",
         "source_member": "map10.png",
@@ -1119,14 +1276,14 @@
         "key": "embedded-a9d86f6d07c3",
         "kind": "embedded_image",
         "pdf_url": "previews/4b73c1ce362f275eab64.pdf",
-        "pdf_sha256": "846c13c6a5412b5bd0a92b286798329f9a8bc72cac0668da74790843a995a814",
-        "pdf_pages": 17,
+        "pdf_sha256": "16351a836c0fdf2797088b05521238e6fb7643ad28c6a5e7b5dfcf6b82d344c0",
+        "pdf_pages": 20,
         "page": 12,
         "crop": [
           162.406494140625,
-          381.6199951171875,
+          520.8580932617188,
           199.2569580078125,
-          406.1869812011719
+          545.425048828125
         ],
         "page_size": [
           595.280029296875,
@@ -1134,27 +1291,29 @@
         ],
         "width": 72,
         "height": 48,
-        "source_sha256": "d4b03045a46c879d40f8fb60ecc9654c64bceec3f48d9f51f871bc03575d36a3",
+        "source_sha256": "203b572009c864226227d45f1a2e5f03a0de5fa47eb79daa9818b9449a2c1acb",
         "source_image_sha256": "a9d86f6d07c330586f040e25e863119fa9cdf25cb6d2a3c43e4e427f69c5e346",
         "source_image_rgb_sha256": "3a18318999db9235b726f859efa27fd0ccec22888a14c8102cc8549addaacd18",
         "source_member": "inverse-graph.png",
         "original_url": "files/a9d86f6d07c330586f040e25e863119fa9cdf25cb6d2a3c43e4e427f69c5e346.png",
         "original_class": "source-trio-inverse",
         "original_image_bytes": 4079,
-        "additional_published_image_bytes": 0
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图"
       },
       {
         "key": "embedded-1b9c47b562fc",
         "kind": "embedded_image",
         "pdf_url": "previews/4b73c1ce362f275eab64.pdf",
-        "pdf_sha256": "846c13c6a5412b5bd0a92b286798329f9a8bc72cac0668da74790843a995a814",
-        "pdf_pages": 17,
+        "pdf_sha256": "16351a836c0fdf2797088b05521238e6fb7643ad28c6a5e7b5dfcf6b82d344c0",
+        "pdf_pages": 20,
         "page": 15,
         "crop": [
           48.18898010253906,
-          42.521385192871094,
+          141.75265502929688,
           98.08190155029297,
-          90.73723602294922
+          189.968505859375
         ],
         "page_size": [
           595.280029296875,
@@ -1162,14 +1321,82 @@
         ],
         "width": 119,
         "height": 115,
-        "source_sha256": "d4b03045a46c879d40f8fb60ecc9654c64bceec3f48d9f51f871bc03575d36a3",
+        "source_sha256": "203b572009c864226227d45f1a2e5f03a0de5fa47eb79daa9818b9449a2c1acb",
         "source_image_sha256": "1b9c47b562fc4bf2d7337a4ff09549791d6d6cd5329c1bfc490b0d178dc33410",
         "source_image_rgb_sha256": "0e519e21e3b3afe137d2fd0bd56e8a8a3fb014dd9689fdf100d1e718ecd7eaa8",
         "source_member": "localball.png",
         "original_url": "files/1b9c47b562fc4bf2d7337a4ff09549791d6d6cd5329c1bfc490b0d178dc33410.png",
         "original_class": "reviewed-figure",
         "original_image_bytes": 24396,
-        "additional_published_image_bytes": 0
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图"
+      },
+      {
+        "key": "embedded-cb567e22d163",
+        "kind": "embedded_image",
+        "pdf_url": "previews/4b73c1ce362f275eab64.pdf",
+        "pdf_sha256": "16351a836c0fdf2797088b05521238e6fb7643ad28c6a5e7b5dfcf6b82d344c0",
+        "pdf_pages": 20,
+        "page": 17,
+        "crop": [
+          48.18898010253906,
+          60.035797119140625,
+          537.1077270507812,
+          470.4861145019531
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 1539,
+        "height": 1292,
+        "source_sha256": "203b572009c864226227d45f1a2e5f03a0de5fa47eb79daa9818b9449a2c1acb",
+        "source_image_sha256": "cb567e22d163492bd1c19e67377d181f8b28e97322c9a5f982e7b3b2c814a3d8",
+        "source_image_rgb_sha256": "9d4fb7b84484ce7ebec175419f001c482fe7ea829f8318acff75daa8879bec91",
+        "source_member": "board1.jpg",
+        "original_url": "files/cb567e22d163492bd1c19e67377d181f8b28e97322c9a5f982e7b3b2c814a3d8.jpg",
+        "original_class": "reviewed-figure",
+        "original_image_bytes": 487540,
+        "additional_published_image_bytes": 0,
+        "encoded_image_offset": 875756,
+        "encoded_image_bytes": 487540,
+        "encoded_image_mime": "image/jpeg",
+        "zoomable": true,
+        "original_title": "原图"
+      },
+      {
+        "key": "embedded-8c9adda1f49c",
+        "kind": "embedded_image",
+        "pdf_url": "previews/4b73c1ce362f275eab64.pdf",
+        "pdf_sha256": "16351a836c0fdf2797088b05521238e6fb7643ad28c6a5e7b5dfcf6b82d344c0",
+        "pdf_pages": 20,
+        "page": 18,
+        "crop": [
+          48.18898010253906,
+          60.031646728515625,
+          487.222412109375,
+          510.4067687988281
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 1200,
+        "height": 1231,
+        "source_sha256": "203b572009c864226227d45f1a2e5f03a0de5fa47eb79daa9818b9449a2c1acb",
+        "source_image_sha256": "8c9adda1f49cf744f6097cd1ba65c47e6e1ac1e67444f9999d63c8dc63115db7",
+        "source_image_rgb_sha256": "679cb938b928f60fc20773bd0e0fe09c1e9f39bd68236dfa5c7821a70494a109",
+        "source_member": "board3-2.jpg",
+        "original_url": "files/8c9adda1f49cf744f6097cd1ba65c47e6e1ac1e67444f9999d63c8dc63115db7.jpg",
+        "original_class": "reviewed-figure",
+        "original_image_bytes": 444231,
+        "additional_published_image_bytes": 0,
+        "encoded_image_offset": 1364881,
+        "encoded_image_bytes": 444231,
+        "encoded_image_mime": "image/jpeg",
+        "zoomable": true,
+        "original_title": "原图"
       }
     ]
   },
