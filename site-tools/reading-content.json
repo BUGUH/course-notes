@@ -1431,6 +1431,695 @@
       3
     ]
   },
+  "42698e8848f87b0c05b6": {
+    "source_sha256": "2dfe380697f8b7ad51111eb3464a0d51754b7f0e41705ae5ec523d848eaf2254",
+    "digest": "63f58b3e5394e65b4487c8bce51906585077cd9fe1ad9716036626a09beac8d9",
+    "headings": [
+      {
+        "id": "原1页试卷约定与判断题",
+        "name": "原1页：试卷约定与判断题",
+        "level": 1
+      },
+      {
+        "id": "一判断题",
+        "name": "一、判断题",
+        "level": 2
+      },
+      {
+        "id": "原2页填空题与大题",
+        "name": "原2页：填空题与大题",
+        "level": 1
+      },
+      {
+        "id": "二填空题",
+        "name": "二、填空题",
+        "level": 2
+      },
+      {
+        "id": "三实对称矩阵",
+        "name": "三、实对称矩阵",
+        "level": 2
+      },
+      {
+        "id": "四正规算子的多项式表述",
+        "name": "四、正规算子的多项式表述",
+        "level": 2
+      },
+      {
+        "id": "五半正定矩阵",
+        "name": "五、半正定矩阵",
+        "level": 2
+      },
+      {
+        "id": "六奇异值与正交矩阵",
+        "name": "六、奇异值与正交矩阵",
+        "level": 2
+      },
+      {
+        "id": "原4页复习要点",
+        "name": "原4页：复习要点",
+        "level": 1
+      },
+      {
+        "id": "原4页矩阵标准型",
+        "name": "原4页：矩阵标准型",
+        "level": 1
+      },
+      {
+        "id": "原5页矩阵分解原表",
+        "name": "原5页：矩阵分解原表",
+        "level": 1
+      },
+      {
+        "id": "原表的必要勘校",
+        "name": "原表的必要勘校",
+        "level": 2
+      },
+      {
+        "id": "原5页奇异值分解",
+        "name": "原5页：奇异值分解",
+        "level": 1
+      },
+      {
+        "id": "原5页极分解",
+        "name": "原5页：极分解",
+        "level": 1
+      },
+      {
+        "id": "原6页谱分解与奇异值分解",
+        "name": "原6页：谱分解与奇异值分解",
+        "level": 1
+      },
+      {
+        "id": "谱分解",
+        "name": "谱分解",
+        "level": 2
+      },
+      {
+        "id": "奇异值分解",
+        "name": "奇异值分解",
+        "level": 2
+      },
+      {
+        "id": "原7页正交三角分解",
+        "name": "原7页：正交三角分解",
+        "level": 1
+      },
+      {
+        "id": "本人框注对应的公式",
+        "name": "本人框注对应的公式",
+        "level": 2
+      },
+      {
+        "id": "原例题上的本人演算",
+        "name": "原例题上的本人演算",
+        "level": 2
+      },
+      {
+        "id": "原8页lu分解",
+        "name": "原8页：LU分解",
+        "level": 1
+      },
+      {
+        "id": "标题对应的原例题",
+        "name": "标题对应的原例题",
+        "level": 2
+      },
+      {
+        "id": "本人黄色高亮对应的定理与公式",
+        "name": "本人黄色高亮对应的定理与公式",
+        "level": 2
+      },
+      {
+        "id": "原9页行列式内积与投影",
+        "name": "原9页：行列式、内积与投影",
+        "level": 1
+      },
+      {
+        "id": "正交列向量与-hadamard-不等式",
+        "name": "正交列向量与 Hadamard 不等式",
+        "level": 2
+      },
+      {
+        "id": "对偶基与范数等价",
+        "name": "对偶基与范数等价",
+        "level": 2
+      },
+      {
+        "id": "自伴投影与正交补空间",
+        "name": "自伴投影与正交补空间",
+        "level": 2
+      },
+      {
+        "id": "同时对角化中的空间记号",
+        "name": "同时对角化中的空间记号",
+        "level": 2
+      },
+      {
+        "id": "二次型在单位球面上的驻点",
+        "name": "二次型在单位球面上的驻点",
+        "level": 2
+      },
+      {
+        "id": "极化分解的例题标记",
+        "name": "极化分解的例题标记",
+        "level": 2
+      },
+      {
+        "id": "沿直和因子的投影",
+        "name": "沿直和因子的投影",
+        "level": 2
+      },
+      {
+        "id": "原10页反射插值与正规算子",
+        "name": "原10页：反射、插值与正规算子",
+        "level": 1
+      },
+      {
+        "id": "反射的必要题面与高亮",
+        "name": "反射的必要题面与高亮",
+        "level": 2
+      },
+      {
+        "id": "酉矩阵的交换子表示",
+        "name": "酉矩阵的交换子表示",
+        "level": 2
+      },
+      {
+        "id": "谱分解中的插值多项式",
+        "name": "谱分解中的插值多项式",
+        "level": 2
+      },
+      {
+        "id": "正规性与伴随的多项式表示",
+        "name": "正规性与伴随的多项式表示",
+        "level": 2
+      },
+      {
+        "id": "原11页实化复化与共同特征向量",
+        "name": "原11页：实化、复化与共同特征向量",
+        "level": 1
+      },
+      {
+        "id": "正规算子满足二次多项式",
+        "name": "正规算子满足二次多项式",
+        "level": 2
+      },
+      {
+        "id": "交换算子族的共同特征向量",
+        "name": "交换算子族的共同特征向量",
+        "level": 2
+      },
+      {
+        "id": "没有实特征向量的正交算子",
+        "name": "没有实特征向量的正交算子",
+        "level": 2
+      },
+      {
+        "id": "实化的行列式",
+        "name": "实化的行列式",
+        "level": 2
+      },
+      {
+        "id": "复化与对偶",
+        "name": "复化与对偶",
+        "level": 2
+      },
+      {
+        "id": "原12页同时对角化",
+        "name": "原12页：同时对角化",
+        "level": 1
+      },
+      {
+        "id": "不同特征值的情形",
+        "name": "不同特征值的情形",
+        "level": 2
+      },
+      {
+        "id": "有限交换矩阵组",
+        "name": "有限交换矩阵组",
+        "level": 2
+      },
+      {
+        "id": "任意交换矩阵族",
+        "name": "任意交换矩阵族",
+        "level": 2
+      },
+      {
+        "id": "同时对角化的应用",
+        "name": "同时对角化的应用",
+        "level": 2
+      },
+      {
+        "id": "原13页自伴算子与二次型",
+        "name": "原13页：自伴算子与二次型",
+        "level": 1
+      },
+      {
+        "id": "两个埃尔米特算子的线性组合",
+        "name": "两个埃尔米特算子的线性组合",
+        "level": 2
+      },
+      {
+        "id": "自伴算子的特征值与不变子空间",
+        "name": "自伴算子的特征值与不变子空间",
+        "level": 2
+      },
+      {
+        "id": "埃尔米特二次型的典范形",
+        "name": "埃尔米特二次型的典范形",
+        "level": 2
+      },
+      {
+        "id": "两个二次型同时化为典范式",
+        "name": "两个二次型同时化为典范式",
+        "level": 2
+      },
+      {
+        "id": "非负算子的等价条件",
+        "name": "非负算子的等价条件",
+        "level": 2
+      },
+      {
+        "id": "原14页正交算子与实正规算子",
+        "name": "原14页：正交算子与实正规算子",
+        "level": 1
+      },
+      {
+        "id": "正交算子的分块",
+        "name": "正交算子的分块",
+        "level": 2
+      },
+      {
+        "id": "实正规算子的共轭特征值",
+        "name": "实正规算子的共轭特征值",
+        "level": 2
+      },
+      {
+        "id": "相似",
+        "name": "相似",
+        "level": 1
+      },
+      {
+        "id": "二次型",
+        "name": "二次型",
+        "level": 1
+      },
+      {
+        "id": "特殊的二次型",
+        "name": "特殊的二次型",
+        "level": 1
+      },
+      {
+        "id": "原1517页导图必要勘校",
+        "name": "原15–17页导图：必要勘校",
+        "level": 1
+      },
+      {
+        "id": "原27页本人试卷订正",
+        "name": "原27页：本人试卷订正",
+        "level": 1
+      },
+      {
+        "id": "一不变子空间",
+        "name": "一、不变子空间",
+        "level": 2
+      },
+      {
+        "id": "五正交投影与奇异值分解的板书",
+        "name": "五、正交投影与奇异值分解的板书",
+        "level": 2
+      },
+      {
+        "id": "七正交矩阵的方形子矩阵",
+        "name": "七、正交矩阵的方形子矩阵",
+        "level": 2
+      }
+    ],
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "pdf_figures": [
+      {
+        "key": "ink-original27-board",
+        "kind": "raster",
+        "pdf_url": "files/ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b.pdf",
+        "pdf_sha256": "ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b",
+        "pdf_pages": 38,
+        "page": 37,
+        "crop": [
+          85.03938293457031,
+          261.5426330566406,
+          510.2457275390625,
+          658.0741577148438
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 1038,
+        "height": 968,
+        "source_sha256": "2dfe380697f8b7ad51111eb3464a0d51754b7f0e41705ae5ec523d848eaf2254",
+        "source_member": "figures/original27-board.pdf",
+        "source_image_sha256": "20beef9391d132d91b3de1ac36b0a6fc8acc92a936b48dbb767c9bc7444118a4",
+        "source_rgb_sha256": "5f84aa1cbd8e024279d0eed7228deee80eec185f1841e39ae3a13c065aa06389",
+        "original_title": "原板书",
+        "zoomable": true,
+        "additional_published_image_bytes": 0
+      },
+      {
+        "key": "ink-dual-reminder",
+        "kind": "raster",
+        "pdf_url": "files/ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b.pdf",
+        "pdf_sha256": "ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b",
+        "pdf_pages": 38,
+        "page": 24,
+        "crop": [
+          129.84886169433594,
+          109.63890075683594,
+          285.7547607421875,
+          138.05081176757812
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 867,
+        "height": 158,
+        "source_sha256": "2dfe380697f8b7ad51111eb3464a0d51754b7f0e41705ae5ec523d848eaf2254",
+        "source_member": "figures/dual-reminder.png",
+        "source_image_sha256": "487db1d37648d2128fd232be3c24c3e9c2131a4c735cecb1811e1a02bd2b1189",
+        "source_rgb_sha256": "1d5641bad7317d44ad2c955170faf80ff96f1e689838a2ef70b9dfac876d29f3",
+        "original_title": "原笔迹",
+        "zoomable": true,
+        "additional_published_image_bytes": 0,
+        "original_class": "source-note-dual-reminder",
+        "display_width_em": 14.173263549804688,
+        "browser_view_uses_source_pdf_crop_not_a_separate_png": true
+      },
+      {
+        "key": "ink-common-reminder",
+        "kind": "raster",
+        "pdf_url": "files/ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b.pdf",
+        "pdf_sha256": "ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b",
+        "pdf_pages": 38,
+        "page": 22,
+        "crop": [
+          53.85826873779297,
+          721.302001953125,
+          73.7008285522461,
+          751.5127563476562
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 111,
+        "height": 169,
+        "source_sha256": "2dfe380697f8b7ad51111eb3464a0d51754b7f0e41705ae5ec523d848eaf2254",
+        "source_member": "figures/common-reminder.png",
+        "source_image_sha256": "f4493bb7286c36e9b3dca7c053ff81cfea555567e8ab270a105938334217e2ea",
+        "source_rgb_sha256": "f6b5d554ac199977e0b6b9dad0421b0989dc5629b4f842ab80fe0a8d1a1cf728",
+        "original_title": "原笔迹",
+        "zoomable": true,
+        "additional_published_image_bytes": 0,
+        "original_class": "source-note-common-reminder",
+        "display_width_em": 1.8038690740411931,
+        "browser_view_uses_source_pdf_crop_not_a_separate_png": true
+      },
+      {
+        "key": "ink-fill04-diagonal-sketch",
+        "kind": "raster",
+        "pdf_url": "files/ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b.pdf",
+        "pdf_sha256": "ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b",
+        "pdf_pages": 38,
+        "page": 3,
+        "crop": [
+          268.7544860839844,
+          726.5443725585938,
+          353.7940673828125,
+          788.03173828125
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 473,
+        "height": 342,
+        "source_sha256": "2dfe380697f8b7ad51111eb3464a0d51754b7f0e41705ae5ec523d848eaf2254",
+        "source_member": "figures/fill04-diagonal-sketch.png",
+        "source_image_sha256": "26925149fa18f7cf2c0b6a9fb36df5aa4bb2d4a12988b2ca6bf8480bb6226912",
+        "source_rgb_sha256": "feb824ebd16b68d876f5840d4475a2182b14271323e3e0e227d76b4263bbd432",
+        "original_title": "原笔迹",
+        "zoomable": true,
+        "additional_published_image_bytes": 0,
+        "original_class": "source-note-fill04-diagonal-sketch",
+        "display_width_em": 7.730871027166193,
+        "browser_view_uses_source_pdf_crop_not_a_separate_png": true
+      },
+      {
+        "key": "ink-fill04-overwrite",
+        "kind": "raster",
+        "pdf_url": "files/ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b.pdf",
+        "pdf_sha256": "ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b",
+        "pdf_pages": 38,
+        "page": 3,
+        "crop": [
+          285.7623596191406,
+          643.4364624023438,
+          336.7861022949219,
+          681.165283203125
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 284,
+        "height": 210,
+        "source_sha256": "2dfe380697f8b7ad51111eb3464a0d51754b7f0e41705ae5ec523d848eaf2254",
+        "source_member": "figures/fill04-overwrite.png",
+        "source_image_sha256": "2785f253ac0dcebada3a0549a19ded567836ba9bec1df4f4127229c9c6941f8c",
+        "source_rgb_sha256": "4f5686626f7edf165305432b2ab6cc5e6713e6eea40778033f899bec60a3cea5",
+        "original_title": "原笔迹",
+        "zoomable": true,
+        "additional_published_image_bytes": 0,
+        "original_class": "source-note-fill04-overwrite",
+        "display_width_em": 4.638522061434659,
+        "browser_view_uses_source_pdf_crop_not_a_separate_png": true
+      },
+      {
+        "key": "ink-sketch-blue-axis",
+        "kind": "raster",
+        "pdf_url": "files/ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b.pdf",
+        "pdf_sha256": "ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b",
+        "pdf_pages": 38,
+        "page": 3,
+        "crop": [
+          261.6678771972656,
+          386.43310546875,
+          360.8807067871094,
+          461.20220947265625
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 552,
+        "height": 416,
+        "source_sha256": "2dfe380697f8b7ad51111eb3464a0d51754b7f0e41705ae5ec523d848eaf2254",
+        "source_member": "figures/sketch-blue-axis.png",
+        "source_image_sha256": "bccf677a4921422f2b4060794df3bb4640a9c47cb666ce653983752e0ae43a7e",
+        "source_rgb_sha256": "2683ebdb15cf5e894db5d4097f149b9d6f084fb0e9d46ba755fb849e00c415d2",
+        "original_title": "原笔迹",
+        "zoomable": true,
+        "additional_published_image_bytes": 0,
+        "original_class": "source-note-sketch-blue-axis",
+        "display_width_em": 9.01934814453125,
+        "browser_view_uses_source_pdf_crop_not_a_separate_png": true
+      },
+      {
+        "key": "ink-sketch-image-kernel",
+        "kind": "raster",
+        "pdf_url": "files/ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b.pdf",
+        "pdf_sha256": "ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b",
+        "pdf_pages": 38,
+        "page": 2,
+        "crop": [
+          254.5812530517578,
+          383.8990173339844,
+          367.96734619140625,
+          466.86883544921875
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 630,
+        "height": 461,
+        "source_sha256": "2dfe380697f8b7ad51111eb3464a0d51754b7f0e41705ae5ec523d848eaf2254",
+        "source_member": "figures/sketch-image-kernel.png",
+        "source_image_sha256": "c51fd4f580eb7af6ee5e62d8502fbec86c8f08f8e3e87e3c0be8ae93af9b2a9f",
+        "source_rgb_sha256": "cca8da8f3667d0f0f73c15ca67b49fc3745f59b5f5bba628c028baa53dffc6e8",
+        "original_title": "原笔迹",
+        "zoomable": true,
+        "additional_published_image_bytes": 0,
+        "original_class": "source-note-sketch-image-kernel",
+        "display_width_em": 10.30782664905895,
+        "browser_view_uses_source_pdf_crop_not_a_separate_png": true
+      },
+      {
+        "key": "ink-sketch-skew",
+        "kind": "raster",
+        "pdf_url": "files/ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b.pdf",
+        "pdf_sha256": "ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b",
+        "pdf_pages": 38,
+        "page": 1,
+        "crop": [
+          247.49464416503906,
+          365.02935791015625,
+          375.05401611328125,
+          477.1160888671875
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 709,
+        "height": 623,
+        "source_sha256": "2dfe380697f8b7ad51111eb3464a0d51754b7f0e41705ae5ec523d848eaf2254",
+        "source_member": "figures/sketch-skew.png",
+        "source_image_sha256": "b4781d1e148f238de130fb0bd7f5f5232795a59b06c386ee8df72853af9c9123",
+        "source_rgb_sha256": "2086af31d9de1a28b77c3236035d74a0ea74e2cac6e4a687cfebbfe45cecab2f",
+        "original_title": "原笔迹",
+        "zoomable": true,
+        "additional_published_image_bytes": 0,
+        "original_class": "source-note-sketch-skew",
+        "display_width_em": 11.59630654074929,
+        "browser_view_uses_source_pdf_crop_not_a_separate_png": true
+      },
+      {
+        "key": "map-1",
+        "kind": "vector_page",
+        "pdf_url": "files/ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b.pdf",
+        "pdf_sha256": "ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b",
+        "pdf_pages": 38,
+        "page": 31,
+        "crop": [
+          81.859375,
+          212.0646209716797,
+          1153.30224609375,
+          639.5137939453125
+        ],
+        "page_size": [
+          1190.550048828125,
+          841.8900146484375
+        ],
+        "width": 2469,
+        "height": 985,
+        "source_sha256": "2dfe380697f8b7ad51111eb3464a0d51754b7f0e41705ae5ec523d848eaf2254",
+        "source_tikz_sha256": "180163a733a1a56cfbccf6a13294a32603caaf9e59abee03d2dca28247a09f0a",
+        "source_pdf_page_content_sha256": "352e07d755177054e6f1e7f86b95d605bbf63587d716ce24beb24a14c695b93a",
+        "source_vector_commands": 79,
+        "source_graph_math_blocks": 56,
+        "original_title": "相似",
+        "zoomable": true,
+        "additional_published_image_bytes": 0
+      },
+      {
+        "key": "map-2",
+        "kind": "vector_page",
+        "pdf_url": "files/ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b.pdf",
+        "pdf_sha256": "ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b",
+        "pdf_pages": 38,
+        "page": 32,
+        "crop": [
+          37.59429931640625,
+          259.0921936035156,
+          966.9063720703125,
+          593.0464477539062
+        ],
+        "page_size": [
+          1190.550048828125,
+          841.8900146484375
+        ],
+        "width": 2549,
+        "height": 916,
+        "source_sha256": "2dfe380697f8b7ad51111eb3464a0d51754b7f0e41705ae5ec523d848eaf2254",
+        "source_tikz_sha256": "b41e9dfd3c8017cf13ae79c1f28901ccec21d16d30482519e50f113e3b900e5a",
+        "source_pdf_page_content_sha256": "41280b611ebf330d2cd05a743daaa9fb4a2b6c87590ef2d3aa3d7108f2b9a189",
+        "source_vector_commands": 49,
+        "source_graph_math_blocks": 31,
+        "original_title": "二次型",
+        "zoomable": true,
+        "additional_published_image_bytes": 0
+      },
+      {
+        "key": "map-3",
+        "kind": "vector_page",
+        "pdf_url": "files/ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b.pdf",
+        "pdf_sha256": "ce063e812f05aa1c9ed1b776b2ffaf4faa05704833dd18ae2a557ec70e7a8b0b",
+        "pdf_pages": 38,
+        "page": 33,
+        "crop": [
+          34.765380859375,
+          223.5789337158203,
+          1154.2725830078125,
+          628.994384765625
+        ],
+        "page_size": [
+          1190.550048828125,
+          841.8900146484375
+        ],
+        "width": 2546,
+        "height": 922,
+        "source_sha256": "2dfe380697f8b7ad51111eb3464a0d51754b7f0e41705ae5ec523d848eaf2254",
+        "source_tikz_sha256": "8d78e11163b4b4d07bb9ac650ea84ba121bb667b2cac709732617e5a9de6f169",
+        "source_pdf_page_content_sha256": "2b71c167be7a85bad3dd9e152507565fcdcf6aee96d93802b0720ab87fe9b5c4",
+        "source_vector_commands": 61,
+        "source_graph_math_blocks": 48,
+        "original_title": "特殊的二次型",
+        "zoomable": true,
+        "additional_published_image_bytes": 0
+      }
+    ]
+  },
   "46be1b99329cd2964bc4": {
     "source_sha256": "4ba14eb85acfeba8755c14f0d4a2e3ce041d9ce2b1ff1587699b02c632933f97",
     "digest": "71d93c52ef2bbf7e77d734055076aca3bb61bd3d2fd8b3d82cd54da3f05dfa66",

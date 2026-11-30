@@ -20,6 +20,9 @@ def validate(figures,row):
         assert 0<=x0<x1<=w and 0<=y0<y1<=h
         assert abs((x1-x0)/(y1-y0)-f['width']/f['height'])<.0001
         assert type(f.get('zoomable',False)) is bool
+        if 'display_width_em' in f:
+            value=f['display_width_em']
+            assert type(value) in (int,float) and math.isfinite(value) and 0<value<=64
         if f.get('kind','raster') in ('raster','embedded_image'):
             assert re.fullmatch(r'[0-9a-f]{64}',f['source_image_sha256'])
             if f.get('kind')=='embedded_image':
@@ -44,6 +47,7 @@ def figure_html(f):
     number=lambda v:format(v,'.14g')
     crop=','.join(map(number,f['crop']))
     uri='../'+f['pdf_url'];page=str(f['page'])
+    display_width=(' style="width:'+number(f['display_width_em'])+'em;max-width:100%;height:auto"') if 'display_width_em' in f else ''
     if f.get('kind')=='embedded_image':
         encoded=('data-encoded-offset="'+str(f['encoded_image_offset'])+'" data-encoded-length="'+str(f['encoded_image_bytes'])+'" ') if 'encoded_image_offset' in f else ''
         if 'encoded_image_sha256' in f:
@@ -53,7 +57,7 @@ def figure_html(f):
             f'data-pdf-page="{page}" data-pdf-crop="{crop}" data-source-image-sha256="{f["source_image_sha256"]}" '+
             f'data-source-image-rgb="{f["source_image_rgb_sha256"]}" '+encoded+'>'+
             f'<canvas class="{escape(f["original_class"],quote=True)}" data-original-img-src="../{f["original_url"]}" '+
-            f'width="{f["width"]}" height="{f["height"]}" role="img" aria-label="原图"></canvas>'+
+            f'width="{f["width"]}" height="{f["height"]}"'+display_width+' role="img" aria-label="原图"></canvas>'+
             '<span class="source-figure-caption"><span class="source-figure-status" role="status">正在载入原图。</span> '+
             f'<a href="{escape(uri,quote=True)}#page={page}">打开原图所在PDF页</a></span></span>')
         if f.get('zoomable'):
@@ -67,7 +71,7 @@ def figure_html(f):
     return (f'<span class="source-pdf-figure" data-figure="{escape(f["key"],quote=True)}" '+title+
         f'data-pdf="{escape(uri,quote=True)}" data-pdf-sha256="{f["pdf_sha256"]}" '
         f'data-pdf-pages="{f["pdf_pages"]}" data-pdf-page="{page}" data-pdf-crop="{crop}">'
-        f'<canvas width="{f["width"]}" height="{f["height"]}" role="img" aria-label="原图">原图可在PDF中查看。</canvas>'
+        f'<canvas width="{f["width"]}" height="{f["height"]}"'+display_width+' role="img" aria-label="原图">原图可在PDF中查看。</canvas>'
         '<span class="source-figure-caption"><span class="source-figure-status" role="status">正在载入原图。</span> '+
         zoom+f'<a href="{escape(uri,quote=True)}#page={page}">打开原图所在PDF页</a></span></span>')
 
