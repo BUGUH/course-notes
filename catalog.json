@@ -761,15 +761,33 @@
       "type": "复习资料",
       "format": "PDF",
       "ext": ".pdf",
-      "bytes": 394741,
-      "pages": 18,
-      "sha256": "55e0942b1d8845fcd68bba23295cebdb09688c91d43d3854abe32f0093013621",
+      "bytes": 312341,
+      "pages": 17,
+      "sha256": "9ea8b760e61c02e0acffa02bd73894d8318bfdf5a57495f6de2913aebbc10f2c",
       "url": "previews/b4255c39e113ceb9f24b.pdf",
       "corrected": true,
-      "typeset_source_sha256": "ab09900910002acf5b83e0435b643bef08dd89944fe0a8d9beeff6ba26f199e5",
-      "asset_name": "55e0942b1d8845fcd68bba23295cebdb09688c91d43d3854abe32f0093013621.pdf",
+      "typeset_source_sha256": "8d15dd7143b85e1a780d2fc20587d6fecd1fe0f33d0cdcfc70cf26c8944219c4",
+      "asset_name": "9ea8b760e61c02e0acffa02bd73894d8318bfdf5a57495f6de2913aebbc10f2c.pdf",
       "reviewed": true,
-      "web_reading": "files/d6686c076a520dfe61b032858f38ba41b7270406f27d28fb4ef801d2fd8715fb.html"
+      "source_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        16,
+        17
+      ],
+      "original_pages": 18,
+      "web_reading": "files/fe8533e4c77cbdee4373e9d5c2ffb1521f9ae84839889f117420f20a4ed9193d.html"
     },
     {
       "id": "ad5e0b081611e67967c4",
@@ -2780,15 +2798,6 @@
       }
     },
     {
-      "name": "notes-9cae5b36ce35a59c.zip",
-      "sha": "9cae5b36ce35a59c530273347af4d82a6dd31d78fcc0f3d85c71f06d82b9e2cb",
-      "members": {
-        "54233e992fac05156fb539193b2b25828e2f310217d6d0b91fb316fb78f7607c.pdf": "54233e992fac05156fb539193b2b25828e2f310217d6d0b91fb316fb78f7607c",
-        "55e0942b1d8845fcd68bba23295cebdb09688c91d43d3854abe32f0093013621.pdf": "55e0942b1d8845fcd68bba23295cebdb09688c91d43d3854abe32f0093013621",
-        "d86c8ba1ea7cad6f60b83320acf87b342d3402c0cbff4215d23a070f7b7fe82a.pdf": "d86c8ba1ea7cad6f60b83320acf87b342d3402c0cbff4215d23a070f7b7fe82a"
-      }
-    },
-    {
       "name": "notes-961276fde14658eb.zip",
       "sha": "961276fde14658eb674a4a54123fba8d9e8b6597d521a4e69a04e5f586cf9b8a",
       "members": {
@@ -2813,6 +2822,15 @@
         "8ab3de20e5f252d36a683108330e3fbd50b6e75986a6319de98a2f6ad602f5bc.pdf": "8ab3de20e5f252d36a683108330e3fbd50b6e75986a6319de98a2f6ad602f5bc",
         "8f14af8cba0fbf062a9d8101d632b9f671992bbd32e85a994d2949effd0ca7c7.pdf": "8f14af8cba0fbf062a9d8101d632b9f671992bbd32e85a994d2949effd0ca7c7",
         "aa0eb1f741ab8db60cd705d311900c124d30aa43b0ecbf03b61aa445af439dc6.pdf": "aa0eb1f741ab8db60cd705d311900c124d30aa43b0ecbf03b61aa445af439dc6"
+      }
+    },
+    {
+      "name": "notes-135ae29502058ca1.zip",
+      "sha": "135ae29502058ca1a8e8974539e9c3de9d5e1d5adada262ad0d39513548935cd",
+      "members": {
+        "54233e992fac05156fb539193b2b25828e2f310217d6d0b91fb316fb78f7607c.pdf": "54233e992fac05156fb539193b2b25828e2f310217d6d0b91fb316fb78f7607c",
+        "9ea8b760e61c02e0acffa02bd73894d8318bfdf5a57495f6de2913aebbc10f2c.pdf": "9ea8b760e61c02e0acffa02bd73894d8318bfdf5a57495f6de2913aebbc10f2c",
+        "d86c8ba1ea7cad6f60b83320acf87b342d3402c0cbff4215d23a070f7b7fe82a.pdf": "d86c8ba1ea7cad6f60b83320acf87b342d3402c0cbff4215d23a070f7b7fe82a"
       }
     },
     {
@@ -2853,8 +2871,8 @@
       }
     },
     {
-      "name": "notes-3ab42236e6b4f882.zip",
-      "sha": "3ab42236e6b4f8828427ec8f087aff4ff49191b74a2e572ed5a2fe25e31e1002",
+      "name": "notes-46afef5797632773.zip",
+      "sha": "46afef5797632773d7575f813f408e79bf97dcf49de34bb25d49d342e996ff9c",
       "members": {
         "80d8163c7ef10ef337a96d31f18fa264180793a0447b0850fe53567c756e014a.html": "80d8163c7ef10ef337a96d31f18fa264180793a0447b0850fe53567c756e014a",
         "8d25c6cf82af535a195244822f74a68db076258b9a6f5fd0f903c18eacc9c684.html": "8d25c6cf82af535a195244822f74a68db076258b9a6f5fd0f903c18eacc9c684",
@@ -2865,9 +2883,9 @@
         "b7c1dc35788348a9395e2ba787406b9bf41f2cc1efe5815a3616754d51f39af0.html": "b7c1dc35788348a9395e2ba787406b9bf41f2cc1efe5815a3616754d51f39af0",
         "b801b84df9dcfaed8db997aaf0ace02a10aef470668af8d16fc5c1b83d19bd97.png": "b801b84df9dcfaed8db997aaf0ace02a10aef470668af8d16fc5c1b83d19bd97",
         "ba410ae4491574488fb0632da8a7d7d13b9bb772e5323fd3a26007967613303d.html": "ba410ae4491574488fb0632da8a7d7d13b9bb772e5323fd3a26007967613303d",
-        "d6686c076a520dfe61b032858f38ba41b7270406f27d28fb4ef801d2fd8715fb.html": "d6686c076a520dfe61b032858f38ba41b7270406f27d28fb4ef801d2fd8715fb",
         "db82ed2ba0f3a092184fb7dccb4a00a02af17c2ae816e1c0313951b273942d50.html": "db82ed2ba0f3a092184fb7dccb4a00a02af17c2ae816e1c0313951b273942d50",
-        "e3ac7fdcd2ea71846e3cd9b40cb29e4f7c1190ad286e51fa653cbd39eb85edb4.html": "e3ac7fdcd2ea71846e3cd9b40cb29e4f7c1190ad286e51fa653cbd39eb85edb4"
+        "e3ac7fdcd2ea71846e3cd9b40cb29e4f7c1190ad286e51fa653cbd39eb85edb4.html": "e3ac7fdcd2ea71846e3cd9b40cb29e4f7c1190ad286e51fa653cbd39eb85edb4",
+        "fe8533e4c77cbdee4373e9d5c2ffb1521f9ae84839889f117420f20a4ed9193d.html": "fe8533e4c77cbdee4373e9d5c2ffb1521f9ae84839889f117420f20a4ed9193d"
       }
     }
   ]

@@ -1827,248 +1827,338 @@
     ]
   },
   "b4255c39e113ceb9f24b": {
-    "source_sha256": "ab09900910002acf5b83e0435b643bef08dd89944fe0a8d9beeff6ba26f199e5",
-    "digest": "d6686c076a520dfe61b032858f38ba41b7270406f27d28fb4ef801d2fd8715fb",
+    "source_sha256": "8d15dd7143b85e1a780d2fc20587d6fecd1fe0f33d0cdcfc70cf26c8944219c4",
+    "digest": "fe8533e4c77cbdee4373e9d5c2ffb1521f9ae84839889f117420f20a4ed9193d",
     "headings": [
+      {
+        "id": "原稿第1页",
+        "name": "原稿第1页",
+        "level": 1
+      },
       {
         "id": "frenet-formula",
         "name": "Frenet formula",
+        "level": 2
+      },
+      {
+        "id": "原稿第2页",
+        "name": "原稿第2页",
         "level": 1
       },
       {
         "id": "一空间曲线局部理论",
         "name": "一、空间曲线局部理论",
-        "level": 1
+        "level": 2
       },
       {
         "id": "正则参数曲线弧长参数",
         "name": "1. 正则参数曲线，弧长参数",
-        "level": 2
+        "level": 3
       },
       {
         "id": "正则曲线的一些数值及-frenet-标架",
         "name": "2. 正则曲线的一些数值及 Frenet 标架",
-        "level": 2
+        "level": 3
       },
       {
         "id": "空间曲线的标准形式",
         "name": "3. 空间曲线的标准形式",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第3页",
+        "name": "原稿第3页",
+        "level": 1
       },
       {
         "id": "平面曲线",
         "name": "4. 平面曲线",
-        "level": 1
+        "level": 2
       },
       {
         "id": "空间曲线的基本定理",
         "name": "5. 空间曲线的基本定理",
-        "level": 1
+        "level": 2
       },
       {
         "id": "证",
         "name": "证",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第4页",
+        "name": "原稿第4页",
+        "level": 1
       },
       {
         "id": "习题-1.1",
         "name": "习题 1.1",
-        "level": 2
+        "level": 3
       },
       {
         "id": "习题-1.2",
         "name": "习题 1.2",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第5页",
+        "name": "原稿第5页",
+        "level": 1
       },
       {
         "id": "习题-1.3",
         "name": "习题 1.3",
-        "level": 2
+        "level": 3
       },
       {
         "id": "习题-1.4",
         "name": "习题 1.4",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿演算记录符号有误见n05",
+        "name": "原稿演算记录（符号有误，见N05）",
+        "level": 3
+      },
+      {
+        "id": "原稿第6页",
+        "name": "原稿第6页",
+        "level": 1
       },
       {
         "id": "习题-1.5",
         "name": "习题 1.5　???",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿试算记号与展开有误见n06",
+        "name": "原稿试算（记号与展开有误，见N06）",
+        "level": 3
       },
       {
         "id": "习题-1.6",
         "name": "习题 1.6",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第7页",
+        "name": "原稿第7页",
+        "level": 1
       },
       {
         "id": "二正则参数曲面局部理论",
         "name": "二、正则参数曲面（局部理论）",
-        "level": 1
+        "level": 2
       },
       {
         "id": "正则参数曲面",
         "name": "1. 正则参数曲面",
-        "level": 2
+        "level": 3
       },
       {
         "id": "第一基本形式",
         "name": "第一基本形式",
-        "level": 2
+        "level": 3
       },
       {
         "id": "gauss-映照",
         "name": "2. Gauss 映照",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第8页",
+        "name": "原稿第8页",
+        "level": 1
       },
       {
         "id": "命题",
         "name": "命题",
-        "level": 2
+        "level": 3
       },
       {
         "id": "第二基本形式",
         "name": "第二基本形式",
+        "level": 2
+      },
+      {
+        "id": "原稿第9页",
+        "name": "原稿第9页",
         "level": 1
       },
       {
         "id": "曲面的局部标准形式",
         "name": "曲面的局部标准形式",
-        "level": 1
+        "level": 2
       },
       {
         "id": "命题-1",
         "name": "命题",
-        "level": 2
+        "level": 3
       },
       {
         "id": "曲面上的特殊曲线",
         "name": "3. 曲面上的特殊曲线",
-        "level": 1
+        "level": 2
       },
       {
         "id": "曲率线",
         "name": "（1）曲率线",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第10页",
+        "name": "原稿第10页",
+        "level": 1
       },
       {
         "id": "渐近线",
         "name": "（2）渐近线",
-        "level": 2
+        "level": 3
       },
       {
         "id": "测地线",
         "name": "（3）测地线",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿第11页",
+        "name": "原稿第11页",
+        "level": 1
       },
       {
         "id": "一些特殊曲面",
         "name": "4. 一些特殊曲面",
+        "level": 2
+      },
+      {
+        "id": "原稿第12页",
+        "name": "原稿第12页",
         "level": 1
       },
       {
         "id": "极小曲面",
         "name": "极小曲面",
-        "level": 2
+        "level": 3
       },
       {
         "id": "定理几何意义",
         "name": "定理（几何意义）",
-        "level": 2
+        "level": 3
       },
       {
         "id": "等温参数",
         "name": "等温参数",
-        "level": 2
+        "level": 3
+      },
+      {
+        "id": "原稿证明记录未构成完整证明见n14",
+        "name": "原稿证明记录（未构成完整证明，见N14）",
+        "level": 3
+      },
+      {
+        "id": "原稿第13页",
+        "name": "原稿第13页",
+        "level": 1
       },
       {
         "id": "推论",
         "name": "推论",
-        "level": 2
+        "level": 3
       },
       {
         "id": "推论构造极小曲面",
         "name": "推论（构造极小曲面）",
-        "level": 2
+        "level": 3
       },
       {
         "id": "向量场",
         "name": "5. 向量场",
-        "level": 1
+        "level": 2
       },
       {
         "id": "定理",
         "name": "定理",
-        "level": 2
+        "level": 3
       },
       {
         "id": "首积分",
         "name": "首积分",
-        "level": 2
+        "level": 3
       },
       {
         "id": "特殊参数的构造",
         "name": "特殊参数的构造",
-        "level": 2
+        "level": 3
       },
       {
-        "id": "section",
-        "name": "2.1（2）",
+        "id": "原稿第16页",
+        "name": "原稿第16页",
         "level": 1
       },
       {
-        "id": "tchebyshef-网",
-        "name": "2.2 Tchebyshef 网",
+        "id": "习题-2.1",
+        "name": "习题 2.1",
+        "level": 3
+      },
+      {
+        "id": "习题-2.2",
+        "name": "习题 2.2",
+        "level": 3
+      },
+      {
+        "id": "习题-2.3",
+        "name": "习题 2.3",
+        "level": 3
+      },
+      {
+        "id": "习题-2.4",
+        "name": "习题 2.4",
+        "level": 3
+      },
+      {
+        "id": "习题-2.5",
+        "name": "习题 2.5",
+        "level": 3
+      },
+      {
+        "id": "习题-2.6",
+        "name": "习题 2.6",
+        "level": 3
+      },
+      {
+        "id": "习题-2.7",
+        "name": "习题 2.7",
+        "level": 3
+      },
+      {
+        "id": "习题-2.8",
+        "name": "习题 2.8",
+        "level": 3
+      },
+      {
+        "id": "原稿第17页",
+        "name": "原稿第17页",
         "level": 1
       },
       {
-        "id": "section-1",
-        "name": "2.3",
-        "level": 1
+        "id": "习题-2.9",
+        "name": "习题 2.9",
+        "level": 3
       },
       {
-        "id": "旋转曲面",
-        "name": "2.4 旋转曲面",
-        "level": 1
+        "id": "习题-2.13",
+        "name": "习题 2.13",
+        "level": 3
       },
       {
-        "id": "section-2",
-        "name": "2.5",
-        "level": 1
+        "id": "习题-2.11",
+        "name": "习题 2.11",
+        "level": 3
       },
       {
-        "id": "euler",
-        "name": "2.6 Euler",
-        "level": 1
-      },
-      {
-        "id": "section-3",
-        "name": "2.7",
-        "level": 1
-      },
-      {
-        "id": "section-4",
-        "name": "2.8",
-        "level": 1
-      },
-      {
-        "id": "section-5",
-        "name": "2.9",
-        "level": 1
-      },
-      {
-        "id": "section-6",
-        "name": "2.13",
-        "level": 1
-      },
-      {
-        "id": "section-7",
-        "name": "2.11",
-        "level": 1
-      },
-      {
-        "id": "section-8",
-        "name": "2.12",
-        "level": 1
+        "id": "习题-2.12",
+        "name": "习题 2.12",
+        "level": 3
       }
     ],
     "page_anchors": [
@@ -2088,9 +2178,9 @@
       14,
       15,
       16,
-      17,
-      18
-    ]
+      17
+    ],
+    "pdf_figures": []
   },
   "ad5e0b081611e67967c4": {
     "source_sha256": "5430980a77b14363e67d61fa88115d17208ea2ce650e9207e772fcc34449fd24",
