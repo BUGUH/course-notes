@@ -4139,33 +4139,23 @@
     ]
   },
   "401ea6933b09568d1cd5": {
-    "source_sha256": "afa22514352c06a4522bcbaf2ca16345d0057278b47b6b36009465d1ed122a84",
-    "digest": "cfc0ef214820ab7249290625dcdef44d9a8c8f646fe12630cee6afb038f15bc5",
+    "source_sha256": "c3623a831d4782e5c4f0d117b0978209d5166cf990fb18d6ca1b534095c7e912",
+    "digest": "80d8163c7ef10ef337a96d31f18fa264180793a0447b0850fe53567c756e014a",
     "headings": [
       {
-        "id": "section",
-        "name": "9.19",
+        "id": "原稿第1页",
+        "name": "原稿第1页",
         "level": 1
       },
       {
-        "id": "a-few-interesting-examples",
-        "name": "1.1 A few interesting examples",
+        "id": "section",
+        "name": "9.19",
         "level": 2
       },
       {
-        "id": "ex-1.",
-        "name": "Ex 1.",
-        "level": 3
-      },
-      {
-        "id": "ex-2.",
-        "name": "Ex 2.",
-        "level": 3
-      },
-      {
-        "id": "ex-3.",
-        "name": "Ex 3.",
-        "level": 3
+        "id": "few-interesting-example",
+        "name": "1.1 Few interesting example",
+        "level": 2
       },
       {
         "id": "dimensional-analysis",
@@ -4176,6 +4166,11 @@
         "id": "eulerian-lagrangian-description-of-flow",
         "name": "1.3 Eulerian & Lagrangian description of flow",
         "level": 2
+      },
+      {
+        "id": "原稿第2页",
+        "name": "原稿第2页",
+        "level": 1
       },
       {
         "id": "trajectory-of-each-particle",
@@ -4198,14 +4193,24 @@
         "level": 2
       },
       {
+        "id": "原稿第3页",
+        "name": "原稿第3页",
+        "level": 1
+      },
+      {
         "id": "conservation-of-mass",
         "name": "1.4 Conservation of mass",
         "level": 2
       },
       {
+        "id": "原稿第4页",
+        "name": "原稿第4页",
+        "level": 1
+      },
+      {
         "id": "section-1",
         "name": "9.26",
-        "level": 1
+        "level": 2
       },
       {
         "id": "cauchy-stress-tensor",
@@ -4228,24 +4233,14 @@
         "level": 2
       },
       {
-        "id": "lagrangian",
-        "name": "Lagrangian:",
-        "level": 3
+        "id": "原稿第5页",
+        "name": "原稿第5页",
+        "level": 1
       },
       {
-        "id": "lemma-1.",
-        "name": "Lemma 1.",
-        "level": 3
-      },
-      {
-        "id": "prop.-2.",
-        "name": "Prop. 2.",
-        "level": 3
-      },
-      {
-        "id": "thm-3-transport-theorem.",
-        "name": "Thm 3 (Transport theorem).",
-        "level": 3
+        "id": "原稿第6页",
+        "name": "原稿第6页",
+        "level": 1
       },
       {
         "id": "incompressibility",
@@ -4253,24 +4248,19 @@
         "level": 2
       },
       {
-        "id": "prop.-5.",
-        "name": "Prop. 5.",
-        "level": 3
-      },
-      {
-        "id": "incompressible",
-        "name": "Incompressible:",
-        "level": 3
-      },
-      {
-        "id": "incompressible.-conservation-of-energy.",
-        "name": "Incompressible. Conservation of energy.",
-        "level": 3
+        "id": "原稿第7页",
+        "name": "原稿第7页",
+        "level": 1
       },
       {
         "id": "first-law-of-thermodynamics",
         "name": "First law of thermodynamics",
         "level": 2
+      },
+      {
+        "id": "原稿第8页",
+        "name": "原稿第8页",
+        "level": 1
       },
       {
         "id": "euler",
@@ -4281,6 +4271,11 @@
         "id": "eulerfourier-system.",
         "name": "Euler–Fourier system.",
         "level": 2
+      },
+      {
+        "id": "勘校说明与原笔记分列",
+        "name": "勘校说明（与原笔记分列）",
+        "level": 1
       }
     ],
     "page_anchors": [
@@ -4291,21 +4286,23 @@
       5,
       6,
       7,
-      8
+      8,
+      9,
+      10
     ],
     "pdf_figures": [
       {
         "key": "embedded-c5e042e29db8",
         "kind": "embedded_image",
         "pdf_url": "previews/401ea6933b09568d1cd5.pdf",
-        "pdf_sha256": "5920f352c3302bfb07c376ea007c29cf6656231cabc1af1d910b0d6a9065092a",
-        "pdf_pages": 8,
+        "pdf_sha256": "d86c8ba1ea7cad6f60b83320acf87b342d3402c0cbff4215d23a070f7b7fe82a",
+        "pdf_pages": 10,
         "page": 1,
         "crop": [
           59.52756118774414,
-          101.25227355957031,
+          207.66139221191406,
           141.73248291015625,
-          144.91134643554688
+          251.32046508789062
         ],
         "page_size": [
           595.280029296875,
@@ -4313,27 +4310,29 @@
         ],
         "width": 209,
         "height": 111,
-        "source_sha256": "afa22514352c06a4522bcbaf2ca16345d0057278b47b6b36009465d1ed122a84",
+        "source_sha256": "c3623a831d4782e5c4f0d117b0978209d5166cf990fb18d6ca1b534095c7e912",
         "source_image_sha256": "c5e042e29db81238804bb57768c3421884b9ea037b1ed8db0d9ea4d4e4f88c1f",
         "source_image_rgb_sha256": "c44cea416566250bf1c6f33589cc03a2bc5623b5f7e8517a4ce39ba66468f159",
         "original_url": "files/c5e042e29db81238804bb57768c3421884b9ea037b1ed8db0d9ea4d4e4f88c1f.png",
         "original_class": "reviewed-figure",
         "additional_published_image_bytes": 0,
+        "original_image_bytes": 2722,
         "source_member": "401ea6933b09568d1cd5-sphere.png",
-        "original_image_bytes": 2722
+        "zoomable": true,
+        "original_title": "原图"
       },
       {
         "key": "embedded-ab8b92a8a507",
         "kind": "embedded_image",
         "pdf_url": "previews/401ea6933b09568d1cd5.pdf",
-        "pdf_sha256": "5920f352c3302bfb07c376ea007c29cf6656231cabc1af1d910b0d6a9065092a",
-        "pdf_pages": 8,
+        "pdf_sha256": "d86c8ba1ea7cad6f60b83320acf87b342d3402c0cbff4215d23a070f7b7fe82a",
+        "pdf_pages": 10,
         "page": 1,
         "crop": [
           59.52756118774414,
-          161.28611755371094,
+          267.6952209472656,
           138.8978271484375,
-          200.45135498046875
+          306.8604736328125
         ],
         "page_size": [
           595.280029296875,
@@ -4341,27 +4340,29 @@
         ],
         "width": 229,
         "height": 113,
-        "source_sha256": "afa22514352c06a4522bcbaf2ca16345d0057278b47b6b36009465d1ed122a84",
+        "source_sha256": "c3623a831d4782e5c4f0d117b0978209d5166cf990fb18d6ca1b534095c7e912",
         "source_image_sha256": "ab8b92a8a5074b8082ba261e8278018eb627ac13d46a723bb265cef016d598d1",
         "source_image_rgb_sha256": "551988bc575ec8694e49ce820fc6a3ef62e68feb2e91a7ffe10296cc0f021a0f",
         "original_url": "files/ab8b92a8a5074b8082ba261e8278018eb627ac13d46a723bb265cef016d598d1.png",
         "original_class": "reviewed-figure",
         "additional_published_image_bytes": 0,
+        "original_image_bytes": 7248,
         "source_member": "401ea6933b09568d1cd5-pipe.png",
-        "original_image_bytes": 7248
+        "zoomable": true,
+        "original_title": "原图"
       },
       {
         "key": "embedded-b463221cb3a0",
         "kind": "embedded_image",
         "pdf_url": "previews/401ea6933b09568d1cd5.pdf",
-        "pdf_sha256": "5920f352c3302bfb07c376ea007c29cf6656231cabc1af1d910b0d6a9065092a",
-        "pdf_pages": 8,
+        "pdf_sha256": "d86c8ba1ea7cad6f60b83320acf87b342d3402c0cbff4215d23a070f7b7fe82a",
+        "pdf_pages": 10,
         "page": 1,
         "crop": [
           92.25482177734375,
-          201.44711303710938,
+          307.8562316894531,
           109.26272583007812,
-          224.1243133544922
+          330.533447265625
         ],
         "page_size": [
           595.280029296875,
@@ -4369,27 +4370,29 @@
         ],
         "width": 48,
         "height": 64,
-        "source_sha256": "afa22514352c06a4522bcbaf2ca16345d0057278b47b6b36009465d1ed122a84",
+        "source_sha256": "c3623a831d4782e5c4f0d117b0978209d5166cf990fb18d6ca1b534095c7e912",
         "source_image_sha256": "b463221cb3a0d85cef617def3df9ecd0e53cc2bfe7964197240c8e0be3349ffb",
         "source_image_rgb_sha256": "c570f6406bedf6873626324b74a6aeb334e652e4a51b930924c703dff0d885a9",
         "original_url": "files/b463221cb3a0d85cef617def3df9ecd0e53cc2bfe7964197240c8e0be3349ffb.png",
         "original_class": "reviewed-figure",
         "additional_published_image_bytes": 0,
+        "original_image_bytes": 1872,
         "source_member": "401ea6933b09568d1cd5-parabola.png",
-        "original_image_bytes": 1872
+        "zoomable": true,
+        "original_title": "原图"
       },
       {
         "key": "embedded-4b0424380e08",
         "kind": "embedded_image",
         "pdf_url": "previews/401ea6933b09568d1cd5.pdf",
-        "pdf_sha256": "5920f352c3302bfb07c376ea007c29cf6656231cabc1af1d910b0d6a9065092a",
-        "pdf_pages": 8,
+        "pdf_sha256": "d86c8ba1ea7cad6f60b83320acf87b342d3402c0cbff4215d23a070f7b7fe82a",
+        "pdf_pages": 10,
         "page": 1,
         "crop": [
           148.99298095703125,
-          229.10647583007812,
+          335.5155944824219,
           183.00880432128906,
-          292.6300048828125
+          399.03912353515625
         ],
         "page_size": [
           595.280029296875,
@@ -4397,27 +4400,29 @@
         ],
         "width": 83,
         "height": 155,
-        "source_sha256": "afa22514352c06a4522bcbaf2ca16345d0057278b47b6b36009465d1ed122a84",
+        "source_sha256": "c3623a831d4782e5c4f0d117b0978209d5166cf990fb18d6ca1b534095c7e912",
         "source_image_sha256": "4b0424380e084f92ec37be83f96c90b554fe0cb5cbf5795e82380a7b6549c3f1",
         "source_image_rgb_sha256": "3968db5293238b8889c32e07485b77ac4d16a79918f91178a5c2e9441677855b",
         "original_url": "files/4b0424380e084f92ec37be83f96c90b554fe0cb5cbf5795e82380a7b6549c3f1.png",
         "original_class": "reviewed-figure",
         "additional_published_image_bytes": 0,
+        "original_image_bytes": 3033,
         "source_member": "401ea6933b09568d1cd5-jet.png",
-        "original_image_bytes": 3033
+        "zoomable": true,
+        "original_title": "原图"
       },
       {
         "key": "embedded-9e5550967d56",
         "kind": "embedded_image",
         "pdf_url": "previews/401ea6933b09568d1cd5.pdf",
-        "pdf_sha256": "5920f352c3302bfb07c376ea007c29cf6656231cabc1af1d910b0d6a9065092a",
-        "pdf_pages": 8,
+        "pdf_sha256": "d86c8ba1ea7cad6f60b83320acf87b342d3402c0cbff4215d23a070f7b7fe82a",
+        "pdf_pages": 10,
         "page": 2,
         "crop": [
           342.9921569824219,
-          170.82725524902344,
+          188.60020446777344,
           535.74853515625,
-          219.67198181152344
+          237.44493103027344
         ],
         "page_size": [
           595.280029296875,
@@ -4425,27 +4430,29 @@
         ],
         "width": 588,
         "height": 149,
-        "source_sha256": "afa22514352c06a4522bcbaf2ca16345d0057278b47b6b36009465d1ed122a84",
+        "source_sha256": "c3623a831d4782e5c4f0d117b0978209d5166cf990fb18d6ca1b534095c7e912",
         "source_image_sha256": "9e5550967d561c2930f8b610323f639563e993273823311c11b8f0a1854f45e7",
         "source_image_rgb_sha256": "c3cbaf6b989a255eecb289275390146aa1f515ea9bc2a428dc592629dc895e30",
         "original_url": "files/9e5550967d561c2930f8b610323f639563e993273823311c11b8f0a1854f45e7.png",
         "original_class": "reviewed-figure",
         "additional_published_image_bytes": 0,
+        "original_image_bytes": 7060,
         "source_member": "401ea6933b09568d1cd5-trajectory.png",
-        "original_image_bytes": 7060
+        "zoomable": true,
+        "original_title": "原图"
       },
       {
         "key": "embedded-fcb18bda99c6",
         "kind": "embedded_image",
         "pdf_url": "previews/401ea6933b09568d1cd5.pdf",
-        "pdf_sha256": "5920f352c3302bfb07c376ea007c29cf6656231cabc1af1d910b0d6a9065092a",
-        "pdf_pages": 8,
+        "pdf_sha256": "d86c8ba1ea7cad6f60b83320acf87b342d3402c0cbff4215d23a070f7b7fe82a",
+        "pdf_pages": 10,
         "page": 3,
         "crop": [
           421.4525146484375,
-          129.1611328125,
+          150.7601776123047,
           535.7483520507812,
-          221.3998565673828
+          242.9989013671875
         ],
         "page_size": [
           595.280029296875,
@@ -4453,27 +4460,29 @@
         ],
         "width": 228,
         "height": 184,
-        "source_sha256": "afa22514352c06a4522bcbaf2ca16345d0057278b47b6b36009465d1ed122a84",
+        "source_sha256": "c3623a831d4782e5c4f0d117b0978209d5166cf990fb18d6ca1b534095c7e912",
         "source_image_sha256": "fcb18bda99c64b43dd39caa0a03994b14a92ea5eb821a97b73f89c5fee3482f4",
         "source_image_rgb_sha256": "9414e5edb3c61c1c35d211a8e79a263ff4b0eb0655f5208f2c5d70c000cac2f4",
         "original_url": "files/fcb18bda99c64b43dd39caa0a03994b14a92ea5eb821a97b73f89c5fee3482f4.png",
         "original_class": "reviewed-figure",
         "additional_published_image_bytes": 0,
+        "original_image_bytes": 9575,
         "source_member": "401ea6933b09568d1cd5-flux.png",
-        "original_image_bytes": 9575
+        "zoomable": true,
+        "original_title": "原图"
       },
       {
         "key": "embedded-3d5231668597",
         "kind": "embedded_image",
         "pdf_url": "previews/401ea6933b09568d1cd5.pdf",
-        "pdf_sha256": "5920f352c3302bfb07c376ea007c29cf6656231cabc1af1d910b0d6a9065092a",
-        "pdf_pages": 8,
+        "pdf_sha256": "d86c8ba1ea7cad6f60b83320acf87b342d3402c0cbff4215d23a070f7b7fe82a",
+        "pdf_pages": 10,
         "page": 4,
         "crop": [
           442.2048034667969,
-          227.70855712890625,
+          255.28518676757812,
           535.7483520507812,
-          285.02044677734375
+          312.5970764160156
         ],
         "page_size": [
           595.280029296875,
@@ -4481,14 +4490,16 @@
         ],
         "width": 284,
         "height": 174,
-        "source_sha256": "afa22514352c06a4522bcbaf2ca16345d0057278b47b6b36009465d1ed122a84",
+        "source_sha256": "c3623a831d4782e5c4f0d117b0978209d5166cf990fb18d6ca1b534095c7e912",
         "source_image_sha256": "3d523166859716decb2aa8f8856fb102501625627380d34f5db5c32d5a46324a",
         "source_image_rgb_sha256": "e1ad3fe389f77ac2c78e66878f3be15058a495e4392c1a66721e5929f390638f",
         "original_url": "files/3d523166859716decb2aa8f8856fb102501625627380d34f5db5c32d5a46324a.png",
         "original_class": "reviewed-figure",
         "additional_published_image_bytes": 0,
+        "original_image_bytes": 8665,
         "source_member": "401ea6933b09568d1cd5-force.png",
-        "original_image_bytes": 8665
+        "zoomable": true,
+        "original_title": "原图"
       }
     ]
   },
