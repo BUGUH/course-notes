@@ -405,306 +405,6 @@
       "reviewed": true
     },
     {
-      "id": "78d1369f5ef2f4f53bfd",
-      "title": "期中复习-反例",
-      "course": "数学分析（三）",
-      "term": "大二上",
-      "type": "复习资料",
-      "format": "PDF",
-      "ext": ".pdf",
-      "bytes": 339932,
-      "pages": 13,
-      "sha256": "db1d68e0bdff8ebe317043ec7cf19a6f1fc0631a8b59a32b2e2a78530acdedae",
-      "url": "previews/78d1369f5ef2f4f53bfd.pdf",
-      "corrected": true,
-      "typeset_source_sha256": "b08136fc77f64cd904ef412b978f25ddf1f09dedd1cfc3d9de22f6f6c69a74cb",
-      "asset_name": "db1d68e0bdff8ebe317043ec7cf19a6f1fc0631a8b59a32b2e2a78530acdedae.pdf",
-      "reviewed": true,
-      "web_pdf_figures": [
-        {
-          "key": "embedded-b59c1abd45c2",
-          "kind": "embedded_image",
-          "pdf_url": "previews/78d1369f5ef2f4f53bfd.pdf",
-          "pdf_sha256": "db1d68e0bdff8ebe317043ec7cf19a6f1fc0631a8b59a32b2e2a78530acdedae",
-          "pdf_pages": 13,
-          "page": 1,
-          "crop": [
-            250.24192810058594,
-            118.11471557617188,
-            345.033935546875,
-            189.46353149414062
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 279,
-          "height": 210,
-          "source_sha256": "b08136fc77f64cd904ef412b978f25ddf1f09dedd1cfc3d9de22f6f6c69a74cb",
-          "source_image_sha256": "b59c1abd45c266010ec4273a5f941391644c9c6578e416270c1126beee022ec0",
-          "source_image_rgb_sha256": "832eeb16e4dc2d6323caa01c4e8b1e3f603d5471afbe7505f02e5870b2a263b5",
-          "original_url": "files/b59c1abd45c266010ec4273a5f941391644c9c6578e416270c1126beee022ec0.png",
-          "original_class": "reviewed-figure",
-          "additional_published_image_bytes": 0,
-          "source_member": "concavity.png",
-          "original_image_bytes": 5823
-        },
-        {
-          "key": "embedded-32d85b54f458",
-          "kind": "embedded_image",
-          "pdf_url": "previews/78d1369f5ef2f4f53bfd.pdf",
-          "pdf_sha256": "db1d68e0bdff8ebe317043ec7cf19a6f1fc0631a8b59a32b2e2a78530acdedae",
-          "pdf_pages": 13,
-          "page": 2,
-          "crop": [
-            230.28555297851562,
-            285.8738098144531,
-            364.9903564453125,
-            340.7691955566406
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 638,
-          "height": 260,
-          "source_sha256": "b08136fc77f64cd904ef412b978f25ddf1f09dedd1cfc3d9de22f6f6c69a74cb",
-          "source_image_sha256": "32d85b54f45860dc8564af767cc569194442c7bf9e7137b6d1e55291146e7ea4",
-          "source_image_rgb_sha256": "976ddeb8141b03f8b09346c179fdf47f69b9211c6f2bdb65bf58610189061696",
-          "original_url": "files/32d85b54f45860dc8564af767cc569194442c7bf9e7137b6d1e55291146e7ea4.png",
-          "original_class": "reviewed-figure",
-          "additional_published_image_bytes": 0,
-          "source_member": "oval.png",
-          "original_image_bytes": 24544
-        },
-        {
-          "key": "embedded-6d3d3573a74f",
-          "kind": "embedded_image",
-          "pdf_url": "previews/78d1369f5ef2f4f53bfd.pdf",
-          "pdf_sha256": "db1d68e0bdff8ebe317043ec7cf19a6f1fc0631a8b59a32b2e2a78530acdedae",
-          "pdf_pages": 13,
-          "page": 3,
-          "crop": [
-            252.73886108398438,
-            169.66351318359375,
-            342.5369873046875,
-            316.001220703125
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 162,
-          "height": 264,
-          "source_sha256": "b08136fc77f64cd904ef412b978f25ddf1f09dedd1cfc3d9de22f6f6c69a74cb",
-          "source_image_sha256": "6d3d3573a74f7eb5343029ccd425fa7ae5e0047f37783229f073643e5a6e1905",
-          "source_image_rgb_sha256": "0d93056c81a6061c23d84709f99fde0cbe6d0bccb66ee0e585d32f126cfc4a64",
-          "original_url": "files/6d3d3573a74f7eb5343029ccd425fa7ae5e0047f37783229f073643e5a6e1905.png",
-          "original_class": "reviewed-figure",
-          "additional_published_image_bytes": 0,
-          "source_member": "two-sets.png",
-          "original_image_bytes": 8698
-        },
-        {
-          "key": "embedded-37f84caf947d",
-          "kind": "embedded_image",
-          "pdf_url": "previews/78d1369f5ef2f4f53bfd.pdf",
-          "pdf_sha256": "db1d68e0bdff8ebe317043ec7cf19a6f1fc0631a8b59a32b2e2a78530acdedae",
-          "pdf_pages": 13,
-          "page": 3,
-          "crop": [
-            232.78248596191406,
-            442.68231201171875,
-            362.4934387207031,
-            568.462646484375
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 396,
-          "height": 384,
-          "source_sha256": "b08136fc77f64cd904ef412b978f25ddf1f09dedd1cfc3d9de22f6f6c69a74cb",
-          "source_image_sha256": "37f84caf947d39bdb848a91cac2f2c44fcd8bb639fc26490509772722b28ff82",
-          "source_image_rgb_sha256": "719ef522ea3cfe3ea14153dbfbd1960c6fc77ce518f5daa8c9dc750577b148a1",
-          "original_url": "files/37f84caf947d39bdb848a91cac2f2c44fcd8bb639fc26490509772722b28ff82.png",
-          "original_class": "reviewed-figure",
-          "additional_published_image_bytes": 0,
-          "source_member": "two-points.png",
-          "original_image_bytes": 27348
-        },
-        {
-          "key": "embedded-c4bb0d001991",
-          "kind": "embedded_image",
-          "pdf_url": "previews/78d1369f5ef2f4f53bfd.pdf",
-          "pdf_sha256": "db1d68e0bdff8ebe317043ec7cf19a6f1fc0631a8b59a32b2e2a78530acdedae",
-          "pdf_pages": 13,
-          "page": 5,
-          "crop": [
-            207.83609008789062,
-            199.41696166992188,
-            387.44000244140625,
-            296.80780029296875
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 284,
-          "height": 154,
-          "source_sha256": "b08136fc77f64cd904ef412b978f25ddf1f09dedd1cfc3d9de22f6f6c69a74cb",
-          "source_image_sha256": "c4bb0d001991ae9fbe2d3d0ae9bc63b8b189531f5ceb54d6dcf6fb70885b6d14",
-          "source_image_rgb_sha256": "c34964ee2ec8549677953fb82c3bb76dba7c81abbc84d4df8276b52bc6810582",
-          "original_url": "files/c4bb0d001991ae9fbe2d3d0ae9bc63b8b189531f5ceb54d6dcf6fb70885b6d14.png",
-          "original_class": "reviewed-figure",
-          "additional_published_image_bytes": 0,
-          "source_member": "jump-lines.png",
-          "original_image_bytes": 8409
-        },
-        {
-          "key": "embedded-f286f9a02bca",
-          "kind": "embedded_image",
-          "pdf_url": "previews/78d1369f5ef2f4f53bfd.pdf",
-          "pdf_sha256": "db1d68e0bdff8ebe317043ec7cf19a6f1fc0631a8b59a32b2e2a78530acdedae",
-          "pdf_pages": 13,
-          "page": 7,
-          "crop": [
-            247.74880981445312,
-            224.48114013671875,
-            347.5270690917969,
-            259.04998779296875
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 254,
-          "height": 88,
-          "source_sha256": "b08136fc77f64cd904ef412b978f25ddf1f09dedd1cfc3d9de22f6f6c69a74cb",
-          "source_image_sha256": "f286f9a02bca35c532d1ad1aae8d29dcabe481bd95024777366604639c6824a1",
-          "source_image_rgb_sha256": "80b67daea5155726f484eec7b8ffa49e97ad355856b5c6f2252701c5d143d660",
-          "original_url": "files/f286f9a02bca35c532d1ad1aae8d29dcabe481bd95024777366604639c6824a1.png",
-          "original_class": "reviewed-figure",
-          "additional_published_image_bytes": 0,
-          "source_member": "steps.png",
-          "original_image_bytes": 2705
-        },
-        {
-          "key": "embedded-a434355e31f6",
-          "kind": "embedded_image",
-          "pdf_url": "previews/78d1369f5ef2f4f53bfd.pdf",
-          "pdf_sha256": "db1d68e0bdff8ebe317043ec7cf19a6f1fc0631a8b59a32b2e2a78530acdedae",
-          "pdf_pages": 13,
-          "page": 11,
-          "crop": [
-            235.27560424804688,
-            168.19007873535156,
-            360.00030517578125,
-            197.9232177734375
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 323,
-          "height": 77,
-          "source_sha256": "b08136fc77f64cd904ef412b978f25ddf1f09dedd1cfc3d9de22f6f6c69a74cb",
-          "source_image_sha256": "a434355e31f61a6da92c92e6dbf2255921478116396670a2796fad079fdbfd96",
-          "source_image_rgb_sha256": "13083ca38ef13bbf828e25c0bfd461f10157bc1212804ac762eeece7ce398e00",
-          "original_url": "files/a434355e31f61a6da92c92e6dbf2255921478116396670a2796fad079fdbfd96.png",
-          "original_class": "reviewed-figure",
-          "additional_published_image_bytes": 0,
-          "source_member": "moving-bumps.png",
-          "original_image_bytes": 8418
-        },
-        {
-          "key": "embedded-e3b8cfe18bbe",
-          "kind": "embedded_image",
-          "pdf_url": "previews/78d1369f5ef2f4f53bfd.pdf",
-          "pdf_sha256": "db1d68e0bdff8ebe317043ec7cf19a6f1fc0631a8b59a32b2e2a78530acdedae",
-          "pdf_pages": 13,
-          "page": 11,
-          "crop": [
-            270.1982727050781,
-            253.84326171875,
-            325.07745361328125,
-            303.10980224609375
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 176,
-          "height": 158,
-          "source_sha256": "b08136fc77f64cd904ef412b978f25ddf1f09dedd1cfc3d9de22f6f6c69a74cb",
-          "source_image_sha256": "e3b8cfe18bbecac67308b8afa024702b6479e86e29bd275b7eb62458066cf310",
-          "source_image_rgb_sha256": "e80032037d55b1a91c9f70e369025d4dfa7ab17ba05b582c0ff673a0a6766c7f",
-          "original_url": "files/e3b8cfe18bbecac67308b8afa024702b6479e86e29bd275b7eb62458066cf310.png",
-          "original_class": "reviewed-figure",
-          "additional_published_image_bytes": 0,
-          "source_member": "dini.png",
-          "original_image_bytes": 3735
-        },
-        {
-          "key": "embedded-5d2b42f4a3c1",
-          "kind": "embedded_image",
-          "pdf_url": "previews/78d1369f5ef2f4f53bfd.pdf",
-          "pdf_sha256": "db1d68e0bdff8ebe317043ec7cf19a6f1fc0631a8b59a32b2e2a78530acdedae",
-          "pdf_pages": 13,
-          "page": 11,
-          "crop": [
-            247.74880981445312,
-            480.34771728515625,
-            347.5270690917969,
-            530.4036865234375
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 299,
-          "height": 150,
-          "source_sha256": "b08136fc77f64cd904ef412b978f25ddf1f09dedd1cfc3d9de22f6f6c69a74cb",
-          "source_image_sha256": "5d2b42f4a3c174b9627ce9d6d8ca30eedd6b7543a8f696cf61308db482431a1d",
-          "source_image_rgb_sha256": "8269a06e25efcfaca0f5403d38a980be185d4f332d204e2f1e7660170ab0b804",
-          "original_url": "files/5d2b42f4a3c174b9627ce9d6d8ca30eedd6b7543a8f696cf61308db482431a1d.png",
-          "original_class": "reviewed-figure",
-          "additional_published_image_bytes": 0,
-          "source_member": "wide-bumps.png",
-          "original_image_bytes": 6767
-        },
-        {
-          "key": "embedded-78e2d3190007",
-          "kind": "embedded_image",
-          "pdf_url": "previews/78d1369f5ef2f4f53bfd.pdf",
-          "pdf_sha256": "db1d68e0bdff8ebe317043ec7cf19a6f1fc0631a8b59a32b2e2a78530acdedae",
-          "pdf_pages": 13,
-          "page": 12,
-          "crop": [
-            247.74880981445312,
-            431.8282470703125,
-            347.5270690917969,
-            537.5634155273438
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 201,
-          "height": 213,
-          "source_sha256": "b08136fc77f64cd904ef412b978f25ddf1f09dedd1cfc3d9de22f6f6c69a74cb",
-          "source_image_sha256": "78e2d3190007d3ed470ca7797e7fbe89851730616c2d93692a8521a3ef369a2d",
-          "source_image_rgb_sha256": "3ebff3c0328666d7d5faa39084c4afbbe2e0ad550a4439f1260cc466224407fe",
-          "original_url": "files/78e2d3190007d3ed470ca7797e7fbe89851730616c2d93692a8521a3ef369a2d.png",
-          "original_class": "reviewed-figure",
-          "additional_published_image_bytes": 0,
-          "source_member": "chalk-steps.png",
-          "original_image_bytes": 21038
-        }
-      ],
-      "web_reading": "files/074d1055cfa0beb914ceaecfebfbe88bbbc47671630a6c4241e591cf791f882c.html"
-    },
-    {
       "id": "42698e8848f87b0c05b6",
       "title": "高代期中复习（选页）",
       "course": "高等代数",
@@ -2990,17 +2690,6 @@
       }
     },
     {
-      "name": "notes-a9ab29b016244e01.zip",
-      "sha": "a9ab29b016244e019c5df9762627503b6568c15a5de7291f4c5fa26ab73ef572",
-      "members": {
-        "d84a6129f256f2b7f75014bef12b7c0e31dc83230573602937e4614ba592977e.pdf": "d84a6129f256f2b7f75014bef12b7c0e31dc83230573602937e4614ba592977e",
-        "db1d68e0bdff8ebe317043ec7cf19a6f1fc0631a8b59a32b2e2a78530acdedae.pdf": "db1d68e0bdff8ebe317043ec7cf19a6f1fc0631a8b59a32b2e2a78530acdedae",
-        "e8cdb63509b39d5f96d8e56653c80afb0327aee9a5201886be62246648543b2b.pdf": "e8cdb63509b39d5f96d8e56653c80afb0327aee9a5201886be62246648543b2b",
-        "ec563cef9856d3dfd09332ed0c716de1b85e745ca191ba4ab0b97ad5522c1f4a.pdf": "ec563cef9856d3dfd09332ed0c716de1b85e745ca191ba4ab0b97ad5522c1f4a",
-        "ef35481f31440a955dee0adbfb69f09b90392b935cd68fd8f2d79d3e30ec57b7.pdf": "ef35481f31440a955dee0adbfb69f09b90392b935cd68fd8f2d79d3e30ec57b7"
-      }
-    },
-    {
       "name": "notes-7f6061b9f0081273.zip",
       "sha": "7f6061b9f00812737daec94dad73eb4d0081c10ad31696f6ae0dc6da9fe4aff2",
       "members": {
@@ -3018,32 +2707,20 @@
       }
     },
     {
+      "name": "notes-961276fde14658eb.zip",
+      "sha": "961276fde14658eb674a4a54123fba8d9e8b6597d521a4e69a04e5f586cf9b8a",
+      "members": {
+        "d84a6129f256f2b7f75014bef12b7c0e31dc83230573602937e4614ba592977e.pdf": "d84a6129f256f2b7f75014bef12b7c0e31dc83230573602937e4614ba592977e",
+        "e8cdb63509b39d5f96d8e56653c80afb0327aee9a5201886be62246648543b2b.pdf": "e8cdb63509b39d5f96d8e56653c80afb0327aee9a5201886be62246648543b2b",
+        "ec563cef9856d3dfd09332ed0c716de1b85e745ca191ba4ab0b97ad5522c1f4a.pdf": "ec563cef9856d3dfd09332ed0c716de1b85e745ca191ba4ab0b97ad5522c1f4a",
+        "ef35481f31440a955dee0adbfb69f09b90392b935cd68fd8f2d79d3e30ec57b7.pdf": "ef35481f31440a955dee0adbfb69f09b90392b935cd68fd8f2d79d3e30ec57b7"
+      }
+    },
+    {
       "name": "notes-d4e3bf092ac6716a.zip",
       "sha": "d4e3bf092ac6716a96f4e56e69dd3311ad1f24435a433d483ad56a7f017e569a",
       "members": {
         "8829db790b1dbe96dfefec2857f332c0560cc2d528f9a1f8b55539043e0aabab.html": "8829db790b1dbe96dfefec2857f332c0560cc2d528f9a1f8b55539043e0aabab"
-      }
-    },
-    {
-      "name": "notes-3743c6e911be861c.zip",
-      "sha": "3743c6e911be861c2bfb4798246711085ce447824ecf14faeb0380a0582e77f8",
-      "members": {
-        "004d0239a04a8350b9f3584c54d5df5c4c8156d9004b6e399d45b833887465e2.html": "004d0239a04a8350b9f3584c54d5df5c4c8156d9004b6e399d45b833887465e2",
-        "00f2df251fbf4b856555052ccc32f2532c2b2f5d46c7c6a7790f3024d25a76f2.html": "00f2df251fbf4b856555052ccc32f2532c2b2f5d46c7c6a7790f3024d25a76f2",
-        "05e519049d3a9a37b32ca80f0c31f9d722a355fe7da99b30f015025b7c2e6f0e.html": "05e519049d3a9a37b32ca80f0c31f9d722a355fe7da99b30f015025b7c2e6f0e",
-        "074d1055cfa0beb914ceaecfebfbe88bbbc47671630a6c4241e591cf791f882c.html": "074d1055cfa0beb914ceaecfebfbe88bbbc47671630a6c4241e591cf791f882c",
-        "183ae9fc7a7b142543e3e51223661c84ca45d2cc19d23e44b64cf77279326805.html": "183ae9fc7a7b142543e3e51223661c84ca45d2cc19d23e44b64cf77279326805",
-        "1a585d2f4f394303608bb5a47a496b910ecb2d9224c9a217c718eab223525419.png": "1a585d2f4f394303608bb5a47a496b910ecb2d9224c9a217c718eab223525419",
-        "383149d1e7df6e13e6d048a2dd8985bc040e2b427221e8006b96b4ed78f1c378.png": "383149d1e7df6e13e6d048a2dd8985bc040e2b427221e8006b96b4ed78f1c378",
-        "3cb7436f8456931eb24105350352f2899b368dbeb1bdc9d5f52e2569e63c4e26.png": "3cb7436f8456931eb24105350352f2899b368dbeb1bdc9d5f52e2569e63c4e26",
-        "3cd07508be9650c45d5ec3c87d6783e2e755b98dde9d60f646bd9e23878e5840.html": "3cd07508be9650c45d5ec3c87d6783e2e755b98dde9d60f646bd9e23878e5840",
-        "3d01f795c8df9ca744eabe8440ebfb335c60c23ddc57fe2721314ec36089f848.html": "3d01f795c8df9ca744eabe8440ebfb335c60c23ddc57fe2721314ec36089f848",
-        "4f9fb21fb16731d9636e4c62271fb1f7094f577ce9d5329c13df2202469122a0.html": "4f9fb21fb16731d9636e4c62271fb1f7094f577ce9d5329c13df2202469122a0",
-        "6290d529c992ec00d555d39f31de50c4014eff5c2da8561bb8599df9bc09657a.html": "6290d529c992ec00d555d39f31de50c4014eff5c2da8561bb8599df9bc09657a",
-        "63d4cad0c1bc18f55ec8623c052ccfe3fac228598c44a84054dba61bedc0dfa6.html": "63d4cad0c1bc18f55ec8623c052ccfe3fac228598c44a84054dba61bedc0dfa6",
-        "71d93c52ef2bbf7e77d734055076aca3bb61bd3d2fd8b3d82cd54da3f05dfa66.html": "71d93c52ef2bbf7e77d734055076aca3bb61bd3d2fd8b3d82cd54da3f05dfa66",
-        "769c94c489a93e73f1215b90a6d96bd1a2710973e90a7e60d540e3b03cd2188d.html": "769c94c489a93e73f1215b90a6d96bd1a2710973e90a7e60d540e3b03cd2188d",
-        "8642db98ded5607e320672ceaa6cdfe12744adefcaf171b86bfcff93d2855315.html": "8642db98ded5607e320672ceaa6cdfe12744adefcaf171b86bfcff93d2855315"
       }
     },
     {
@@ -3071,6 +2748,27 @@
         "d6686c076a520dfe61b032858f38ba41b7270406f27d28fb4ef801d2fd8715fb.html": "d6686c076a520dfe61b032858f38ba41b7270406f27d28fb4ef801d2fd8715fb",
         "db82ed2ba0f3a092184fb7dccb4a00a02af17c2ae816e1c0313951b273942d50.html": "db82ed2ba0f3a092184fb7dccb4a00a02af17c2ae816e1c0313951b273942d50",
         "e3ac7fdcd2ea71846e3cd9b40cb29e4f7c1190ad286e51fa653cbd39eb85edb4.html": "e3ac7fdcd2ea71846e3cd9b40cb29e4f7c1190ad286e51fa653cbd39eb85edb4"
+      }
+    },
+    {
+      "name": "notes-bf8889cb72047ec9.zip",
+      "sha": "bf8889cb72047ec92a67c7c1ae719e7c2d0fd73c1afecf3a23dc09a3268054fc",
+      "members": {
+        "004d0239a04a8350b9f3584c54d5df5c4c8156d9004b6e399d45b833887465e2.html": "004d0239a04a8350b9f3584c54d5df5c4c8156d9004b6e399d45b833887465e2",
+        "00f2df251fbf4b856555052ccc32f2532c2b2f5d46c7c6a7790f3024d25a76f2.html": "00f2df251fbf4b856555052ccc32f2532c2b2f5d46c7c6a7790f3024d25a76f2",
+        "05e519049d3a9a37b32ca80f0c31f9d722a355fe7da99b30f015025b7c2e6f0e.html": "05e519049d3a9a37b32ca80f0c31f9d722a355fe7da99b30f015025b7c2e6f0e",
+        "183ae9fc7a7b142543e3e51223661c84ca45d2cc19d23e44b64cf77279326805.html": "183ae9fc7a7b142543e3e51223661c84ca45d2cc19d23e44b64cf77279326805",
+        "1a585d2f4f394303608bb5a47a496b910ecb2d9224c9a217c718eab223525419.png": "1a585d2f4f394303608bb5a47a496b910ecb2d9224c9a217c718eab223525419",
+        "383149d1e7df6e13e6d048a2dd8985bc040e2b427221e8006b96b4ed78f1c378.png": "383149d1e7df6e13e6d048a2dd8985bc040e2b427221e8006b96b4ed78f1c378",
+        "3cb7436f8456931eb24105350352f2899b368dbeb1bdc9d5f52e2569e63c4e26.png": "3cb7436f8456931eb24105350352f2899b368dbeb1bdc9d5f52e2569e63c4e26",
+        "3cd07508be9650c45d5ec3c87d6783e2e755b98dde9d60f646bd9e23878e5840.html": "3cd07508be9650c45d5ec3c87d6783e2e755b98dde9d60f646bd9e23878e5840",
+        "3d01f795c8df9ca744eabe8440ebfb335c60c23ddc57fe2721314ec36089f848.html": "3d01f795c8df9ca744eabe8440ebfb335c60c23ddc57fe2721314ec36089f848",
+        "4f9fb21fb16731d9636e4c62271fb1f7094f577ce9d5329c13df2202469122a0.html": "4f9fb21fb16731d9636e4c62271fb1f7094f577ce9d5329c13df2202469122a0",
+        "6290d529c992ec00d555d39f31de50c4014eff5c2da8561bb8599df9bc09657a.html": "6290d529c992ec00d555d39f31de50c4014eff5c2da8561bb8599df9bc09657a",
+        "63d4cad0c1bc18f55ec8623c052ccfe3fac228598c44a84054dba61bedc0dfa6.html": "63d4cad0c1bc18f55ec8623c052ccfe3fac228598c44a84054dba61bedc0dfa6",
+        "71d93c52ef2bbf7e77d734055076aca3bb61bd3d2fd8b3d82cd54da3f05dfa66.html": "71d93c52ef2bbf7e77d734055076aca3bb61bd3d2fd8b3d82cd54da3f05dfa66",
+        "769c94c489a93e73f1215b90a6d96bd1a2710973e90a7e60d540e3b03cd2188d.html": "769c94c489a93e73f1215b90a6d96bd1a2710973e90a7e60d540e3b03cd2188d",
+        "8642db98ded5607e320672ceaa6cdfe12744adefcaf171b86bfcff93d2855315.html": "8642db98ded5607e320672ceaa6cdfe12744adefcaf171b86bfcff93d2855315"
       }
     }
   ]
