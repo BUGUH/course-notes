@@ -20,158 +20,6 @@
       "web_reading": "files/3d01f795c8df9ca744eabe8440ebfb335c60c23ddc57fe2721314ec36089f848.html"
     },
     {
-      "id": "7fa174f6b41a6f914bb5",
-      "title": "2期末复习（选页）",
-      "course": "数学分析（二）",
-      "term": "大一",
-      "type": "复习资料",
-      "format": "PDF",
-      "ext": ".pdf",
-      "bytes": 610205,
-      "pages": 14,
-      "sha256": "800a2d329ce1284e0a1863548e787ef0f550ad58a351f7cd7933cd6514531770",
-      "original_pages": 58,
-      "source_pages": [
-        1,
-        2,
-        3,
-        4,
-        10,
-        20,
-        21,
-        27,
-        28,
-        37,
-        38,
-        39,
-        40,
-        41
-      ],
-      "url": "previews/7fa174f6b41a6f914bb5.pdf",
-      "corrected": true,
-      "typeset_source_sha256": "2256ac2c12c166a74cfef9643d04a7dde36a1ad0f98eead71a905f62f93c7f23",
-      "asset_name": "800a2d329ce1284e0a1863548e787ef0f550ad58a351f7cd7933cd6514531770.pdf",
-      "reviewed": true,
-      "web_pdf_figures": [
-        {
-          "key": "embedded-421d216e8f19",
-          "kind": "embedded_image",
-          "pdf_url": "previews/7fa174f6b41a6f914bb5.pdf",
-          "pdf_sha256": "800a2d329ce1284e0a1863548e787ef0f550ad58a351f7cd7933cd6514531770",
-          "pdf_pages": 14,
-          "page": 2,
-          "crop": [
-            200.7108154296875,
-            336.6354064941406,
-            260.57623291015625,
-            368.99920654296875
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 394,
-          "height": 213,
-          "source_sha256": "2256ac2c12c166a74cfef9643d04a7dde36a1ad0f98eead71a905f62f93c7f23",
-          "source_image_sha256": "421d216e8f19b808b4856af53b86ce93bde0dc5ed44b956a444c0ab3d294ce44",
-          "source_image_rgb_sha256": "c708ee0441071fdb8b20fac4ba714205ff70c168ff8a0a063ec758f3c7a2f74c",
-          "source_member": "distance.png",
-          "original_url": "files/421d216e8f19b808b4856af53b86ce93bde0dc5ed44b956a444c0ab3d294ce44.png",
-          "original_class": "source-trio-inline",
-          "original_image_bytes": 65765,
-          "additional_published_image_bytes": 0
-        },
-        {
-          "key": "embedded-3c6486439aca",
-          "kind": "embedded_image",
-          "pdf_url": "previews/7fa174f6b41a6f914bb5.pdf",
-          "pdf_sha256": "800a2d329ce1284e0a1863548e787ef0f550ad58a351f7cd7933cd6514531770",
-          "pdf_pages": 14,
-          "page": 4,
-          "crop": [
-            132.619873046875,
-            348.8105163574219,
-            162.55258178710938,
-            368.6308288574219
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 74,
-          "height": 49,
-          "source_sha256": "2256ac2c12c166a74cfef9643d04a7dde36a1ad0f98eead71a905f62f93c7f23",
-          "source_image_sha256": "3c6486439aca5fe63bb041e296267dea911d4a2f760df714ca269ed9c265287b",
-          "source_image_rgb_sha256": "12f8e4c542282176eeb712badd2bc37e45eab68729eacc267bbb343059b195da",
-          "source_member": "margin4.png",
-          "original_url": "files/3c6486439aca5fe63bb041e296267dea911d4a2f760df714ca269ed9c265287b.png",
-          "original_class": "source-trio-inline",
-          "original_image_bytes": 5205,
-          "additional_published_image_bytes": 0
-        },
-        {
-          "key": "embedded-fc7573b490e7",
-          "kind": "embedded_image",
-          "pdf_url": "previews/7fa174f6b41a6f914bb5.pdf",
-          "pdf_sha256": "800a2d329ce1284e0a1863548e787ef0f550ad58a351f7cd7933cd6514531770",
-          "pdf_pages": 14,
-          "page": 9,
-          "crop": [
-            212.8261260986328,
-            245.7496337890625,
-            382.44989013671875,
-            323.517822265625
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 1180,
-          "height": 541,
-          "source_sha256": "2256ac2c12c166a74cfef9643d04a7dde36a1ad0f98eead71a905f62f93c7f23",
-          "source_image_sha256": "fc7573b490e7d2fe17ce3c321a3235ea559acaf08566d26bcb70d804555e99bc",
-          "source_image_rgb_sha256": "d281268ba1c8326f6e7cbaa3199c1e28c037cf43b85baeced40b5fa69c89dd41",
-          "source_member": "blackboard.jpg",
-          "original_url": "files/fc7573b490e7d2fe17ce3c321a3235ea559acaf08566d26bcb70d804555e99bc.jpg",
-          "original_class": "reviewed-figure",
-          "original_image_bytes": 116801,
-          "additional_published_image_bytes": 0,
-          "encoded_image_offset": 87955,
-          "encoded_image_bytes": 116801,
-          "encoded_image_mime": "image/jpeg"
-        },
-        {
-          "key": "embedded-c1ce39ed0719",
-          "kind": "embedded_image",
-          "pdf_url": "previews/7fa174f6b41a6f914bb5.pdf",
-          "pdf_sha256": "800a2d329ce1284e0a1863548e787ef0f550ad58a351f7cd7933cd6514531770",
-          "pdf_pages": 14,
-          "page": 14,
-          "crop": [
-            83.1116714477539,
-            202.7349395751953,
-            512.1649780273438,
-            230.3648681640625
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 1087,
-          "height": 70,
-          "source_sha256": "2256ac2c12c166a74cfef9643d04a7dde36a1ad0f98eead71a905f62f93c7f23",
-          "source_image_sha256": "c1ce39ed07196e6f0f7cca1bddcc66f395fca0dafea2e56b1ee369e3f12ab822",
-          "source_image_rgb_sha256": "8261c60a697aa22ab725a1b127bb599ff9e61813d8d1c50b462630e9127256ee",
-          "source_member": "crossed.png",
-          "original_url": "files/c1ce39ed07196e6f0f7cca1bddcc66f395fca0dafea2e56b1ee369e3f12ab822.png",
-          "original_class": "reviewed-figure",
-          "original_image_bytes": 114970,
-          "additional_published_image_bytes": 0
-        }
-      ],
-      "web_reading": "files/f4c42b8a8d755381dc2bacd9db5d4b30471d8e8b01e181b58e06eb3b26291120.html"
-    },
-    {
       "id": "4b73c1ce362f275eab64",
       "title": "定理和复习",
       "course": "数学分析（二）",
@@ -2950,14 +2798,6 @@
       }
     },
     {
-      "name": "notes-4f008a5fa59ce5b9.zip",
-      "sha": "4f008a5fa59ce5b9d5af3c33d76c4401481519932270d5a140a0b7f2dc93ce53",
-      "members": {
-        "7d3eb452e6e77c23756eea2b365675539c65c73ccc5e415d88448c329e61ef6a.pdf": "7d3eb452e6e77c23756eea2b365675539c65c73ccc5e415d88448c329e61ef6a",
-        "800a2d329ce1284e0a1863548e787ef0f550ad58a351f7cd7933cd6514531770.pdf": "800a2d329ce1284e0a1863548e787ef0f550ad58a351f7cd7933cd6514531770"
-      }
-    },
-    {
       "name": "notes-7f6061b9f0081273.zip",
       "sha": "7f6061b9f00812737daec94dad73eb4d0081c10ad31696f6ae0dc6da9fe4aff2",
       "members": {
@@ -3029,19 +2869,17 @@
       }
     },
     {
+      "name": "notes-8f26b0149ceae482.zip",
+      "sha": "8f26b0149ceae482cf8b367931bc92f3b952418b42bbdff5b4ad23b5854976e4",
+      "members": {
+        "7d3eb452e6e77c23756eea2b365675539c65c73ccc5e415d88448c329e61ef6a.pdf": "7d3eb452e6e77c23756eea2b365675539c65c73ccc5e415d88448c329e61ef6a"
+      }
+    },
+    {
       "name": "notes-d4e3bf092ac6716a.zip",
       "sha": "d4e3bf092ac6716a96f4e56e69dd3311ad1f24435a433d483ad56a7f017e569a",
       "members": {
         "8829db790b1dbe96dfefec2857f332c0560cc2d528f9a1f8b55539043e0aabab.html": "8829db790b1dbe96dfefec2857f332c0560cc2d528f9a1f8b55539043e0aabab"
-      }
-    },
-    {
-      "name": "notes-432c587a9382cd0b.zip",
-      "sha": "432c587a9382cd0b22672d06c275631185f4e8588d1f4a581a5a84029ae74359",
-      "members": {
-        "f4c42b8a8d755381dc2bacd9db5d4b30471d8e8b01e181b58e06eb3b26291120.html": "f4c42b8a8d755381dc2bacd9db5d4b30471d8e8b01e181b58e06eb3b26291120",
-        "fa15194113a713794011732efef3889eb2214c381259d67af0ee08123482eb4d.html": "fa15194113a713794011732efef3889eb2214c381259d67af0ee08123482eb4d",
-        "fef79ac7a759c504bd00a148fa137c44dd232b966fb667c99cc5734dfe4ad9bd.html": "fef79ac7a759c504bd00a148fa137c44dd232b966fb667c99cc5734dfe4ad9bd"
       }
     },
     {
@@ -3087,6 +2925,14 @@
       "sha": "43a1c55192ff012274287d5a64a8c731865dc2cc26bb169f1bc4e8fadf1d6996",
       "members": {
         "63f58b3e5394e65b4487c8bce51906585077cd9fe1ad9716036626a09beac8d9.html": "63f58b3e5394e65b4487c8bce51906585077cd9fe1ad9716036626a09beac8d9"
+      }
+    },
+    {
+      "name": "notes-3694d6e37c5284a6.zip",
+      "sha": "3694d6e37c5284a6c909c4f84bdf8df949936916dc6861b6784cddd7c2ea7e57",
+      "members": {
+        "fa15194113a713794011732efef3889eb2214c381259d67af0ee08123482eb4d.html": "fa15194113a713794011732efef3889eb2214c381259d67af0ee08123482eb4d",
+        "fef79ac7a759c504bd00a148fa137c44dd232b966fb667c99cc5734dfe4ad9bd.html": "fef79ac7a759c504bd00a148fa137c44dd232b966fb667c99cc5734dfe4ad9bd"
       }
     }
   ]
