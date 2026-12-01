@@ -3247,6 +3247,25 @@
       "web_reading": "files/db82ed2ba0f3a092184fb7dccb4a00a02af17c2ae816e1c0313951b273942d50.html"
     },
     {
+      "id": "88030ae666ec268c70b5",
+      "title": "数据科学基础复习",
+      "course": "数据科学基础",
+      "term": "大三上",
+      "type": "复习资料",
+      "format": "PDF",
+      "ext": ".pdf",
+      "bytes": 251002,
+      "pages": 9,
+      "sha256": "bda43bfae62f4104f3a1b1ec984223facb63e9195d8df889bb04249a81c8ba09",
+      "url": "previews/88030ae666ec268c70b5.pdf",
+      "corrected": true,
+      "typeset_source_sha256": "2b676d5520eca8b581163383ad043e1dc367da0c90410fee73934c3b27d48a56",
+      "asset_name": "bda43bfae62f4104f3a1b1ec984223facb63e9195d8df889bb04249a81c8ba09.pdf",
+      "reviewed": true,
+      "original_pages": 2,
+      "web_reading": "files/66d1fc2c1f540f05ffbecdfe1f26dfdfcf57dac8647db2173ff8fd9896c98ee0.html"
+    },
+    {
       "id": "ffc4611e430da9b38e6f",
       "title": "强化学习暑校作业 1：近似方法",
       "course": "强化学习",
@@ -3830,6 +3849,13 @@
       }
     },
     {
+      "name": "notes-1d60f2394304fa36.zip",
+      "sha": "1d60f2394304fa36069f36c19674ff056627435fc7b1f655b114f1ae00336cc5",
+      "members": {
+        "bda43bfae62f4104f3a1b1ec984223facb63e9195d8df889bb04249a81c8ba09.pdf": "bda43bfae62f4104f3a1b1ec984223facb63e9195d8df889bb04249a81c8ba09"
+      }
+    },
+    {
       "name": "notes-d4e3bf092ac6716a.zip",
       "sha": "d4e3bf092ac6716a96f4e56e69dd3311ad1f24435a433d483ad56a7f017e569a",
       "members": {
@@ -3919,6 +3945,13 @@
       "sha": "ba01c4aab02cfe77aa72cdfeab3150d1eadf3944fb9804f4fddd34074e6360b1",
       "members": {
         "aefcc20df33f6ee28dce470abbc3cc9bcb1c0882c3d1429f5383a161373e455a.html": "aefcc20df33f6ee28dce470abbc3cc9bcb1c0882c3d1429f5383a161373e455a"
+      }
+    },
+    {
+      "name": "notes-fd6d65106c78fa39.zip",
+      "sha": "fd6d65106c78fa39dbcd56cc81295756a9bb51bcbfbe5046cd4843f57baa93f8",
+      "members": {
+        "66d1fc2c1f540f05ffbecdfe1f26dfdfcf57dac8647db2173ff8fd9896c98ee0.html": "66d1fc2c1f540f05ffbecdfe1f26dfdfcf57dac8647db2173ff8fd9896c98ee0"
       }
     }
   ]

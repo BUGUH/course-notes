@@ -6676,6 +6676,102 @@
       }
     ]
   },
+  "88030ae666ec268c70b5": {
+    "source_sha256": "2b676d5520eca8b581163383ad043e1dc367da0c90410fee73934c3b27d48a56",
+    "digest": "66d1fc2c1f540f05ffbecdfe1f26dfdfcf57dac8647db2173ff8fd9896c98ee0",
+    "headings": [
+      {
+        "id": "gauss混合",
+        "name": "Gauss混合",
+        "level": 1
+      },
+      {
+        "id": "em",
+        "name": "EM",
+        "level": 1
+      },
+      {
+        "id": "k类生成式分类",
+        "name": "K类生成式分类",
+        "level": 1
+      },
+      {
+        "id": "logistic回归的mle",
+        "name": "Logistic回归的MLE",
+        "level": 1
+      },
+      {
+        "id": "k-means",
+        "name": "K-means",
+        "level": 1
+      },
+      {
+        "id": "pca",
+        "name": "PCA",
+        "level": 1
+      },
+      {
+        "id": "随机投影",
+        "name": "随机投影",
+        "level": 1
+      },
+      {
+        "id": "梯度法",
+        "name": "梯度法",
+        "level": 1
+      },
+      {
+        "id": "随机投影定理原旁记条件未明",
+        "name": "随机投影定理（原旁记，条件未明）",
+        "level": 1
+      },
+      {
+        "id": "体积",
+        "name": "体积",
+        "level": 1
+      },
+      {
+        "id": "最小二乘",
+        "name": "1⃝最小二乘",
+        "level": 1
+      },
+      {
+        "id": "ridge",
+        "name": "2⃝Ridge",
+        "level": 1
+      },
+      {
+        "id": "lasso",
+        "name": "3⃝Lasso",
+        "level": 1
+      },
+      {
+        "id": "svm",
+        "name": "SVM",
+        "level": 1
+      },
+      {
+        "id": "松弛边界后优化目标",
+        "name": "松弛边界后优化目标",
+        "level": 1
+      },
+      {
+        "id": "非线性svm",
+        "name": "非线性SVM",
+        "level": 1
+      },
+      {
+        "id": "pac可学习旁记",
+        "name": "PAC可学习旁记",
+        "level": 1
+      }
+    ],
+    "page_anchors": [
+      1,
+      2
+    ],
+    "pdf_figures": []
+  },
   "ffc4611e430da9b38e6f": {
     "source_sha256": "6eb2f5eafdbf464ce31117739eba49f414649cf2855d3864ed4cb8ba426997ed",
     "digest": "183ae9fc7a7b142543e3e51223661c84ca45d2cc19d23e44b64cf77279326805",

@@ -111,6 +111,9 @@ def book_sections(row,fragment,meta):
         # Move the boundary, preserving every byte of the reviewed fragment.
         for i,start in enumerate(starts):
             marker=re.search(r'(?:(?:<div id="page-\d+">\s*</div>|<span id="page-\d+">\s*</span>)\s*)+$',fragment['html'][:start])
+            if not marker:
+                # A visible original-page caption belongs to the following title too.
+                marker=re.search(r'<div id="page-(\d+)">\s*</div>\s*<p><strong>原第\1页</strong></p>\s*$',fragment['html'][:start])
             if marker:starts[i]=marker.start()
     if starts!=sorted(set(starts)):raise ValueError("Chapter order differs from reviewed body")
     for i,h in enumerate(top):

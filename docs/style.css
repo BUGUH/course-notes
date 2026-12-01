@@ -433,3 +433,16 @@ h1 {
 .prose:has(.source-scientific-section) .source-figure-caption>a,.prose:has(.source-scientific-section) .source-figure-caption>.source-figure-status{display:none}
 .prose:has(.source-scientific-section) .source-figure-zoom{font-size:0;line-height:1;min-height:28px;padding:.2rem .4rem}
 .prose:has(.source-scientific-section) .source-figure-zoom::after{content:"放大";font-size:.8rem}
+/* Complete data-science notebook scoped styles. */
+/* Original ink stays exact on light paper; only its dark reading variant adapts. */
+.prose:has(.source-datascience-section){--ds-black:#000;--ds-blue:#0085ff;--ds-deep:#0055a4;--ds-gray:#8e8e8e;--ds-correction:#8d3b42}
+:root[data-theme=dark] .prose:has(.source-datascience-section){--ds-black:#e3e7ec;--ds-blue:#9bceff;--ds-deep:#91c7fb;--ds-gray:#c7cbd0;--ds-correction:#f0a6ae}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .prose:has(.source-datascience-section){--ds-black:#e3e7ec;--ds-blue:#9bceff;--ds-deep:#91c7fb;--ds-gray:#c7cbd0;--ds-correction:#f0a6ae}}
+.prose:has(.source-datascience-section) [style="color: rgb(0,0,0)"]{color:var(--ds-black)!important}
+.prose:has(.source-datascience-section) [style="color: rgb(0,133,255)"]{color:var(--ds-blue)!important}
+.prose:has(.source-datascience-section) [style="color: rgb(0,85,164)"]{color:var(--ds-deep)!important}
+.prose:has(.source-datascience-section) [style="color: rgb(142,142,142)"]{color:var(--ds-gray)!important}
+.prose:has(.source-datascience-section) [style="color: rgb(141,59,66)"]{color:var(--ds-correction)!important}
+.prose:has(.source-datascience-section) .source-datascience-gray-frame{border-color:var(--ds-gray)!important}
+.prose:has(.source-datascience-section) [style="background-color: rgb(255,255,193)"]{color:#000}
+.prose:has(.source-datascience-section) [style="color: rgb(0,133,255)"] [style="background-color: rgb(255,255,193)"]{color:#0085ff}
