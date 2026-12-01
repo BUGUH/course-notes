@@ -411,3 +411,25 @@ h1 {
 .prose [style="color: rgb(191,85,255)"]{--fluid-paper-ink:rgb(191,85,255)}
 .prose [data-fluid-paper],.prose [data-fluid-paper] *{color:var(--fluid-paper-ink)!important}
 :root[data-theme=dark] .prose .source-fluid-gray{color:#bdc3ce!important}
+/* Complete scientific notebook scoped styles. */
+/* Scoped to this notebook; light-mode inks match its reviewed original palette. */
+.prose:has(.source-scientific-section){--science-correction:#8d3b42;--science-paper-blue:#0000ff;--science-deep-blue:#0055a4;--science-bright-blue:#0085ff;--science-purple:#bf55ff;--science-gray:#717171;--science-light-gray:#8e8e8e}
+:root[data-theme=dark] .prose:has(.source-scientific-section){--science-correction:#f0a6ae;--science-paper-blue:#98bbff;--science-deep-blue:#91c7fb;--science-bright-blue:#9bceff;--science-purple:#dca8ff;--science-gray:#b8bdc4;--science-light-gray:#c7cbd0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .prose:has(.source-scientific-section){--science-correction:#f0a6ae;--science-paper-blue:#98bbff;--science-deep-blue:#91c7fb;--science-bright-blue:#9bceff;--science-purple:#dca8ff;--science-gray:#b8bdc4;--science-light-gray:#c7cbd0}}
+.prose:has(.source-scientific-section) [style="color: rgb(141,59,66)"]{color:var(--science-correction)!important}
+.prose:has(.source-scientific-section) [style="color: rgb(0,0,255)"]{color:var(--science-paper-blue)!important}
+.prose:has(.source-scientific-section) [style="color: rgb(0,85,164)"]{color:var(--science-deep-blue)!important}
+.prose:has(.source-scientific-section) [style="color: rgb(0,133,255)"]{color:var(--science-bright-blue)!important}
+.prose:has(.source-scientific-section) [style="color: rgb(191,85,255)"],.prose:has(.source-scientific-section) .source-original-math-circle{color:var(--science-purple)!important}
+.prose:has(.source-scientific-section) [style="color: rgb(113,113,113)"]{color:var(--science-gray)!important}
+.prose:has(.source-scientific-section) [style="color: rgb(142,142,142)"]{color:var(--science-light-gray)!important}
+.prose:has(.source-scientific-section) .source-original-box{border-color:var(--science-purple)!important}
+.prose:has(.source-scientific-section) .source-original-cross-ink{background-image:linear-gradient(to top right,transparent calc(50% - .5px),var(--science-purple) 50%,transparent calc(50% + .5px)),linear-gradient(to bottom right,transparent calc(50% - .5px),var(--science-purple) 50%,transparent calc(50% + .5px))!important}
+.prose:has(.source-scientific-section) .source-original-strike-ink{background-image:linear-gradient(to bottom,transparent calc(50% - .5px),var(--science-purple) 50%,transparent calc(50% + .5px))!important}
+/* Keep small matrix sketches beside their original L/U labels. */
+.prose:has(.source-scientific-section) .source-original-matrix-pair{display:inline-flex;align-items:center;gap:.15em;vertical-align:middle;max-width:100%}
+.prose:has(.source-scientific-section) .source-pdf-figure[data-embedded-image]{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;max-width:100%;margin:.15em .3em}
+.prose:has(.source-scientific-section) .source-pdf-figure[data-embedded-image]>.source-figure-caption{display:inline-flex;justify-content:center;margin:.1em 0 0}
+.prose:has(.source-scientific-section) .source-figure-caption>a,.prose:has(.source-scientific-section) .source-figure-caption>.source-figure-status{display:none}
+.prose:has(.source-scientific-section) .source-figure-zoom{font-size:0;line-height:1;min-height:28px;padding:.2rem .4rem}
+.prose:has(.source-scientific-section) .source-figure-zoom::after{content:"放大";font-size:.8rem}

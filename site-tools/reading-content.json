@@ -5707,6 +5707,458 @@
       }
     ]
   },
+  "5ed524f8f5393903afe7": {
+    "source_sha256": "493ad675fb19afc557d1fbbe7bfbb4bbc46544280cc197994d60703dbb26ec6e",
+    "digest": "aefcc20df33f6ee28dce470abbc3cc9bcb1c0882c3d1429f5383a161373e455a",
+    "headings": [
+      {
+        "id": "原第1页",
+        "name": "原第1页",
+        "level": 1
+      },
+      {
+        "id": "收敛率",
+        "name": "2. 收敛率",
+        "level": 2
+      },
+      {
+        "id": "exercise-4.7.-原题",
+        "name": "Exercise 4.7. 原题",
+        "level": 2
+      },
+      {
+        "id": "原灰色试算不成立未完成",
+        "name": "原灰色试算（不成立，未完成）",
+        "level": 2
+      },
+      {
+        "id": "原题",
+        "name": "8. 原题",
+        "level": 2
+      },
+      {
+        "id": "原蓝色作答中值式误写未完成",
+        "name": "原蓝色作答（中值式误写，未完成）",
+        "level": 2
+      },
+      {
+        "id": "原第2页",
+        "name": "原第2页",
+        "level": 1
+      },
+      {
+        "id": "原题原手写旁记3.",
+        "name": "13. 原题（原手写旁记“3.”）",
+        "level": 2
+      },
+      {
+        "id": "原黑色试算第二步索引有误",
+        "name": "原黑色试算（第二步索引有误）",
+        "level": 2
+      },
+      {
+        "id": "原题-1",
+        "name": "17. 原题",
+        "level": 2
+      },
+      {
+        "id": "原题-2",
+        "name": "10. 原题",
+        "level": 2
+      },
+      {
+        "id": "原第3页",
+        "name": "原第3页",
+        "level": 1
+      },
+      {
+        "id": "lu",
+        "name": "LU",
+        "level": 2
+      },
+      {
+        "id": "原题-3",
+        "name": "8. 原题",
+        "level": 2
+      },
+      {
+        "id": "原先被紫线叉去的尝试不成立",
+        "name": "原先被紫线叉去的尝试（不成立）",
+        "level": 2
+      },
+      {
+        "id": "原续写转置与零元位置有误",
+        "name": "原续写（转置与零元位置有误）",
+        "level": 2
+      },
+      {
+        "id": "原题-4",
+        "name": "11. 原题",
+        "level": 2
+      },
+      {
+        "id": "原第4页",
+        "name": "原第4页",
+        "level": 1
+      },
+      {
+        "id": "范数命题原蓝线标记",
+        "name": "范数命题（原蓝线标记）",
+        "level": 2
+      },
+      {
+        "id": "收敛",
+        "name": "收敛",
+        "level": 2
+      },
+      {
+        "id": "jacobi",
+        "name": "Jacobi",
+        "level": 2
+      },
+      {
+        "id": "gaussseidel",
+        "name": "Gauss–Seidel",
+        "level": 2
+      },
+      {
+        "id": "chapter-5-一般",
+        "name": "Chapter 5 一般",
+        "level": 2
+      },
+      {
+        "id": "原第5页",
+        "name": "原第5页",
+        "level": 1
+      },
+      {
+        "id": "原题-5",
+        "name": "9. 原题",
+        "level": 2
+      },
+      {
+        "id": "牛顿法",
+        "name": "牛顿法",
+        "level": 2
+      },
+      {
+        "id": "原题-6",
+        "name": "5. 原题",
+        "level": 2
+      },
+      {
+        "id": "原第6页",
+        "name": "原第6页",
+        "level": 1
+      },
+      {
+        "id": "原题-7",
+        "name": "4. 原题",
+        "level": 2
+      },
+      {
+        "id": "原试算导数符号及端点下标有误未完成",
+        "name": "原试算（导数符号及端点下标有误，未完成）",
+        "level": 2
+      },
+      {
+        "id": "原题-8",
+        "name": "5. 原题",
+        "level": 2
+      },
+      {
+        "id": "原黑色尝试最后不等式未取绝对值",
+        "name": "原黑色尝试（最后不等式未取绝对值）",
+        "level": 2
+      },
+      {
+        "id": "原第7页",
+        "name": "原第7页",
+        "level": 1
+      },
+      {
+        "id": "原题-9",
+        "name": "1. 原题",
+        "level": 2
+      },
+      {
+        "id": "原黑式与紫色补改",
+        "name": "原黑式与紫色补改",
+        "level": 2
+      },
+      {
+        "id": "原题-10",
+        "name": "2. 原题",
+        "level": 2
+      },
+      {
+        "id": "原d试算",
+        "name": "原(d)试算",
+        "level": 2
+      },
+      {
+        "id": "原题-11",
+        "name": "3. 原题",
+        "level": 2
+      },
+      {
+        "id": "原题-12",
+        "name": "4. 原题",
+        "level": 2
+      },
+      {
+        "id": "原第8页",
+        "name": "原第8页",
+        "level": 1
+      },
+      {
+        "id": "正交方法原题头gaussschmidt",
+        "name": "正交方法：原题头“Gauss–Schmidt”",
+        "level": 2
+      },
+      {
+        "id": "最小二乘",
+        "name": "最小二乘",
+        "level": 2
+      },
+      {
+        "id": "最佳一致逼近",
+        "name": "最佳一致逼近",
+        "level": 2
+      },
+      {
+        "id": "原题-13",
+        "name": "原题",
+        "level": 2
+      },
+      {
+        "id": "原第9页",
+        "name": "原第9页",
+        "level": 1
+      },
+      {
+        "id": "romberg-inter.",
+        "name": "Romberg inter.",
+        "level": 2
+      },
+      {
+        "id": "gauss积分",
+        "name": "Gauss积分",
+        "level": 2
+      },
+      {
+        "id": "原第10页",
+        "name": "原第10页",
+        "level": 1
+      },
+      {
+        "id": "原第11页",
+        "name": "原第11页",
+        "level": 1
+      },
+      {
+        "id": "原题-14",
+        "name": "3. 原题",
+        "level": 2
+      },
+      {
+        "id": "原有作答",
+        "name": "原有作答",
+        "level": 2
+      },
+      {
+        "id": "原末行试算不成立",
+        "name": "原末行试算（不成立）",
+        "level": 2
+      },
+      {
+        "id": "原题-15",
+        "name": "7. 原题",
+        "level": 2
+      },
+      {
+        "id": "原节点试算不适用于本题",
+        "name": "原节点试算（不适用于本题）",
+        "level": 2
+      },
+      {
+        "id": "原权重试算不成立",
+        "name": "原权重试算（不成立）",
+        "level": 2
+      },
+      {
+        "id": "原题-16",
+        "name": "8. 原题",
+        "level": 2
+      },
+      {
+        "id": "原第12页",
+        "name": "原第12页",
+        "level": 1
+      },
+      {
+        "id": "核心定义",
+        "name": "核心定义",
+        "level": 2
+      },
+      {
+        "id": "原蓝色taylor试算漏项",
+        "name": "原蓝色Taylor试算（漏项）",
+        "level": 2
+      },
+      {
+        "id": "原第13页",
+        "name": "原第13页",
+        "level": 1
+      },
+      {
+        "id": "方法总结",
+        "name": "方法总结",
+        "level": 2
+      },
+      {
+        "id": "原题-17",
+        "name": "6. 原题",
+        "level": 2
+      },
+      {
+        "id": "原taylor试算第二阶段漏项",
+        "name": "原Taylor试算（第二阶段漏项）",
+        "level": 2
+      },
+      {
+        "id": "原第14页",
+        "name": "原第14页",
+        "level": 1
+      },
+      {
+        "id": "题6续原误差试算阶数与符号有误",
+        "name": "题6续：原误差试算（阶数与符号有误）",
+        "level": 2
+      },
+      {
+        "id": "exercise-4.19.-原题",
+        "name": "Exercise 4.19. 原题",
+        "level": 2
+      },
+      {
+        "id": "原有代入未完成",
+        "name": "原有代入（未完成）",
+        "level": 2
+      }
+    ],
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "pdf_figures": [
+      {
+        "key": "embedded-c820dfa98e18",
+        "kind": "embedded_image",
+        "pdf_url": "previews/5ed524f8f5393903afe7.pdf",
+        "pdf_sha256": "a020d9fd38ae5d1228029d904571de1ca3b296ab0fe7910a77ca5a15ebe08557",
+        "pdf_pages": 27,
+        "page": 5,
+        "crop": [
+          158.76629638671875,
+          194.83450317382812,
+          204.1207275390625,
+          229.2737579345703
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 241,
+        "height": 183,
+        "source_sha256": "493ad675fb19afc557d1fbbe7bfbb4bbc46544280cc197994d60703dbb26ec6e",
+        "source_image_sha256": "c820dfa98e18304213044627b2ed1439b852b0aef55376f070aac6416dca34a0",
+        "source_image_rgb_sha256": "6fad7fb205782169c9fadc8aa1c9dd4ce7d6bce7836413581ec0db19f4f8b216",
+        "source_member": "assets/cyclic-lower.png",
+        "original_url": "files/c820dfa98e18304213044627b2ed1439b852b0aef55376f070aac6416dca34a0.png",
+        "original_class": "source-matrix-figure",
+        "original_image_bytes": 3918,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图",
+        "display_width_em": 4.571396086542185
+      },
+      {
+        "key": "embedded-4d78c925f009",
+        "kind": "embedded_image",
+        "pdf_url": "previews/5ed524f8f5393903afe7.pdf",
+        "pdf_sha256": "a020d9fd38ae5d1228029d904571de1ca3b296ab0fe7910a77ca5a15ebe08557",
+        "pdf_pages": 27,
+        "page": 5,
+        "crop": [
+          253.970458984375,
+          195.30499267578125,
+          299.32489013671875,
+          228.80328369140625
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 241,
+        "height": 178,
+        "source_sha256": "493ad675fb19afc557d1fbbe7bfbb4bbc46544280cc197994d60703dbb26ec6e",
+        "source_image_sha256": "4d78c925f00957b0089af21529fafa69e2debfb1c95c176a2cb84fe3f1f24376",
+        "source_image_rgb_sha256": "42118ce81eea7bb46e655d04cb490517960193e6e2692f43dbb57bdd2954939c",
+        "source_member": "assets/cyclic-upper.png",
+        "original_url": "files/4d78c925f00957b0089af21529fafa69e2debfb1c95c176a2cb84fe3f1f24376.png",
+        "original_class": "source-matrix-figure",
+        "original_image_bytes": 3522,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图",
+        "display_width_em": 4.571396086542185
+      },
+      {
+        "key": "embedded-e0f0f6c3d5cc",
+        "kind": "embedded_image",
+        "pdf_url": "previews/5ed524f8f5393903afe7.pdf",
+        "pdf_sha256": "a020d9fd38ae5d1228029d904571de1ca3b296ab0fe7910a77ca5a15ebe08557",
+        "pdf_pages": 27,
+        "page": 5,
+        "crop": [
+          464.2115173339844,
+          476.4539489746094,
+          532.2431640625,
+          525.6402587890625
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 361,
+        "height": 261,
+        "source_sha256": "493ad675fb19afc557d1fbbe7bfbb4bbc46544280cc197994d60703dbb26ec6e",
+        "source_image_sha256": "e0f0f6c3d5cc9da126ac4ff48e32b095a3b804a63c22f3f8eba1129b41e24fc0",
+        "source_image_rgb_sha256": "9781b5b4920621c85e01feb1c237908692816049779a01208cbe6f21fdb904c7",
+        "source_member": "assets/crossed-householder-sketch.png",
+        "original_url": "files/e0f0f6c3d5cc9da126ac4ff48e32b095a3b804a63c22f3f8eba1129b41e24fc0.png",
+        "original_class": "source-hand-triangle",
+        "original_image_bytes": 4881,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图",
+        "display_width_em": 6.857094129813277
+      }
+    ]
+  },
   "4d01ba837b6acd25e286": {
     "source_sha256": "6969c3b8708d7c67559f9d950bdd8f708cd305678f45792e9f189e0a6a46f739",
     "digest": "e3ac7fdcd2ea71846e3cd9b40cb29e4f7c1190ad286e51fa653cbd39eb85edb4",

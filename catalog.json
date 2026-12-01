@@ -2865,6 +2865,120 @@
       "web_reading": "files/a390bc14e7560f37079652fed4531e6853a23ea6bd05a32d436867ec2008be23.html"
     },
     {
+      "id": "5ed524f8f5393903afe7",
+      "title": "期末回顾作业",
+      "course": "科学计算",
+      "term": "大四上",
+      "type": "复习资料",
+      "format": "PDF",
+      "ext": ".pdf",
+      "bytes": 399467,
+      "pages": 27,
+      "sha256": "a020d9fd38ae5d1228029d904571de1ca3b296ab0fe7910a77ca5a15ebe08557",
+      "url": "previews/5ed524f8f5393903afe7.pdf",
+      "corrected": true,
+      "typeset_source_sha256": "493ad675fb19afc557d1fbbe7bfbb4bbc46544280cc197994d60703dbb26ec6e",
+      "asset_name": "a020d9fd38ae5d1228029d904571de1ca3b296ab0fe7910a77ca5a15ebe08557.pdf",
+      "reviewed": true,
+      "original_pages": 14,
+      "web_pdf_figures": [
+        {
+          "key": "embedded-c820dfa98e18",
+          "kind": "embedded_image",
+          "pdf_url": "previews/5ed524f8f5393903afe7.pdf",
+          "pdf_sha256": "a020d9fd38ae5d1228029d904571de1ca3b296ab0fe7910a77ca5a15ebe08557",
+          "pdf_pages": 27,
+          "page": 5,
+          "crop": [
+            158.76629638671875,
+            194.83450317382812,
+            204.1207275390625,
+            229.2737579345703
+          ],
+          "page_size": [
+            595.280029296875,
+            841.8900146484375
+          ],
+          "width": 241,
+          "height": 183,
+          "source_sha256": "493ad675fb19afc557d1fbbe7bfbb4bbc46544280cc197994d60703dbb26ec6e",
+          "source_image_sha256": "c820dfa98e18304213044627b2ed1439b852b0aef55376f070aac6416dca34a0",
+          "source_image_rgb_sha256": "6fad7fb205782169c9fadc8aa1c9dd4ce7d6bce7836413581ec0db19f4f8b216",
+          "source_member": "assets/cyclic-lower.png",
+          "original_url": "files/c820dfa98e18304213044627b2ed1439b852b0aef55376f070aac6416dca34a0.png",
+          "original_class": "source-matrix-figure",
+          "original_image_bytes": 3918,
+          "additional_published_image_bytes": 0,
+          "zoomable": true,
+          "original_title": "原图",
+          "display_width_em": 4.571396086542185
+        },
+        {
+          "key": "embedded-4d78c925f009",
+          "kind": "embedded_image",
+          "pdf_url": "previews/5ed524f8f5393903afe7.pdf",
+          "pdf_sha256": "a020d9fd38ae5d1228029d904571de1ca3b296ab0fe7910a77ca5a15ebe08557",
+          "pdf_pages": 27,
+          "page": 5,
+          "crop": [
+            253.970458984375,
+            195.30499267578125,
+            299.32489013671875,
+            228.80328369140625
+          ],
+          "page_size": [
+            595.280029296875,
+            841.8900146484375
+          ],
+          "width": 241,
+          "height": 178,
+          "source_sha256": "493ad675fb19afc557d1fbbe7bfbb4bbc46544280cc197994d60703dbb26ec6e",
+          "source_image_sha256": "4d78c925f00957b0089af21529fafa69e2debfb1c95c176a2cb84fe3f1f24376",
+          "source_image_rgb_sha256": "42118ce81eea7bb46e655d04cb490517960193e6e2692f43dbb57bdd2954939c",
+          "source_member": "assets/cyclic-upper.png",
+          "original_url": "files/4d78c925f00957b0089af21529fafa69e2debfb1c95c176a2cb84fe3f1f24376.png",
+          "original_class": "source-matrix-figure",
+          "original_image_bytes": 3522,
+          "additional_published_image_bytes": 0,
+          "zoomable": true,
+          "original_title": "原图",
+          "display_width_em": 4.571396086542185
+        },
+        {
+          "key": "embedded-e0f0f6c3d5cc",
+          "kind": "embedded_image",
+          "pdf_url": "previews/5ed524f8f5393903afe7.pdf",
+          "pdf_sha256": "a020d9fd38ae5d1228029d904571de1ca3b296ab0fe7910a77ca5a15ebe08557",
+          "pdf_pages": 27,
+          "page": 5,
+          "crop": [
+            464.2115173339844,
+            476.4539489746094,
+            532.2431640625,
+            525.6402587890625
+          ],
+          "page_size": [
+            595.280029296875,
+            841.8900146484375
+          ],
+          "width": 361,
+          "height": 261,
+          "source_sha256": "493ad675fb19afc557d1fbbe7bfbb4bbc46544280cc197994d60703dbb26ec6e",
+          "source_image_sha256": "e0f0f6c3d5cc9da126ac4ff48e32b095a3b804a63c22f3f8eba1129b41e24fc0",
+          "source_image_rgb_sha256": "9781b5b4920621c85e01feb1c237908692816049779a01208cbe6f21fdb904c7",
+          "source_member": "assets/crossed-householder-sketch.png",
+          "original_url": "files/e0f0f6c3d5cc9da126ac4ff48e32b095a3b804a63c22f3f8eba1129b41e24fc0.png",
+          "original_class": "source-hand-triangle",
+          "original_image_bytes": 4881,
+          "additional_published_image_bytes": 0,
+          "zoomable": true,
+          "original_title": "原图",
+          "display_width_em": 6.857094129813277
+        }
+      ],
+      "web_reading": "files/aefcc20df33f6ee28dce470abbc3cc9bcb1c0882c3d1429f5383a161373e455a.html"
+    },
+    {
       "id": "4d01ba837b6acd25e286",
       "title": "作业",
       "course": "流体力学简介",
@@ -3709,6 +3823,13 @@
       }
     },
     {
+      "name": "notes-c2af0c8bf9c2f421.zip",
+      "sha": "c2af0c8bf9c2f421e6b0d465a8d37c24746c4ac92f117c99df2f0b414d6dc10f",
+      "members": {
+        "a020d9fd38ae5d1228029d904571de1ca3b296ab0fe7910a77ca5a15ebe08557.pdf": "a020d9fd38ae5d1228029d904571de1ca3b296ab0fe7910a77ca5a15ebe08557"
+      }
+    },
+    {
       "name": "notes-d4e3bf092ac6716a.zip",
       "sha": "d4e3bf092ac6716a96f4e56e69dd3311ad1f24435a433d483ad56a7f017e569a",
       "members": {
@@ -3791,6 +3912,13 @@
       "sha": "e2822097e702ea8ecc844accf934601cedf7df66731c512c45daae608592cd23",
       "members": {
         "fa15194113a713794011732efef3889eb2214c381259d67af0ee08123482eb4d.html": "fa15194113a713794011732efef3889eb2214c381259d67af0ee08123482eb4d"
+      }
+    },
+    {
+      "name": "notes-ba01c4aab02cfe77.zip",
+      "sha": "ba01c4aab02cfe77aa72cdfeab3150d1eadf3944fb9804f4fddd34074e6360b1",
+      "members": {
+        "aefcc20df33f6ee28dce470abbc3cc9bcb1c0882c3d1429f5383a161373e455a.html": "aefcc20df33f6ee28dce470abbc3cc9bcb1c0882c3d1429f5383a161373e455a"
       }
     }
   ]

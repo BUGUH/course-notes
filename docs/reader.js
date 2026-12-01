@@ -319,3 +319,34 @@ async function showPdfFigure(host) {
   host.querySelector('.source-figure-status').hidden=true;
   const zoom=host.querySelector('.source-figure-zoom');if(zoom)zoom.disabled=false;
 }
+// Complete scientific notebook source block-label alignment.
+// Preserve the two original A_2 block labels: source \\multicolumn{2}{c}
+// and \\raisebox{-.7ex}. This changes positions only, never mathematical text.
+(() => {
+  const labels = [...document.querySelectorAll('.source-scientific-block-label')];
+  if (!labels.length) return;
+  const align = () => {
+    for (const label of labels) {
+      const table = label.closest('mtable');
+      const firstRow = table?.querySelector(':scope > mtr');
+      if (!firstRow) continue;
+      const cells = [...firstRow.children];
+      const first = Number(label.getAttribute('data-source-first-column')) - 1;
+      const last = Number(label.getAttribute('data-source-last-column')) - 1;
+      if (first !== 1 || last !== 2 || cells.length !== 3) continue;
+      // Keep native MathML script layout; an HTML inline-block would detach 2.
+      label.style.removeProperty('display');
+      label.style.transform = 'none';
+      const left = cells[first].getBoundingClientRect();
+      const right = cells[last].getBoundingClientRect();
+      const box = label.getBoundingClientRect();
+      const shift = (left.left + right.right - box.left - box.right) / 2;
+      label.style.transform = `translate(${shift}px, .7ex)`;
+      label.setAttribute('data-source-aligned', 'true');
+    }
+  };
+  document.fonts.ready.then(() => requestAnimationFrame(align));
+  window.addEventListener('resize', align);
+  const observer = new ResizeObserver(align);
+  for (const label of labels) observer.observe(label.closest('math'));
+})();

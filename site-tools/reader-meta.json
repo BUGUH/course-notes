@@ -128,10 +128,6 @@
     "ratio": 0.70708,
     "outline": []
   },
-  "5ed524f8f5393903afe7": {
-    "ratio": 0.70708,
-    "outline": []
-  },
   "4d01ba837b6acd25e286": {
     "ratio": 0.70708,
     "outline": []
@@ -425,5 +421,80 @@
       }
     ],
     "chapter_alias_page_anchors_in_body": true
+  },
+  "5ed524f8f5393903afe7": {
+    "ratio": 0.70707,
+    "outline": [
+      {
+        "label": "原第1页",
+        "page": 1,
+        "level": 1
+      },
+      {
+        "label": "原第2页",
+        "page": 3,
+        "level": 1
+      },
+      {
+        "label": "原第3页",
+        "page": 5,
+        "level": 1
+      },
+      {
+        "label": "原第4页",
+        "page": 7,
+        "level": 1
+      },
+      {
+        "label": "原第5页",
+        "page": 9,
+        "level": 1
+      },
+      {
+        "label": "原第6页",
+        "page": 11,
+        "level": 1
+      },
+      {
+        "label": "原第7页",
+        "page": 13,
+        "level": 1
+      },
+      {
+        "label": "原第8页",
+        "page": 15,
+        "level": 1
+      },
+      {
+        "label": "原第9页",
+        "page": 17,
+        "level": 1
+      },
+      {
+        "label": "原第10页",
+        "page": 19,
+        "level": 1
+      },
+      {
+        "label": "原第11页",
+        "page": 20,
+        "level": 1
+      },
+      {
+        "label": "原第12页",
+        "page": 22,
+        "level": 1
+      },
+      {
+        "label": "原第13页",
+        "page": 24,
+        "level": 1
+      },
+      {
+        "label": "原第14页",
+        "page": 26,
+        "level": 1
+      }
+    ]
   }
 }
