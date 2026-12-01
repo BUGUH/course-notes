@@ -6676,6 +6676,44 @@
       }
     ]
   },
+  "9bcfd0a8bc7fc958aed4": {
+    "source_sha256": "cff0dd10640f43748e0bb34378c18f3d8a15c3488ff1ba3964e6bdc4547f902f",
+    "digest": "991e2cd66ce8687956a05d0174449cb8c1758a5c7646c26786235aff25af7df4",
+    "headings": [
+      {
+        "id": "建模思路",
+        "name": "建模思路",
+        "level": 1
+      },
+      {
+        "id": "量纲分析",
+        "name": "1. 量纲分析",
+        "level": 1
+      },
+      {
+        "id": "无量纲化",
+        "name": "无量纲化",
+        "level": 2
+      },
+      {
+        "id": "蒙特卡洛方法",
+        "name": "2. 蒙特卡洛方法",
+        "level": 1
+      },
+      {
+        "id": "对应贴片中的必要公式",
+        "name": "对应贴片中的必要公式",
+        "level": 2
+      },
+      {
+        "id": "马尔可夫链",
+        "name": "马尔可夫链",
+        "level": 1
+      }
+    ],
+    "page_anchors": [],
+    "pdf_figures": []
+  },
   "88030ae666ec268c70b5": {
     "source_sha256": "2b676d5520eca8b581163383ad043e1dc367da0c90410fee73934c3b27d48a56",
     "digest": "66d1fc2c1f540f05ffbecdfe1f26dfdfcf57dac8647db2173ff8fd9896c98ee0",

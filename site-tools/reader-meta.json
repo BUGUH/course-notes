@@ -511,5 +511,25 @@
         "level": 1
       }
     ]
+  },
+  "9bcfd0a8bc7fc958aed4": {
+    "ratio": 0.70708,
+    "outline": [
+      {
+        "label": "原第1页",
+        "page": 1,
+        "level": 1
+      },
+      {
+        "label": "原第2页",
+        "page": 2,
+        "level": 1
+      },
+      {
+        "label": "原第3页",
+        "page": 3,
+        "level": 1
+      }
+    ]
   }
 }

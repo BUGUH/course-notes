@@ -446,3 +446,8 @@ h1 {
 .prose:has(.source-datascience-section) .source-datascience-gray-frame{border-color:var(--ds-gray)!important}
 .prose:has(.source-datascience-section) [style="background-color: rgb(255,255,193)"]{color:#000}
 .prose:has(.source-datascience-section) [style="color: rgb(0,133,255)"] [style="background-color: rgb(255,255,193)"]{color:#0085ff}
+/* Complete applied-mathematics notebook scoped styles. */
+.prose:has(.source-applied-section){--applied-correction:#8d3b42}
+:root[data-theme=dark] .prose:has(.source-applied-section){--applied-correction:#f0a6ae}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .prose:has(.source-applied-section){--applied-correction:#f0a6ae}}
+.prose:has(.source-applied-section) [style="color: rgb(141,59,66)"]{color:var(--applied-correction)!important}

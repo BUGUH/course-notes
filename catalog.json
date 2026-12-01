@@ -3247,6 +3247,30 @@
       "web_reading": "files/db82ed2ba0f3a092184fb7dccb4a00a02af17c2ae816e1c0313951b273942d50.html"
     },
     {
+      "id": "9bcfd0a8bc7fc958aed4",
+      "title": "应用数学研讨课",
+      "course": "应用数学",
+      "term": "大二下",
+      "type": "笔记",
+      "format": "PDF",
+      "ext": ".pdf",
+      "bytes": 144890,
+      "pages": 3,
+      "sha256": "875735b7b6b39c2c2949c2cb6eebe0224e52c76c88b57b406359b452626a2090",
+      "original_pages": 5,
+      "source_pages": [
+        1,
+        2,
+        3
+      ],
+      "url": "previews/9bcfd0a8bc7fc958aed4.pdf",
+      "corrected": true,
+      "typeset_source_sha256": "cff0dd10640f43748e0bb34378c18f3d8a15c3488ff1ba3964e6bdc4547f902f",
+      "asset_name": "875735b7b6b39c2c2949c2cb6eebe0224e52c76c88b57b406359b452626a2090.pdf",
+      "reviewed": true,
+      "web_reading": "files/991e2cd66ce8687956a05d0174449cb8c1758a5c7646c26786235aff25af7df4.html"
+    },
+    {
       "id": "88030ae666ec268c70b5",
       "title": "数据科学基础复习",
       "course": "数据科学基础",
@@ -3856,6 +3880,13 @@
       }
     },
     {
+      "name": "notes-26bf411d47280110.zip",
+      "sha": "26bf411d47280110a100d9b37e6a43d6fd55e1c6e9bd3cc1bfa1953907ef7ffa",
+      "members": {
+        "875735b7b6b39c2c2949c2cb6eebe0224e52c76c88b57b406359b452626a2090.pdf": "875735b7b6b39c2c2949c2cb6eebe0224e52c76c88b57b406359b452626a2090"
+      }
+    },
+    {
       "name": "notes-d4e3bf092ac6716a.zip",
       "sha": "d4e3bf092ac6716a96f4e56e69dd3311ad1f24435a433d483ad56a7f017e569a",
       "members": {
@@ -3952,6 +3983,13 @@
       "sha": "fd6d65106c78fa39dbcd56cc81295756a9bb51bcbfbe5046cd4843f57baa93f8",
       "members": {
         "66d1fc2c1f540f05ffbecdfe1f26dfdfcf57dac8647db2173ff8fd9896c98ee0.html": "66d1fc2c1f540f05ffbecdfe1f26dfdfcf57dac8647db2173ff8fd9896c98ee0"
+      }
+    },
+    {
+      "name": "notes-bf16bfdcce6c52df.zip",
+      "sha": "bf16bfdcce6c52df919b8029353d9b91873624be5a037d5dd7bb02d53ff7b583",
+      "members": {
+        "991e2cd66ce8687956a05d0174449cb8c1758a5c7646c26786235aff25af7df4.html": "991e2cd66ce8687956a05d0174449cb8c1758a5c7646c26786235aff25af7df4"
       }
     }
   ]
