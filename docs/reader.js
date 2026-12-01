@@ -350,3 +350,13 @@ async function showPdfFigure(host) {
   const observer = new ResizeObserver(align);
   for (const label of labels) observer.observe(label.closest('math'));
 })();
+
+(() => {
+ const root=document.documentElement,prose=document.querySelector('.prose');
+ if(prose&&document.getElementById('font-down')){let size=18;try{size=Number(localStorage.getItem('course-notes-font'))||18;}catch{}
+ const apply=()=>{size=Math.min(24,Math.max(16,size));root.style.setProperty('--reader-size',(size/16)+'rem');document.getElementById('font-value').value=String(size);document.getElementById('font-down').disabled=size===16;document.getElementById('font-up').disabled=size===24;try{localStorage.setItem('course-notes-font',String(size));}catch{}};
+ document.getElementById('font-down').onclick=()=>{size-=2;apply();};document.getElementById('font-up').onclick=()=>{size+=2;apply();};apply();
+ document.getElementById('copy-location').onclick=async()=>{const status=document.getElementById('reader-feedback');try{await navigator.clipboard.writeText(location.href);status.textContent='链接已复制';}catch{status.textContent='请复制地址栏中的阅读链接';}};
+ }
+ document.querySelector('.toc-query')?.addEventListener('input',e=>{const q=e.target.value.normalize('NFKC').toLocaleLowerCase();for(const a of document.querySelectorAll('.toc a'))a.hidden=!a.textContent.normalize('NFKC').toLocaleLowerCase().includes(q);});
+})();

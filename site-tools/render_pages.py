@@ -16,7 +16,7 @@ def esc(val):return escape(str(val),quote=True)
 def size(n):return f"{n/1_000_000:.2f} MB" if n>=1_000_000 else f"{max(1,round(n/1000))} KB"
 
 def versioned_asset(root,name):
-    assert name in ('style.css','reader.js')
+    assert name in ('style.css','reader.js','index.js','preferences.js','library.css')
     data=(Path(__file__).resolve().parent.parent/'docs'/name).read_bytes().replace(b'\r\n',b'\n')
     return root+name+'?v='+hashlib.sha256(data).hexdigest()[:16]
 def opts(values):return "".join(f'<option value="{esc(v)}">{esc(v)}</option>' for v in values)
@@ -26,25 +26,19 @@ def ranges(nums):
         if spans and spans[-1][1]+1==n:spans[-1][1]=n
         else:spans.append([n,n])
     return "、".join(str(a) if a==b else f"{a}–{b}" for a,b in spans)
-SUBJECTS={
-    "分析与方程":"数学分析 数学分析（二） 数学分析（三） 实分析 复分析 泛函分析 常微分方程 偏微分方程 遍历论",
-    "代数与离散数学":"高等代数 近世代数 初等数论 图论",
-    "几何与拓扑":"微分几何 拓扑学",
-    "概率与统计":"概率论与数理统计 随机过程",
-    "计算与数据科学":"科学计算 微分方程数值解 最优化方法 人工智能的数学基础 数据科学基础 强化学习 计算机科学导论",
-    "应用与专题":"大学物理 流体力学简介 应用数学 专业研讨课（二） 专业研讨课（四） 知识论 夏令营",
-}
-subjects={c:s for s,words in SUBJECTS.items() for c in words.split()}
+from library_index import SUBJECTS, subjects, build_search, write_site_map
+
 def homefilter(**kwargs):
     from urllib.parse import urlencode
     return "index.html?"+urlencode(kwargs)
 
 def document(title,body,root="",article=False):
+    bodyclass="reader-page" if article else "library-page"
     brand=f'<a class="brand" href="{root}index.html">BUGUH<span> / </span>学习笔记</a>'
     nav=f'<nav class="mainnav" id="site-navigation" aria-label="站点导航"><a href="{root}index.html">资料库</a><a href="{root}courses.html">课程</a><a href="{root}series.html">系列</a><a href="{root}categories.html">分类</a><a href="{root}tags.html">标签</a></nav>'
     tools=f'<div class="tools"><a class="search-link" href="{root}index.html#q" aria-label="搜索资料">⌕</a><button type="button" id="theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button><button type="button" class="menu-toggle" id="menu-toggle" aria-label="展开站点导航" aria-expanded="false" aria-controls="site-navigation">☰</button></div>'
     header=f'<header class="site-head"><div class="head-inner">{brand}{nav}{tools}</div></header>'
-    return f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>{esc(title)} · BUGUH 学习笔记</title><link rel="stylesheet" href="{versioned_asset(root,"style.css")}"><link rel="alternate" type="application/rss+xml" title="BUGUH 学习笔记" href="{root}feed.xml"><script src="{root}preferences.js"></script></head><body><a class="skip" href="#main">跳到正文</a>{header}<main id="main" class="shell">{body}</main><footer><span>BUGUH · 学习笔记</span><nav aria-label="更多入口"><a href="{root}archive.html">归档</a> · <a href="{root}feed.xml">RSS</a> · <a href="https://github.com/BUGUH/course-notes">GitHub</a></nav></footer></body></html>'
+    return f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>{esc(title)} · BUGUH 学习笔记</title><link rel="stylesheet" href="{versioned_asset(root,"style.css")}"><link rel="alternate" type="application/rss+xml" title="BUGUH 学习笔记" href="{root}feed.xml"><link rel="stylesheet" href="{versioned_asset(root,"library.css")}"><script src="{versioned_asset(root,"preferences.js")}"></script></head><body class="{bodyclass}"><a class="skip" href="#main">跳到正文</a>{header}<main id="main" class="shell">{body}</main><footer><span>BUGUH · 学习笔记</span><nav aria-label="更多入口"><a href="{root}archive.html">归档</a> · <a href="{root}feed.xml">RSS</a> · <a href="https://github.com/BUGUH/course-notes">GitHub</a></nav></footer></body></html>'
 
 def linkrow(name,url,count):
     return f'<a class="listlink" href="{esc(url)}"><span>{esc(name)}</span><small>{count} 份</small></a>'
@@ -207,7 +201,9 @@ def article(docs,r,group,previews,meta,fragment,discovery=None,book=None,chapter
             html=re.sub(pattern,lambda match:f'<span id="page-{int(alias["page"])}"></span>'+match[0],html)
         html=re.sub(r'(<math\s+display="(block|inline)"[\s\S]*?</math>)',
                     lambda match:f'<span class="math {"display" if match[2]=="block" else "inline"}">{match[1]}</span>',html)
-        html='<div class="prose">'+html+'</div>'
+        # HTML already enters the MathML namespace automatically; preserve every node and TeX annotation.
+        html=re.sub(r'(<math\b[^>]*?) xmlns="http://www.w3.org/1998/Math/MathML"',r'\1',html)
+        html='<div class="prose">'+html+'</div>' 
     elif chosen:
         m=meta.get(rid,{}) if not t else {}
         headings=m.get("outline",[])
@@ -225,7 +221,7 @@ def article(docs,r,group,previews,meta,fragment,discovery=None,book=None,chapter
     contents_html="".join(f'<a href="#{esc(i)}" class="depth-{min(3,max(1,int(level)))}">{esc(name)}</a>' for i,name,level in contents)
     if r.get("corrected"):html=html.replace('>原稿</span>','>订正版</span>')
     elif r.get("reviewed"):html=html.replace('>原稿</span>','>已校排版稿</span>')
-    toc='<aside class="toc" aria-label="文章目录"><details open><summary>目录</summary><nav>'+contents_html+'</nav></details></aside>'
+    toc='<aside class="toc" aria-label="文章目录"><details open><summary>目录</summary><label class="toc-find">查找章节<input type="search" class="toc-query" placeholder="在目录中查找"></label><nav>'+contents_html+'</nav></details></aside>'
     def adjacent(i,label):
         if not 0<=i<len(group):return ""
         x=group[i]
@@ -238,7 +234,8 @@ def article(docs,r,group,previews,meta,fragment,discovery=None,book=None,chapter
             return f'<a href="{other["slug"]}.html"><small>{label}</small><strong>{esc(other["name"])}</strong></a>'
         prevnext='<nav class="prevnext chapter-nav" aria-label="本份资料上下节">'+next_section(chapter["position"]-2,"上一节")+next_section(chapter["position"],"下一节")+'</nav>'
     script=f'<script type="module" src="{versioned_asset("../","reader.js")}"></script>'
-    page=back+'<div class="reading-grid"><article>'+top+html+download+prevnext+'</article>'+toc+'</div>'+script
+    toolbar='<div class="reading-options" aria-label="阅读设置"><span>阅读字号</span><button type="button" id="font-down" aria-label="减小字号">A−</button><output id="font-value">18</output><button type="button" id="font-up" aria-label="增大字号">A＋</button><button type="button" id="copy-location">复制阅读链接</button><span id="reader-feedback" role="status"></span></div>' if fragment else ''
+    page=back+toolbar+'<div class="reading-grid"><article>'+top+html+download+prevnext+'</article>'+toc+'</div>'+script
     filename=chapter["slug"] if chapter else rid
     (docs/"articles"/(filename+".html")).write_text(document(title,page,base,True),encoding="utf8")
 
@@ -260,11 +257,12 @@ def make(docs,catalog,previews):
     books=[]
     formats=sorted({r["format"] for r in rows})
     if any("transcription" in r or r.get("corrected") or r.get("typeset_source_sha256") for r in rows):formats.append("已校对的 LaTeX 排版稿")
-    body=f'<section class="index-title"><h1>课程笔记</h1><p>{len(groups)} 门课程及专题 · {len(rows)} 份资料</p></section>'
-    body+='<div class="filters"><label>搜索<input type="search" id="q" placeholder="搜索题名、课程和正文"></label>'
-    for f,name,values in (("subject","学科",by_subject),("course","课程",groups),("type","资料类型",types),("fmt","格式或版本",formats),("tag","概念标签",topics)):
+    body=f'<section class="index-title library-intro"><p class="eyebrow">学习 · 整理 · 回顾</p><h1>课程笔记</h1><p>从一门课、一份笔记，或一个问题开始。</p><div class="library-stats"><span><strong>{len(groups)}</strong> 门课程</span><span><strong>{len(rows)}</strong> 份资料</span><a href="series.html">按章节阅读</a></div></section>'
+    body+='<section class="library-controls" aria-label="查找资料"><label class="search-box">搜索笔记<input type="search" id="q" placeholder="题名、概念或正文关键词" autocomplete="off" aria-describedby="count"></label><div class="filters">'
+    for f,name,values in (("subject","学科",by_subject),("course","课程",groups),("type","资料类型",types),("fmt","格式或版本",formats),("tag","概念标签",topics),("term","学期",sorted({r.get("term", "") for r in rows if r.get("term")}))):
+        if f=="type":body+='</div><details class="more-filters"><summary>更多筛选 · 类型、格式、概念与学期</summary><div class="filters">'
         body+=f'<label>{name}<select id="{f}"><option value="">全部</option>{opts(sorted(values))}</select></label>'
-    body+='</div><p id="count" class="summary" aria-live="polite"></p><p id="empty" hidden>没有匹配的资料。</p>'
+    body+='</div></details><div class="filter-status"><p id="count" class="summary" role="status" aria-live="polite"></p><button type="button" id="clear-filters">清空条件</button></div><div id="active-filters" aria-label="当前筛选"></div></section><p id="empty" hidden>没有匹配的资料。试试减少关键词，或清空筛选条件。</p>'
     for c,group in groups.items():
         body+=f'<section class="course"><h2>{esc(c)} <small>{len(group)} 份</small></h2>'
         for r in group:
@@ -276,7 +274,7 @@ def make(docs,catalog,previews):
             byline=" · ".join(filter(None,[r.get("term"),r["type"],"订正版" if r.get("corrected") else "已校排版" if r.get("transcription") else None]))
             key=" ".join([c,subject,r["title"],byline,*editions]).lower()
             tags=discovery.get(rid,{}).get("tags",[])
-            body+=f'<div class="entry" data-id="{rid}" data-sha="{esc(r["sha256"])}" data-tags="{esc("|".join(tags))}" data-subject="{esc(subject)}" data-course="{esc(c)}" data-type="{esc(r["type"])}" data-fmt="{esc(fmt)}" data-editions="{esc("|".join(editions))}" data-search="{esc(key)}"><div><a class="title" href="articles/{rid}.html">{esc(r["title"])}</a><div class="sub">{esc(byline)}</div><div class="search-excerpt" hidden></div></div><small>{esc(fmt)} · {size(r["bytes"])}</small></div>'
+            body+=f'<div class="entry" data-id="{rid}" data-sha="{esc(r["sha256"])}" data-tags="{esc("|".join(tags))}" data-subject="{esc(subject)}" data-course="{esc(c)}" data-type="{esc(r["type"])}" data-term="{esc(r.get("term", ""))}" data-fmt="{esc(fmt)}" data-editions="{esc("|".join(editions))}" data-search="{esc(key)}"><div><a class="title" href="articles/{rid}.html">{esc(r["title"])}</a><div class="sub">{esc(byline)}</div><div class="search-excerpt" hidden></div></div><small>{esc(fmt)} · {size(r["bytes"])}</small></div>'
             fragment=fragments.get(rid)
             expected=r.get("typeset_source_sha256") or r.get("transcription",{}).get("source",r["url"]).rsplit("/",1)[-1].split(".")[0]
             if fragment and fragment["source_sha256"]==expected and r.get("web_reading")=="files/"+fragment["digest"]+".html":
@@ -312,7 +310,7 @@ def make(docs,catalog,previews):
                         alias_page=document(r["title"],alias_body,"../").replace('</head>',f'<link rel="canonical" href="{esc(target)}"><meta http-equiv="refresh" content="0; url={esc(target)}"></head>')
                         (docs/"articles"/(alias["slug"]+".html")).write_text(alias_page,encoding="utf8")
         body+='</section>'
-    (docs/"index.html").write_text(document("课程笔记",body+'<script defer src="index.js"></script>'),encoding="utf8")
+    (docs/"index.html").write_text(document("课程笔记",body+f'<script defer src="{versioned_asset("","index.js")}"></script>'),encoding="utf8")
     courses='<section class="index-title"><h1>课程</h1></section>'
     for s in SUBJECTS:
         cs=[c for c in groups if subjects.get(c)==s]
@@ -363,10 +361,5 @@ def make(docs,catalog,previews):
             content+=f'<a class="listlink" href="../articles/{row["id"]}.html"><span>{esc(row["title"])}</span><small>{esc(row["course"])} · {esc(row["type"])}</small></a>'
         (docs/"tags"/(label+".html")).write_text(document(label,content,"../"),encoding="utf8")
     (docs/"tags.html").write_text(document("概念标签",tag_index+"</div>"),encoding="utf8")
-    search_data=[dict(id=row["id"],sha256=row["sha256"],pdf_reader=not bool(row.get("web_reading")),
-                     page_anchors=sorted(set(fragments.get(row["id"],{}).get("page_anchors",[])+
-                         [alias["page"] for alias in meta.get(row["id"],{}).get("chapter_aliases",[])])) if row.get("web_reading") else [],
-                     pages=discovery[row["id"]]["pages"])
-                 for row in rows if row["id"] in discovery]
-    (docs/"search-index.json").write_text(json.dumps(search_data,ensure_ascii=False,separators=(",",":")),encoding="utf8")
-
+    build_search(docs, rows, discovery, fragments, meta, books)
+    write_site_map(docs, rows, books)

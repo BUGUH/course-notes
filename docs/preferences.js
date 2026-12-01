@@ -7,6 +7,7 @@
     if (pref === 'light' || pref === 'dark') root.dataset.theme = pref;
   } catch {}
   document.addEventListener('DOMContentLoaded', () => {
+    for(const a of document.querySelectorAll('.mainnav a'))if(new URL(a.href).pathname===location.pathname)a.setAttribute('aria-current','page');
     const menu = document.getElementById('menu-toggle');
     const navigation = document.getElementById('site-navigation');
     if (menu && navigation) {
