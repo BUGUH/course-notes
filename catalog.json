@@ -2865,110 +2865,6 @@
       "web_reading": "files/a390bc14e7560f37079652fed4531e6853a23ea6bd05a32d436867ec2008be23.html"
     },
     {
-      "id": "5ed524f8f5393903afe7",
-      "title": "期末回顾作业",
-      "course": "科学计算",
-      "term": "大四上",
-      "type": "复习资料",
-      "format": "PDF",
-      "ext": ".pdf",
-      "bytes": 252198,
-      "pages": 14,
-      "sha256": "c8a4bd1681e316e2a18c1490d8a2dd40897b4b9c0bd7508cc1d2bebceec2acf0",
-      "url": "previews/5ed524f8f5393903afe7.pdf",
-      "corrected": true,
-      "typeset_source_sha256": "4c5b8159c86628d5040098ea2d3bb6ce86997ccbc17234df88e8b0bc85d4ddc9",
-      "asset_name": "c8a4bd1681e316e2a18c1490d8a2dd40897b4b9c0bd7508cc1d2bebceec2acf0.pdf",
-      "reviewed": true,
-      "web_pdf_figures": [
-        {
-          "key": "embedded-f96cf981964e",
-          "kind": "embedded_image",
-          "pdf_url": "previews/5ed524f8f5393903afe7.pdf",
-          "pdf_sha256": "c8a4bd1681e316e2a18c1490d8a2dd40897b4b9c0bd7508cc1d2bebceec2acf0",
-          "pdf_pages": 14,
-          "page": 3,
-          "crop": [
-            146.95172119140625,
-            160.55213928222656,
-            183.80218505859375,
-            187.51589965820312
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 82,
-          "height": 60,
-          "source_sha256": "4c5b8159c86628d5040098ea2d3bb6ce86997ccbc17234df88e8b0bc85d4ddc9",
-          "source_image_sha256": "f96cf981964e693dbd8c58210ab298881e10f458d2eff1a05473b60f5fa4a1e9",
-          "source_image_rgb_sha256": "6171c011c1438f8dfd4ebffcfdaff8792209c71f58487116136474f273961085",
-          "original_url": "files/f96cf981964e693dbd8c58210ab298881e10f458d2eff1a05473b60f5fa4a1e9.png",
-          "original_class": "source-matrix-figure",
-          "additional_published_image_bytes": 0,
-          "source_member": "5ed524f8f5393903afe7-lower.png",
-          "original_image_bytes": 6034
-        },
-        {
-          "key": "embedded-5bf524b500b1",
-          "kind": "embedded_image",
-          "pdf_url": "previews/5ed524f8f5393903afe7.pdf",
-          "pdf_sha256": "c8a4bd1681e316e2a18c1490d8a2dd40897b4b9c0bd7508cc1d2bebceec2acf0",
-          "pdf_pages": 14,
-          "page": 3,
-          "crop": [
-            215.4665069580078,
-            160.55213928222656,
-            252.31698608398438,
-            187.51589965820312
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 82,
-          "height": 60,
-          "source_sha256": "4c5b8159c86628d5040098ea2d3bb6ce86997ccbc17234df88e8b0bc85d4ddc9",
-          "source_image_sha256": "5bf524b500b17c7fbc302944690c1a38f0c0b1f140655432407f4043a3b39274",
-          "source_image_rgb_sha256": "6c2a389c87fd0161624507ce70f5e1a1baa9c4f6d25039dae71f593f0a8d56f8",
-          "original_url": "files/5bf524b500b17c7fbc302944690c1a38f0c0b1f140655432407f4043a3b39274.png",
-          "original_class": "source-matrix-figure",
-          "additional_published_image_bytes": 0,
-          "source_member": "5ed524f8f5393903afe7-upper.png",
-          "original_image_bytes": 5388
-        },
-        {
-          "key": "embedded-30c7df95e5bb",
-          "kind": "embedded_image",
-          "pdf_url": "previews/5ed524f8f5393903afe7.pdf",
-          "pdf_sha256": "c8a4bd1681e316e2a18c1490d8a2dd40897b4b9c0bd7508cc1d2bebceec2acf0",
-          "pdf_pages": 14,
-          "page": 3,
-          "crop": [
-            285.197509765625,
-            342.95782470703125,
-            341.89056396484375,
-            372.5157470703125
-          ],
-          "page_size": [
-            595.280029296875,
-            841.8900146484375
-          ],
-          "width": 117,
-          "height": 61,
-          "source_sha256": "4c5b8159c86628d5040098ea2d3bb6ce86997ccbc17234df88e8b0bc85d4ddc9",
-          "source_image_sha256": "30c7df95e5bb2b805ddb555a0a6fdaa151bc1b110392cfb79be957572d5a13bf",
-          "source_image_rgb_sha256": "e57b8243c422c3fe1710f3fd53431cfdfee0b31fea65034a576049dd4173e366",
-          "original_url": "files/30c7df95e5bb2b805ddb555a0a6fdaa151bc1b110392cfb79be957572d5a13bf.png",
-          "original_class": "source-hand-triangle",
-          "additional_published_image_bytes": 0,
-          "source_member": "5ed524f8f5393903afe7-triangle.png",
-          "original_image_bytes": 7654
-        }
-      ],
-      "web_reading": "files/fef79ac7a759c504bd00a148fa137c44dd232b966fb667c99cc5734dfe4ad9bd.html"
-    },
-    {
       "id": "4d01ba837b6acd25e286",
       "title": "作业",
       "course": "流体力学简介",
@@ -3766,14 +3662,6 @@
       }
     },
     {
-      "name": "notes-168dbf682cf368cb.zip",
-      "sha": "168dbf682cf368cbc51a2c5168a2ad632af90f63e75c644c0fab65ec25f14156",
-      "members": {
-        "b5f34d6244101962916158125dcbec2fab6ad5f141ec08f7ab84e1ae2c52ed14.pdf": "b5f34d6244101962916158125dcbec2fab6ad5f141ec08f7ab84e1ae2c52ed14",
-        "c8a4bd1681e316e2a18c1490d8a2dd40897b4b9c0bd7508cc1d2bebceec2acf0.pdf": "c8a4bd1681e316e2a18c1490d8a2dd40897b4b9c0bd7508cc1d2bebceec2acf0"
-      }
-    },
-    {
       "name": "notes-699b01659b94ac9f.zip",
       "sha": "699b01659b94ac9f132d5f481bcecc54d29b844c92ae2be5251d33e5e535afe3",
       "members": {
@@ -3814,6 +3702,13 @@
       }
     },
     {
+      "name": "notes-b6219799d98c085b.zip",
+      "sha": "b6219799d98c085bafed9ae3866318af5788401321fbfc7f33849e3f34f1795e",
+      "members": {
+        "b5f34d6244101962916158125dcbec2fab6ad5f141ec08f7ab84e1ae2c52ed14.pdf": "b5f34d6244101962916158125dcbec2fab6ad5f141ec08f7ab84e1ae2c52ed14"
+      }
+    },
+    {
       "name": "notes-d4e3bf092ac6716a.zip",
       "sha": "d4e3bf092ac6716a96f4e56e69dd3311ad1f24435a433d483ad56a7f017e569a",
       "members": {
@@ -3825,14 +3720,6 @@
       "sha": "43a1c55192ff012274287d5a64a8c731865dc2cc26bb169f1bc4e8fadf1d6996",
       "members": {
         "63f58b3e5394e65b4487c8bce51906585077cd9fe1ad9716036626a09beac8d9.html": "63f58b3e5394e65b4487c8bce51906585077cd9fe1ad9716036626a09beac8d9"
-      }
-    },
-    {
-      "name": "notes-3694d6e37c5284a6.zip",
-      "sha": "3694d6e37c5284a6c909c4f84bdf8df949936916dc6861b6784cddd7c2ea7e57",
-      "members": {
-        "fa15194113a713794011732efef3889eb2214c381259d67af0ee08123482eb4d.html": "fa15194113a713794011732efef3889eb2214c381259d67af0ee08123482eb4d",
-        "fef79ac7a759c504bd00a148fa137c44dd232b966fb667c99cc5734dfe4ad9bd.html": "fef79ac7a759c504bd00a148fa137c44dd232b966fb667c99cc5734dfe4ad9bd"
       }
     },
     {
@@ -3897,6 +3784,13 @@
       "sha": "3f5b746b32e2c9ea8e6a9954e8e57e78343dc8e2e43a6bf794396d0fc88e977b",
       "members": {
         "19b25b85d4c57acd141b56b28c18029c7eaf611f70975f48e32ecdd4b1e97ede.html": "19b25b85d4c57acd141b56b28c18029c7eaf611f70975f48e32ecdd4b1e97ede"
+      }
+    },
+    {
+      "name": "notes-e2822097e702ea8e.zip",
+      "sha": "e2822097e702ea8ecc844accf934601cedf7df66731c512c45daae608592cd23",
+      "members": {
+        "fa15194113a713794011732efef3889eb2214c381259d67af0ee08123482eb4d.html": "fa15194113a713794011732efef3889eb2214c381259d67af0ee08123482eb4d"
       }
     }
   ]
