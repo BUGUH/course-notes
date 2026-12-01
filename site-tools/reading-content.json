@@ -4510,6 +4510,666 @@
       }
     ]
   },
+  "84ec0d9c8f6c22849786": {
+    "source_sha256": "1317dfe6f0813d582e23f46e06af4e2dfde8ec1df1d0f5e39aed50d8d49e82c3",
+    "digest": "19b25b85d4c57acd141b56b28c18029c7eaf611f70975f48e32ecdd4b1e97ede",
+    "headings": [
+      {
+        "id": "中心极限定理的证明",
+        "name": "2.23 中心极限定理的证明？",
+        "level": 1
+      },
+      {
+        "id": "分布",
+        "name": "3.1 分布",
+        "level": 1
+      },
+      {
+        "id": "一些统计方法",
+        "name": "一些统计方法",
+        "level": 2
+      },
+      {
+        "id": "样本均值",
+        "name": "3.8 样本均值",
+        "level": 1
+      },
+      {
+        "id": "求-bar-x-的分布",
+        "name": "求 X‾ 的分布",
+        "level": 2
+      },
+      {
+        "id": "正态分布",
+        "name": "(3) 正态分布",
+        "level": 1
+      },
+      {
+        "id": "补特征函数",
+        "name": " 补。特征函数",
+        "level": 1
+      },
+      {
+        "id": "特征函数标记摘记",
+        "name": "特征函数：标记摘记",
+        "level": 1
+      },
+      {
+        "id": "特征函数推论与逆变换的标记",
+        "name": "特征函数：推论与逆变换的标记",
+        "level": 1
+      },
+      {
+        "id": "样本方差",
+        "name": "3.15 样本方差",
+        "level": 1
+      },
+      {
+        "id": "u-方法与二次型",
+        "name": "U 方法与二次型",
+        "level": 1
+      },
+      {
+        "id": "标准型续",
+        "name": "标准型（续）",
+        "level": 1
+      },
+      {
+        "id": "正态均值和离差平方和",
+        "name": "正态均值和离差平方和",
+        "level": 1
+      },
+      {
+        "id": "总结与习题",
+        "name": "总结与习题",
+        "level": 1
+      },
+      {
+        "id": "习题",
+        "name": "习题",
+        "level": 2
+      },
+      {
+        "id": "单个次序统计量",
+        "name": "3.22 2.3.1 单个次序统计量",
+        "level": 1
+      },
+      {
+        "id": "联合",
+        "name": "2.3.2 联合",
+        "level": 1
+      },
+      {
+        "id": "差的分布",
+        "name": "2.3.3 差的分布",
+        "level": 2
+      },
+      {
+        "id": "转化",
+        "name": "2.3.4 转化",
+        "level": 2
+      },
+      {
+        "id": "均匀分布的转化",
+        "name": "均匀分布的转化",
+        "level": 1
+      },
+      {
+        "id": "chi2-分布",
+        "name": "3.29 2.4.1 χ2 分布",
+        "level": 1
+      },
+      {
+        "id": "问",
+        "name": "问",
+        "level": 2
+      },
+      {
+        "id": "gamma-函数",
+        "name": "2. Γ 函数",
+        "level": 2
+      },
+      {
+        "id": "卡方密度与各阶矩",
+        "name": "卡方密度与各阶矩",
+        "level": 1
+      },
+      {
+        "id": "t-分布",
+        "name": "2.4.2 t 分布",
+        "level": 1
+      },
+      {
+        "id": "f-分布",
+        "name": "2.4.3 F 分布",
+        "level": 1
+      },
+      {
+        "id": "为什么要讲三大分布",
+        "name": "为什么要讲三大分布",
+        "level": 2
+      },
+      {
+        "id": "无偏性",
+        "name": "4.7 无偏性",
+        "level": 1
+      },
+      {
+        "id": "均方估计",
+        "name": "均方估计",
+        "level": 2
+      },
+      {
+        "id": "例正态总体",
+        "name": "例。正态总体",
+        "level": 1
+      },
+      {
+        "id": "sigma2-的估计",
+        "name": "1. σ2 的估计",
+        "level": 2
+      },
+      {
+        "id": "mu-的估计",
+        "name": "2. μ 的估计",
+        "level": 2
+      },
+      {
+        "id": "均匀总体及相合性",
+        "name": "均匀总体及相合性",
+        "level": 1
+      },
+      {
+        "id": "相合",
+        "name": "相合",
+        "level": 2
+      },
+      {
+        "id": "矩估计",
+        "name": "4.12 矩估计",
+        "level": 1
+      },
+      {
+        "id": "矩估计量",
+        "name": "矩估计量",
+        "level": 1
+      },
+      {
+        "id": "矩估计与无偏",
+        "name": "矩估计与无偏",
+        "level": 1
+      },
+      {
+        "id": "极大似然估计",
+        "name": "极大似然估计",
+        "level": 1
+      },
+      {
+        "id": "例4正态总体",
+        "name": "例4。正态总体",
+        "level": 1
+      },
+      {
+        "id": "条件期望",
+        "name": "4.26 条件期望",
+        "level": 1
+      },
+      {
+        "id": "充分性",
+        "name": "充分性",
+        "level": 1
+      },
+      {
+        "id": "因子分解定理应用",
+        "name": "因子分解定理应用",
+        "level": 2
+      },
+      {
+        "id": "因子分解与完备性",
+        "name": "因子分解与完备性",
+        "level": 1
+      },
+      {
+        "id": "umvue",
+        "name": "4.28 UMVUE",
+        "level": 1
+      },
+      {
+        "id": "例2指数总体",
+        "name": "例2。指数总体",
+        "level": 1
+      },
+      {
+        "id": "例3poisson-总体",
+        "name": "例3。Poisson 总体",
+        "level": 1
+      },
+      {
+        "id": "条件期望-1",
+        "name": "条件期望",
+        "level": 1
+      },
+      {
+        "id": "如何研发-cr-不等式",
+        "name": "5.10 如何研发 C–R 不等式？",
+        "level": 1
+      },
+      {
+        "id": "例正态总体的-cr-下界",
+        "name": "例。正态总体的 C–R 下界",
+        "level": 1
+      },
+      {
+        "id": "cr-下界与极大似然估计",
+        "name": "C–R 下界与极大似然估计",
+        "level": 1
+      },
+      {
+        "id": "极大似然估计mle的-cr-下界",
+        "name": "极大似然估计（MLE）的 C–R 下界",
+        "level": 2
+      },
+      {
+        "id": "区间估计",
+        "name": "5.17 区间估计",
+        "level": 1
+      },
+      {
+        "id": "枢轴变量",
+        "name": "枢轴变量",
+        "level": 1
+      },
+      {
+        "id": "假设检验",
+        "name": "5.24 假设检验",
+        "level": 1
+      },
+      {
+        "id": "例3双边检验",
+        "name": "例3。双边检验",
+        "level": 1
+      },
+      {
+        "id": "见-ppt",
+        "name": "6.1 见 PPT",
+        "level": 1
+      },
+      {
+        "id": "似然比检验",
+        "name": "似然比检验",
+        "level": 1
+      },
+      {
+        "id": "正态分布似然比检验的标记与旁注",
+        "name": "正态分布似然比检验的标记与旁注",
+        "level": 1
+      },
+      {
+        "id": "单调变化后凑到-t-分布",
+        "name": "单调变化后凑到 t 分布",
+        "level": 1
+      }
+    ],
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "pdf_figures": [
+      {
+        "key": "embedded-f46e0d9de976",
+        "kind": "embedded_image",
+        "pdf_url": "previews/84ec0d9c8f6c22849786.pdf",
+        "pdf_sha256": "d7d8da37bcb49459b2d12bf976aa7eb286c6c50be94ee23909d921badd9822e3",
+        "pdf_pages": 45,
+        "page": 13,
+        "crop": [
+          214.753662109375,
+          286.77716064453125,
+          380.5223388671875,
+          422.26116943359375
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 312,
+        "height": 255,
+        "source_sha256": "1317dfe6f0813d582e23f46e06af4e2dfde8ec1df1d0f5e39aed50d8d49e82c3",
+        "source_image_sha256": "f46e0d9de97683f215beb37070321cab9597b33223c68a4c65bea395c361e5dd",
+        "source_image_rgb_sha256": "74fc128b021fe87774a58f3ca7a7e98a5e8c878942ef98faab3f4c540a5aebef",
+        "source_member": "order-one.png",
+        "original_url": "files/f46e0d9de97683f215beb37070321cab9597b33223c68a4c65bea395c361e5dd.png",
+        "original_class": "source-course-figure",
+        "original_image_bytes": 13564,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图",
+        "display_width_em": 16.31971340044109
+      },
+      {
+        "key": "embedded-10cecfc5be53",
+        "kind": "embedded_image",
+        "pdf_url": "previews/84ec0d9c8f6c22849786.pdf",
+        "pdf_sha256": "d7d8da37bcb49459b2d12bf976aa7eb286c6c50be94ee23909d921badd9822e3",
+        "pdf_pages": 45,
+        "page": 14,
+        "crop": [
+          190.37423706054688,
+          143.65774536132812,
+          404.90191650390625,
+          211.93658447265625
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 487,
+        "height": 155,
+        "source_sha256": "1317dfe6f0813d582e23f46e06af4e2dfde8ec1df1d0f5e39aed50d8d49e82c3",
+        "source_image_sha256": "10cecfc5be5326faa807a03f5db01c98c106d208f01e15c11e30dce972e31b9a",
+        "source_image_rgb_sha256": "3002dafc8a1e1418166001e60cd6caa1e74b07352aeeb15a8c61e8bd71ed0fe0",
+        "source_member": "order-two.png",
+        "original_url": "files/10cecfc5be5326faa807a03f5db01c98c106d208f01e15c11e30dce972e31b9a.png",
+        "original_class": "source-course-figure",
+        "original_image_bytes": 14860,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图",
+        "display_width_em": 21.11997461433752
+      },
+      {
+        "key": "embedded-d2738fec286c",
+        "kind": "embedded_image",
+        "pdf_url": "previews/84ec0d9c8f6c22849786.pdf",
+        "pdf_sha256": "d7d8da37bcb49459b2d12bf976aa7eb286c6c50be94ee23909d921badd9822e3",
+        "pdf_pages": 45,
+        "page": 29,
+        "crop": [
+          178.18450927734375,
+          120.46760559082031,
+          417.0917053222656,
+          246.0667266845703
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 622,
+        "height": 327,
+        "source_sha256": "1317dfe6f0813d582e23f46e06af4e2dfde8ec1df1d0f5e39aed50d8d49e82c3",
+        "source_image_sha256": "d2738fec286c5eb8db2de85438341c8aab49b16443e4e58c2baacb016b585c1a",
+        "source_image_rgb_sha256": "81f1974ea298dabb5db7b9a462e13a7a19e7b5353f33c7f25618439ff503680c",
+        "source_member": "sufficient.png",
+        "original_url": "files/d2738fec286c5eb8db2de85438341c8aab49b16443e4e58c2baacb016b585c1a.png",
+        "original_class": "source-course-figure",
+        "original_image_bytes": 36532,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图",
+        "display_width_em": 23.520106723493928
+      },
+      {
+        "key": "embedded-06b2274b14d4",
+        "kind": "embedded_image",
+        "pdf_url": "previews/84ec0d9c8f6c22849786.pdf",
+        "pdf_sha256": "d7d8da37bcb49459b2d12bf976aa7eb286c6c50be94ee23909d921badd9822e3",
+        "pdf_pages": 45,
+        "page": 37,
+        "crop": [
+          261.0723876953125,
+          351.5439758300781,
+          334.20343017578125,
+          411.3438415527344
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 192,
+        "height": 157,
+        "source_sha256": "1317dfe6f0813d582e23f46e06af4e2dfde8ec1df1d0f5e39aed50d8d49e82c3",
+        "source_image_sha256": "06b2274b14d4b5e23a3d47adb87ae4c652db320bae4388dedebfb7bfcd309ace",
+        "source_image_rgb_sha256": "0ea963fab02691d0beee9e1bb37ed3ce2e71c55ebff4d956e6f95f4506a5da6f",
+        "source_member": "maximum.png",
+        "original_url": "files/06b2274b14d4b5e23a3d47adb87ae4c652db320bae4388dedebfb7bfcd309ace.png",
+        "original_class": "source-course-figure",
+        "original_image_bytes": 4050,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图",
+        "display_width_em": 7.199657241038361
+      },
+      {
+        "key": "embedded-4bcc2b8672f5",
+        "kind": "embedded_image",
+        "pdf_url": "previews/84ec0d9c8f6c22849786.pdf",
+        "pdf_sha256": "d7d8da37bcb49459b2d12bf976aa7eb286c6c50be94ee23909d921badd9822e3",
+        "pdf_pages": 45,
+        "page": 38,
+        "crop": [
+          226.94338989257812,
+          214.873291015625,
+          368.33258056640625,
+          329.656982421875
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 372,
+        "height": 302,
+        "source_sha256": "1317dfe6f0813d582e23f46e06af4e2dfde8ec1df1d0f5e39aed50d8d49e82c3",
+        "source_image_sha256": "4bcc2b8672f5fea67a500bdb03a2fd9193674fd18fcaab3de44b7d73d0e2122d",
+        "source_image_rgb_sha256": "86cbb71809aaa0f0a2bbda511679d6b0cdec6d5ea4db743d40c5ea35fa2073f1",
+        "source_member": "confidence.png",
+        "original_url": "files/4bcc2b8672f5fea67a500bdb03a2fd9193674fd18fcaab3de44b7d73d0e2122d.png",
+        "original_class": "source-course-figure",
+        "original_image_bytes": 19710,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图",
+        "display_width_em": 13.919584295701064
+      },
+      {
+        "key": "embedded-c388f98dea6b",
+        "kind": "embedded_image",
+        "pdf_url": "previews/84ec0d9c8f6c22849786.pdf",
+        "pdf_sha256": "d7d8da37bcb49459b2d12bf976aa7eb286c6c50be94ee23909d921badd9822e3",
+        "pdf_pages": 45,
+        "page": 40,
+        "crop": [
+          151.8252716064453,
+          279.6701965332031,
+          288.341552734375,
+          380.8939208984375
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 352,
+        "height": 261,
+        "source_sha256": "1317dfe6f0813d582e23f46e06af4e2dfde8ec1df1d0f5e39aed50d8d49e82c3",
+        "source_image_sha256": "c388f98dea6bf6ee87d69116d16869a8e24b9517ca3a0c79f487b8bc91ebf19f",
+        "source_image_rgb_sha256": "1eeecdc3f8405f980ada26e841a5bb7b543759e3c69460a3b8807aceabc8e62f",
+        "source_member": "tails.png",
+        "original_url": "files/c388f98dea6bf6ee87d69116d16869a8e24b9517ca3a0c79f487b8bc91ebf19f.png",
+        "original_class": "source-course-figure",
+        "original_image_bytes": 14943,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图",
+        "display_width_em": 13.439852607117214
+      },
+      {
+        "key": "embedded-a17ba5824156",
+        "kind": "embedded_image",
+        "pdf_url": "previews/84ec0d9c8f6c22849786.pdf",
+        "pdf_sha256": "d7d8da37bcb49459b2d12bf976aa7eb286c6c50be94ee23909d921badd9822e3",
+        "pdf_pages": 45,
+        "page": 40,
+        "crop": [
+          316.6876525878906,
+          313.7677917480469,
+          443.45062255859375,
+          380.8939208984375
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 457,
+        "height": 242,
+        "source_sha256": "1317dfe6f0813d582e23f46e06af4e2dfde8ec1df1d0f5e39aed50d8d49e82c3",
+        "source_image_sha256": "a17ba5824156a3b692cd938eab869e825cd4bf5652d2a4031be205469b7c14c5",
+        "source_image_rgb_sha256": "ac0ea99050b6fbbcda2bed6b7cce08fdc9b7e6f34411a6deeebdf5011d88f016",
+        "source_member": "power.png",
+        "original_url": "files/a17ba5824156a3b692cd938eab869e825cd4bf5652d2a4031be205469b7c14c5.png",
+        "original_class": "source-course-figure",
+        "original_image_bytes": 8990,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图",
+        "display_width_em": 12.479651645726838
+      },
+      {
+        "key": "embedded-c0fdbe7405a4",
+        "kind": "embedded_image",
+        "pdf_url": "previews/84ec0d9c8f6c22849786.pdf",
+        "pdf_sha256": "d7d8da37bcb49459b2d12bf976aa7eb286c6c50be94ee23909d921badd9822e3",
+        "pdf_pages": 45,
+        "page": 40,
+        "crop": [
+          258.6322021484375,
+          484.96295166015625,
+          336.64361572265625,
+          539.85986328125
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 162,
+        "height": 114,
+        "source_sha256": "1317dfe6f0813d582e23f46e06af4e2dfde8ec1df1d0f5e39aed50d8d49e82c3",
+        "source_image_sha256": "c0fdbe7405a4a63bcdb66f4a26ed065f431629bffe6fef4c472fd7a222e80d8a",
+        "source_image_rgb_sha256": "46323e181b3794eaec5eb66a171a1573ece389e944e3886d3b332fb80de61436",
+        "source_member": "oneside.png",
+        "original_url": "files/c0fdbe7405a4a63bcdb66f4a26ed065f431629bffe6fef4c472fd7a222e80d8a.png",
+        "original_class": "source-course-figure",
+        "original_image_bytes": 3937,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图",
+        "display_width_em": 7.680123509428499
+      },
+      {
+        "key": "embedded-cdb30091b4c0",
+        "kind": "embedded_image",
+        "pdf_url": "previews/84ec0d9c8f6c22849786.pdf",
+        "pdf_sha256": "d7d8da37bcb49459b2d12bf976aa7eb286c6c50be94ee23909d921badd9822e3",
+        "pdf_pages": 45,
+        "page": 42,
+        "crop": [
+          241.56956481933594,
+          121.01498413085938,
+          353.7063293457031,
+          248.30535888671875
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 222,
+        "height": 252,
+        "source_sha256": "1317dfe6f0813d582e23f46e06af4e2dfde8ec1df1d0f5e39aed50d8d49e82c3",
+        "source_image_sha256": "cdb30091b4c0b22759da594d93fbdf16fcd3b5c22ad9331300db74043e8d99cd",
+        "source_image_rgb_sha256": "949b58d95487935b400b1c85b679af3eb5354fd012562135f3e009764db933aa",
+        "source_member": "exponential-null.png",
+        "original_url": "files/cdb30091b4c0b22759da594d93fbdf16fcd3b5c22ad9331300db74043e8d99cd.png",
+        "original_class": "source-course-figure",
+        "original_image_bytes": 17350,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图",
+        "display_width_em": 11.039720497960804
+      },
+      {
+        "key": "embedded-04fd9585d56f",
+        "kind": "embedded_image",
+        "pdf_url": "previews/84ec0d9c8f6c22849786.pdf",
+        "pdf_sha256": "d7d8da37bcb49459b2d12bf976aa7eb286c6c50be94ee23909d921badd9822e3",
+        "pdf_pages": 45,
+        "page": 43,
+        "crop": [
+          231.8162841796875,
+          246.9188995361328,
+          363.45965576171875,
+          361.12054443359375
+        ],
+        "page_size": [
+          595.280029296875,
+          841.8900146484375
+        ],
+        "width": 317,
+        "height": 275,
+        "source_sha256": "1317dfe6f0813d582e23f46e06af4e2dfde8ec1df1d0f5e39aed50d8d49e82c3",
+        "source_image_sha256": "04fd9585d56fda81e04d7fe95564cf6429caf6ab005975b3cc6bac9bc996102a",
+        "source_image_rgb_sha256": "5b25f8722c2d7c83ce8db6c503b02236dda26f9244e53ad68b1508cee807dcd0",
+        "source_member": "convex.png",
+        "original_url": "files/04fd9585d56fda81e04d7fe95564cf6429caf6ab005975b3cc6bac9bc996102a.png",
+        "original_class": "source-course-figure",
+        "original_image_bytes": 6613,
+        "additional_published_image_bytes": 0,
+        "zoomable": true,
+        "original_title": "原图",
+        "display_width_em": 12.960120918533361
+      }
+    ]
+  },
   "1b4be49019fc8fc6abc9": {
     "source_sha256": "d7d8e17f4b57b52a6d64e99c16d4cae8ea19fa964b3ecb0676d9546a16e89400",
     "digest": "fa15194113a713794011732efef3889eb2214c381259d67af0ee08123482eb4d",
