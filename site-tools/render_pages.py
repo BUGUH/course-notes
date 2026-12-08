@@ -257,7 +257,7 @@ def make(docs,catalog,previews):
     books=[]
     formats=sorted({r["format"] for r in rows})
     if any("transcription" in r or r.get("corrected") or r.get("typeset_source_sha256") for r in rows):formats.append("已校对的 LaTeX 排版稿")
-    body=f'<section class="index-title library-intro"><p class="eyebrow">学习 · 整理 · 回顾</p><h1>课程笔记</h1><p>从一门课、一份笔记，或一个问题开始。</p><div class="library-stats"><span><strong>{len(groups)}</strong> 门课程</span><span><strong>{len(rows)}</strong> 份资料</span><a href="series.html">按章节阅读</a></div></section>'
+    body=f'<section class="index-title library-intro"><div class="library-heading"><p class="eyebrow">学习 · 整理 · 回顾</p><h1>课程笔记</h1><p>从一门课、一份笔记，或一个问题开始。</p></div><div class="library-stats"><span><strong>{len(groups)}</strong> 门课程</span><span><strong>{len(rows)}</strong> 份资料</span><a href="series.html">按章节阅读</a></div></section>'
     body+='<section class="library-controls" aria-label="查找资料"><label class="search-box">搜索笔记<input type="search" id="q" placeholder="题名、概念或正文关键词" autocomplete="off" aria-describedby="count"></label><div class="filters">'
     for f,name,values in (("subject","学科",by_subject),("course","课程",groups),("type","资料类型",types),("fmt","格式或版本",formats),("tag","概念标签",topics),("term","学期",sorted({r.get("term", "") for r in rows if r.get("term")}))):
         if f=="type":body+='</div><details class="more-filters"><summary>更多筛选 · 类型、格式、概念与学期</summary><div class="filters">'
@@ -274,7 +274,7 @@ def make(docs,catalog,previews):
             byline=" · ".join(filter(None,[r.get("term"),r["type"],"订正版" if r.get("corrected") else "已校排版" if r.get("transcription") else None]))
             key=" ".join([c,subject,r["title"],byline,*editions]).lower()
             tags=discovery.get(rid,{}).get("tags",[])
-            body+=f'<div class="entry" data-id="{rid}" data-sha="{esc(r["sha256"])}" data-tags="{esc("|".join(tags))}" data-subject="{esc(subject)}" data-course="{esc(c)}" data-type="{esc(r["type"])}" data-term="{esc(r.get("term", ""))}" data-fmt="{esc(fmt)}" data-editions="{esc("|".join(editions))}" data-search="{esc(key)}"><div><a class="title" href="articles/{rid}.html">{esc(r["title"])}</a><div class="sub">{esc(byline)}</div><div class="search-excerpt" hidden></div></div><small>{esc(fmt)} · {size(r["bytes"])}</small></div>'
+            entry_html=f'<div class="entry" data-id="{rid}" data-sha="{esc(r["sha256"])}" data-tags="{esc("|".join(tags))}" data-subject="{esc(subject)}" data-course="{esc(c)}" data-type="{esc(r["type"])}" data-term="{esc(r.get("term", ""))}" data-fmt="{esc(fmt)}" data-editions="{esc("|".join(editions))}" data-search="{esc(key)}"><div><a class="title" href="articles/{rid}.html">{esc(r["title"])}</a><div class="sub">{esc(byline)}</div><!--READING_ACTIONS--><div class="search-excerpt" hidden></div></div><small>{esc(fmt)} · {size(r["bytes"])}</small></div>'
             fragment=fragments.get(rid)
             expected=r.get("typeset_source_sha256") or r.get("transcription",{}).get("source",r["url"]).rsplit("/",1)[-1].split(".")[0]
             if fragment and fragment["source_sha256"]==expected and r.get("web_reading")=="files/"+fragment["digest"]+".html":
@@ -292,6 +292,10 @@ def make(docs,catalog,previews):
                 fragment=dict(fragment,html=raw.decode("utf-8"))
             else:fragment=None
             chapters=book_sections(r,fragment,meta)
+            actions=f'<nav class="entry-actions" aria-label="{esc(r["title"])}的阅读入口"><a class="entry-read" href="articles/{rid}.html">阅读正文</a>'
+            if chapters:actions+=f'<a href="series/{rid}.html">章节目录 · {len(chapters)} 节</a>'
+            actions+='</nav>'
+            body+=entry_html.replace('<!--READING_ACTIONS-->',actions)
             article(docs,r,group,previews,meta,fragment,discovery.get(rid),chapters)
             if chapters:
                 series_index(docs,r,chapters)
@@ -311,10 +315,22 @@ def make(docs,catalog,previews):
                         (docs/"articles"/(alias["slug"]+".html")).write_text(alias_page,encoding="utf8")
         body+='</section>'
     (docs/"index.html").write_text(document("课程笔记",body+f'<script defer src="{versioned_asset("","index.js")}"></script>'),encoding="utf8")
-    courses='<section class="index-title"><h1>课程</h1></section>'
-    for s in SUBJECTS:
-        cs=[c for c in groups if subjects.get(c)==s]
-        if cs:courses+=f'<section class="course"><h2>{esc(s)}</h2><div class="linkgrid">'+''.join(linkrow(c,homefilter(course=c),len(groups[c])) for c in cs)+'</div></section>'
+    course_books={book["id"]:book for book in books}
+    courses=f'<section class="index-title course-index-intro"><h1>课程索引</h1><p>{len(groups)} 门课程 · {len(rows)} 份资料 · {sum(len(book["chapters"]) for book in books)} 节，按学科查找笔记与章节。</p></section>'
+    for subject in SUBJECTS:
+        cs=[course for course in groups if subjects.get(course)==subject]
+        if not cs:continue
+        courses+=f'<section class="course"><h2>{esc(subject)}</h2><div class="course-cards">'
+        for course in cs:
+            count=sum(len(course_books[row["id"]]["chapters"]) for row in groups[course] if row["id"] in course_books)
+            courses+=f'<article class="course-card"><h3><a href="{esc(homefilter(course=course))}">{esc(course)}</a></h3><p>{len(groups[course])} 份资料 · {count} 节</p><ul>'
+            for row in groups[course]:
+                book=course_books.get(row["id"])
+                courses+=f'<li><a href="articles/{row["id"]}.html">{esc(row["title"])}</a>'
+                if book:courses+=f'<a class="course-book-chapters" href="series/{row["id"]}.html">{len(book["chapters"])} 节<span class="sr-only">：{esc(row["title"])}</span></a>'
+                courses+='</li>'
+            courses+='</ul></article>'
+        courses+='</div></section>'
     (docs/"courses.html").write_text(document("课程",courses),encoding="utf8")
     series='<section class="index-title"><h1>章节系列</h1><p>沿用原资料的章节、题目和日期标题，按原文顺序分节阅读。</p></section>'
     for course in groups:
