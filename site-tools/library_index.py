@@ -17,13 +17,18 @@ def build_search(docs,rows,discovery,fragments,meta,books):
     manifest=dict(schema=2,courses=[],documents=len(rows),chapters=sum(len(b['chapters']) for b in books))
     for row in rows:
         rid=row['id'];pages=[]
-        for page in discovery[rid]['pages']:
-            # Whitespace has never affected matching. Collapse PDF layout spaces once at build time.
-            text=re.sub(r'\s+',' ',page['text']).strip()
-            pages.append(dict(page=page['page'],text=text))
+        if row.get('web_reading'):
+            # Search the exact approved web body, including its TeX annotations.
+            pages=body_sections((docs/row['web_reading']).read_text('utf8'))
+        else:
+            pages=[dict(page=p['page'],text=re.sub(r'\s+',' ',p['text']).strip()) for p in discovery[rid]['pages']]
         groups[row['course']].append(dict(id=rid,sha256=row['sha256'],pdf_reader=not bool(row.get('web_reading')),
             page_anchors=sorted(set(fragments.get(rid,{}).get('page_anchors',[])+[a['page'] for a in meta.get(rid,{}).get('chapter_aliases',[])])),
             pages=pages,chapters=[dict(title=c['name'],href='articles/'+c['slug']+'.html') for c in chapters.get(rid,[])]))
+    from blog_content import load_posts
+    for post in load_posts():
+        groups[post['section']].append(dict(id=post['id'],sha256=post['sha256'],pdf_reader=False,page_anchors=[],pages=body_sections(post['html']),chapters=[]))
+        manifest['documents']+=1
     out=docs/'search';out.mkdir(exist_ok=True)
     for course,records in sorted(groups.items()):
         data=compact(records);digest=hashlib.sha256(data).hexdigest();name=digest+'.json';(out/name).write_bytes(data)
@@ -31,11 +36,41 @@ def build_search(docs,rows,discovery,fragments,meta,books):
     (docs/'search-index.json').write_bytes(compact(manifest))
 def write_site_map(docs,rows,books):
     origin='https://buguh.github.io/course-notes/'
-    routes=['index.html','courses.html','series.html','categories.html','tags.html','archive.html']
+    routes=['index.html','posts.html','about.html','courses.html','series.html','categories.html','tags.html','archive.html']
     routes+=['articles/'+r['id']+'.html' for r in rows]
     routes+=['series/'+b['id']+'.html' for b in books]
     routes+=['articles/'+c['slug']+'.html' for b in books for c in b['chapters']]
+    from blog_content import load_posts
+    routes += [p['href'] for p in load_posts()]
     root=ET.Element('urlset',xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
     for route in routes:ET.SubElement(ET.SubElement(root,'url'),'loc').text=origin+route
     (docs/'sitemap.xml').write_bytes(ET.tostring(root,encoding='utf8',xml_declaration=True))
     (docs/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+origin+'sitemap.xml\n',encoding='utf8')
+
+
+from html.parser import HTMLParser
+class BodySections(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.sections=[];self.parts=[];self.anchor='main';self.label='正文';self.heading=None;self.page=None
+    def flush(self):
+        text=re.sub(r'\s+',' ',' '.join(self.parts)).strip()
+        if text:self.sections.append(dict(anchor=self.anchor,label=self.label,page=self.page,text=text))
+        self.parts=[]
+    def handle_starttag(self,tag,attrs):
+        attrs=dict(attrs)
+        if tag in ('h1','h2','h3','h4','h5','h6') and attrs.get('id'):
+            self.flush();self.anchor=attrs['id'];self.heading=[]
+        if attrs.get('id','').startswith('page-'):
+            try:self.page=int(attrs['id'][5:])
+            except ValueError:pass
+        if tag=='img' and attrs.get('alt'):self.parts.append(attrs['alt'])
+    def handle_data(self,data):
+        self.parts.append(data)
+        if self.heading is not None:self.heading.append(data)
+    def handle_endtag(self,tag):
+        if tag in ('h1','h2','h3','h4','h5','h6') and self.heading is not None:
+            self.label=''.join(self.heading).strip();self.heading=None
+
+def body_sections(html):
+    parser=BodySections();parser.feed(html);parser.flush();return parser.sections

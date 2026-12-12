@@ -30,15 +30,16 @@ from library_index import SUBJECTS, subjects, build_search, write_site_map
 
 def homefilter(**kwargs):
     from urllib.parse import urlencode
-    return "index.html?"+urlencode(kwargs)
+    return "posts.html?"+urlencode(kwargs)
 
 def document(title,body,root="",article=False):
     bodyclass="reader-page" if article else "library-page"
-    brand=f'<a class="brand" href="{root}index.html">BUGUH<span> / </span>学习笔记</a>'
-    nav=f'<nav class="mainnav" id="site-navigation" aria-label="站点导航"><a href="{root}index.html">资料库</a><a href="{root}courses.html">课程</a><a href="{root}series.html">系列</a><a href="{root}categories.html">分类</a><a href="{root}tags.html">标签</a></nav>'
-    tools=f'<div class="tools"><a class="search-link" href="{root}index.html#q" aria-label="搜索资料">⌕</a><button type="button" id="theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button><button type="button" class="menu-toggle" id="menu-toggle" aria-label="展开站点导航" aria-expanded="false" aria-controls="site-navigation">☰</button></div>'
+    brand=f'<a class="brand" href="{root}index.html">BUGUH<span class="brand-note"> / 个人网站</span></a>'
+    from library_index import CONFIG
+    nav='<nav class="mainnav" id="site-navigation" aria-label="站点导航">'+''.join(f'<a href="{root}{url}">{label}</a>' for label,url in CONFIG['site']['navigation'])+'</nav>'
+    tools=f'<div class="tools"><a class="search-link" href="{root}posts.html#q" aria-label="搜索文章">⌕</a><button type="button" id="theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button><button type="button" class="menu-toggle" id="menu-toggle" aria-label="展开站点导航" aria-expanded="false" aria-controls="site-navigation">☰</button></div>'
     header=f'<header class="site-head"><div class="head-inner">{brand}{nav}{tools}</div></header>'
-    return f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>{esc(title)} · BUGUH 学习笔记</title><link rel="stylesheet" href="{versioned_asset(root,"style.css")}"><link rel="alternate" type="application/rss+xml" title="BUGUH 学习笔记" href="{root}feed.xml"><link rel="stylesheet" href="{versioned_asset(root,"library.css")}"><script src="{versioned_asset(root,"preferences.js")}"></script></head><body class="{bodyclass}"><a class="skip" href="#main">跳到正文</a>{header}<main id="main" class="shell">{body}</main><footer><span>BUGUH · 学习笔记</span><nav aria-label="更多入口"><a href="{root}archive.html">归档</a> · <a href="{root}feed.xml">RSS</a> · <a href="https://github.com/BUGUH/course-notes">GitHub</a></nav></footer></body></html>'
+    return f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>{esc(title)} · BUGUH</title><link rel="stylesheet" href="{versioned_asset(root,"style.css")}"><link rel="alternate" type="application/rss+xml" title="BUGUH" href="{root}feed.xml"><link rel="stylesheet" href="{versioned_asset(root,"library.css")}"><script src="{versioned_asset(root,"preferences.js")}"></script></head><body class="{bodyclass}"><a class="skip" href="#main">跳到正文</a>{header}<main id="main" class="shell">{body}</main><footer><span>BUGUH · 个人网站与博客</span><nav aria-label="更多入口"><a href="{root}archive.html">归档</a> · <a href="{root}feed.xml">RSS</a> · <a href="https://github.com/BUGUH/course-notes">GitHub</a></nav></footer></body></html>'
 
 def linkrow(name,url,count):
     return f'<a class="listlink" href="{esc(url)}"><span>{esc(name)}</span><small>{count} 份</small></a>'
@@ -161,14 +162,14 @@ def article(docs,r,group,previews,meta,fragment,discovery=None,book=None,chapter
     t=r.get("transcription")
     chosen=t["pdf"] if t else pdf
     pages=(t["pages"] if t else r["pages"]) or 1
-    back=f'<a class="back" href="../index.html">返回资料列表</a>'
+    back=f'<a class="back" href="../posts.html">全部文章</a>'
     badges="".join(f'<a class="tag" href="../{esc(homefilter(**{key:value}))}">{esc(value)}</a>' for key,value in (("subject",s),("course",course)))
     badges+="".join(f'<a class="tag concept" href="../{topic_url(label)}">{esc(label)}</a>'
                     for label in (discovery or {}).get("tags",[]))
     term=esc(r.get("term") or "")
     title=chapter["name"] if chapter else r["title"]
     folio=f'PDF 第 {chapter["first"]}–{chapter["last"]} 页' if chapter and "first" in chapter else f'{pages} 页'
-    top=f'<div class="pubmeta"><a href="../{esc(homefilter(type=r["type"]))}">{esc(r["type"])}</a>{("<span>"+term+"</span>") if term else ""}<span>{folio}</span></div><h1>{esc(title)}</h1><div class="tags">{badges}</div>'
+    top=f'<div class="pubmeta"><a href="../{esc(homefilter(type=r["type"]))}">{esc(r["type"])}</a>{("<span>"+term+"</span>") if term else ""}</div><h1>{esc(title)}</h1><div class="tags">{badges}</div>'
     course_url="../"+homefilter(course=course)
     if len(group)>1:top+=f'<a class="series" href="{esc(course_url)}">{esc(course)}　{pos+1} / {len(group)} 份</a>'
     if book:
@@ -235,7 +236,8 @@ def article(docs,r,group,previews,meta,fragment,discovery=None,book=None,chapter
         prevnext='<nav class="prevnext chapter-nav" aria-label="本份资料上下节">'+next_section(chapter["position"]-2,"上一节")+next_section(chapter["position"],"下一节")+'</nav>'
     script=f'<script type="module" src="{versioned_asset("../","reader.js")}"></script>'
     toolbar='<div class="reading-options" aria-label="阅读设置"><span>阅读字号</span><button type="button" id="font-down" aria-label="减小字号">A−</button><output id="font-value">18</output><button type="button" id="font-up" aria-label="增大字号">A＋</button><button type="button" id="copy-location">复制阅读链接</button><span id="reader-feedback" role="status"></span></div>' if fragment else ''
-    page=back+toolbar+'<div class="reading-grid"><article>'+top+html+download+prevnext+'</article>'+toc+'</div>'+script
+    settings='<details class="reading-settings"><summary>阅读设置</summary>'+toolbar+'</details>' if toolbar else ''
+    page=back+'<div class="reading-grid"><article><header class="article-header">'+top+'</header>'+html+download+prevnext+'</article>'+toc+settings+'</div>'+script
     filename=chapter["slug"] if chapter else rid
     (docs/"articles"/(filename+".html")).write_text(document(title,page,base,True),encoding="utf8")
 
@@ -257,10 +259,9 @@ def make(docs,catalog,previews):
     books=[]
     formats=sorted({r["format"] for r in rows})
     if any("transcription" in r or r.get("corrected") or r.get("typeset_source_sha256") for r in rows):formats.append("已校对的 LaTeX 排版稿")
-    body=f'<section class="index-title library-intro"><div class="library-heading"><p class="eyebrow">学习 · 整理 · 回顾</p><h1>课程笔记</h1><p>从一门课、一份笔记，或一个问题开始。</p></div><div class="library-stats"><span><strong>{len(groups)}</strong> 门课程</span><span><strong>{len(rows)}</strong> 份资料</span><a href="series.html">按章节阅读</a></div></section>'
-    body+='<section class="library-controls" aria-label="查找资料"><label class="search-box">搜索笔记<input type="search" id="q" placeholder="题名、概念或正文关键词" autocomplete="off" aria-describedby="count"></label><div class="filters">'
+    body=f'<section class="index-title library-intro"><div class="library-heading"><p class="eyebrow">文章与笔记</p><h1>文章</h1><p>沿着一个问题，读进一篇文章。</p></div><div class="library-stats"><a href="series.html">数学系列目录</a><a href="tags.html">按概念查找</a></div></section>'
+    body+='<section class="library-controls" aria-label="查找资料"><label class="search-box">搜索文章<input type="search" id="q" placeholder="题名、概念或正文关键词" autocomplete="off" aria-describedby="count"></label><details class="more-filters"><summary>按主题、课程或标签筛选</summary><div class="filters">'
     for f,name,values in (("subject","学科",by_subject),("course","课程",groups),("type","资料类型",types),("fmt","格式或版本",formats),("tag","概念标签",topics),("term","学期",sorted({r.get("term", "") for r in rows if r.get("term")}))):
-        if f=="type":body+='</div><details class="more-filters"><summary>更多筛选 · 类型、格式、概念与学期</summary><div class="filters">'
         body+=f'<label>{name}<select id="{f}"><option value="">全部</option>{opts(sorted(values))}</select></label>'
     body+='</div></details><div class="filter-status"><p id="count" class="summary" role="status" aria-live="polite"></p><button type="button" id="clear-filters">清空条件</button></div><div id="active-filters" aria-label="当前筛选"></div></section><p id="empty" hidden>没有匹配的资料。试试减少关键词，或清空筛选条件。</p>'
     for c,group in groups.items():
@@ -274,7 +275,7 @@ def make(docs,catalog,previews):
             byline=" · ".join(filter(None,[r.get("term"),r["type"],"订正版" if r.get("corrected") else "已校排版" if r.get("transcription") else None]))
             key=" ".join([c,subject,r["title"],byline,*editions]).lower()
             tags=discovery.get(rid,{}).get("tags",[])
-            entry_html=f'<div class="entry" data-id="{rid}" data-sha="{esc(r["sha256"])}" data-tags="{esc("|".join(tags))}" data-subject="{esc(subject)}" data-course="{esc(c)}" data-type="{esc(r["type"])}" data-term="{esc(r.get("term", ""))}" data-fmt="{esc(fmt)}" data-editions="{esc("|".join(editions))}" data-search="{esc(key)}"><div><a class="title" href="articles/{rid}.html">{esc(r["title"])}</a><div class="sub">{esc(byline)}</div><!--READING_ACTIONS--><div class="search-excerpt" hidden></div></div><small>{esc(fmt)} · {size(r["bytes"])}</small></div>'
+            entry_html=f'<div class="entry" data-id="{rid}" data-sha="{esc(r["sha256"])}" data-tags="{esc("|".join(tags))}" data-subject="{esc(subject)}" data-course="{esc(c)}" data-type="{esc(r["type"])}" data-term="{esc(r.get("term", ""))}" data-fmt="{esc(fmt)}" data-editions="{esc("|".join(editions))}" data-search="{esc(key)}"><div><a class="title" href="articles/{rid}.html">{esc(r["title"])}</a><div class="sub">{esc(byline)}</div><p class="entry-summary">{esc(" / ".join(tags[:5]))}</p><!--READING_ACTIONS--><div class="search-excerpt" hidden></div></div><small>{esc(subject)}</small></div>'
             fragment=fragments.get(rid)
             expected=r.get("typeset_source_sha256") or r.get("transcription",{}).get("source",r["url"]).rsplit("/",1)[-1].split(".")[0]
             if fragment and fragment["source_sha256"]==expected and r.get("web_reading")=="files/"+fragment["digest"]+".html":
@@ -314,9 +315,9 @@ def make(docs,catalog,previews):
                         alias_page=document(r["title"],alias_body,"../").replace('</head>',f'<link rel="canonical" href="{esc(target)}"><meta http-equiv="refresh" content="0; url={esc(target)}"></head>')
                         (docs/"articles"/(alias["slug"]+".html")).write_text(alias_page,encoding="utf8")
         body+='</section>'
-    (docs/"index.html").write_text(document("课程笔记",body+f'<script defer src="{versioned_asset("","index.js")}"></script>'),encoding="utf8")
+    (docs/"posts.html").write_text(document("文章",body+f'<script defer src="{versioned_asset("","index.js")}"></script>'),encoding="utf8")
     course_books={book["id"]:book for book in books}
-    courses=f'<section class="index-title course-index-intro"><h1>课程索引</h1><p>{len(groups)} 门课程 · {len(rows)} 份资料 · {sum(len(book["chapters"]) for book in books)} 节，按学科查找笔记与章节。</p></section>'
+    courses=f'<section class="index-title course-index-intro"><p class="eyebrow">一个持续整理的专题</p><h1>数学</h1><p>{len(groups)} 门课程 · {len(rows)} 份资料 · {sum(len(book["chapters"]) for book in books)} 节，按学科查找笔记与章节。</p></section>'
     for subject in SUBJECTS:
         cs=[course for course in groups if subjects.get(course)==subject]
         if not cs:continue
@@ -353,7 +354,7 @@ def make(docs,catalog,previews):
     (docs/"archive.html").write_text(document("资料归档",archive),encoding="utf8")
     origin="https://buguh.github.io/course-notes/"
     rss=ET.Element("rss",version="2.0");channel=ET.SubElement(rss,"channel")
-    for key,value in (("title","BUGUH 学习笔记"),("link",origin),("description","课程笔记、作业与汇报的已校公开版本。"),("language","zh-CN"),("lastBuildDate",format_datetime(datetime.now(timezone.utc)))):
+    for key,value in (("title","BUGUH"),("link",origin),("description","BUGUH 的文章与数学笔记。"),("language","zh-CN"),("lastBuildDate",format_datetime(datetime.now(timezone.utc)))):
         ET.SubElement(channel,key).text=value
     atom="http://www.w3.org/2005/Atom";ET.register_namespace("atom",atom)
     ET.SubElement(channel,"{"+atom+"}link",href=origin+"feed.xml",rel="self",type="application/rss+xml")
@@ -377,5 +378,7 @@ def make(docs,catalog,previews):
             content+=f'<a class="listlink" href="../articles/{row["id"]}.html"><span>{esc(row["title"])}</span><small>{esc(row["course"])} · {esc(row["type"])}</small></a>'
         (docs/"tags"/(label+".html")).write_text(document(label,content,"../"),encoding="utf8")
     (docs/"tags.html").write_text(document("概念标签",tag_index+"</div>"),encoding="utf8")
+    from personal_pages import make_personal_pages
+    make_personal_pages(docs, rows, books, discovery, document)
     build_search(docs, rows, discovery, fragments, meta, books)
     write_site_map(docs, rows, books)

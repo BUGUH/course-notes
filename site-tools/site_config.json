@@ -44,5 +44,32 @@
       "夏令营"
     ]
   },
-  "search_schema": 2
+  "search_schema": 2,
+  "site": {
+    "name": "BUGUH",
+    "description": "个人网站与博客",
+    "navigation": [
+      [
+        "首页",
+        "index.html"
+      ],
+      [
+        "文章",
+        "posts.html"
+      ],
+      [
+        "数学",
+        "courses.html"
+      ],
+      [
+        "关于",
+        "about.html"
+      ]
+    ],
+    "featured": [
+      "15f90fa8d44f35e3ba50",
+      "42698e8848f87b0c05b6",
+      "9bcfd0a8bc7fc958aed4"
+    ]
+  }
 }
