@@ -7952,5 +7952,166 @@
         "height": 91
       }
     ]
+  },
+  "1907224605d460706680": {
+    "source_sha256": "ba352ba7fee7ccba663eddd2df720370e9c5ff2cedb11afcc0eda6f301e5e14c",
+    "digest": "b7068516c7b1decb77be257992f599a58f9eb028d3f3480d9c9e74c4494a559e",
+    "headings": [
+      {
+        "id": "topic-loss-and-gradient",
+        "name": "损失函数与梯度下降",
+        "level": 1
+      },
+      {
+        "id": "loss-and-gradient-question-1",
+        "name": "原题 1",
+        "level": 2
+      },
+      {
+        "id": "loss-and-gradient-question-1-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "loss-and-gradient-question-2",
+        "name": "原题 2",
+        "level": 2
+      },
+      {
+        "id": "loss-and-gradient-question-2-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "loss-and-gradient-question-3",
+        "name": "原题 3",
+        "level": 2
+      },
+      {
+        "id": "loss-and-gradient-question-3-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "topic-dimension-and-monte-carlo",
+        "name": "维数灾难、球体积与蒙特卡洛",
+        "level": 1
+      },
+      {
+        "id": "dimension-and-monte-carlo-question-1",
+        "name": "原题 1",
+        "level": 2
+      },
+      {
+        "id": "dimension-and-monte-carlo-question-1-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "dimension-and-monte-carlo-question-2",
+        "name": "原题 2",
+        "level": 2
+      },
+      {
+        "id": "dimension-and-monte-carlo-question-2-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "dimension-and-monte-carlo-question-3",
+        "name": "原题 3",
+        "level": 2
+      },
+      {
+        "id": "dimension-and-monte-carlo-question-3-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "topic-convolution-and-translation",
+        "name": "卷积与平移",
+        "level": 1
+      },
+      {
+        "id": "convolution-and-translation-question-1",
+        "name": "原题 1",
+        "level": 2
+      },
+      {
+        "id": "convolution-and-translation-question-1-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "topic-frequency-principle",
+        "name": "频率原则",
+        "level": 1
+      },
+      {
+        "id": "frequency-principle-question-1",
+        "name": "原题 1",
+        "level": 2
+      },
+      {
+        "id": "frequency-principle-question-1-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "frequency-principle-question-2",
+        "name": "原题 2",
+        "level": 2
+      },
+      {
+        "id": "frequency-principle-question-2-answer",
+        "name": "本人原答",
+        "level": 3
+      }
+    ],
+    "formula_blocks": 102,
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "images": [
+      {
+        "url": "files/bab3b6bf00a73d09cb825eabdf69ff8b8ec7ed84f1405bd6b1abe9a6ab76b214.jpg",
+        "sha256": "bab3b6bf00a73d09cb825eabdf69ff8b8ec7ed84f1405bd6b1abe9a6ab76b214",
+        "bytes": 53949,
+        "width": 678,
+        "height": 547
+      },
+      {
+        "url": "files/e17ed585e5750a7acc91a1c28dcc75fd606982ba324d89056e2c57193bae2b3c.png",
+        "sha256": "e17ed585e5750a7acc91a1c28dcc75fd606982ba324d89056e2c57193bae2b3c",
+        "bytes": 221141,
+        "width": 1208,
+        "height": 1700
+      },
+      {
+        "url": "files/07c8a6ea27fe07daf5bd599d604c7ca858cb767f26d212db0b7efb57607f92e6.png",
+        "sha256": "07c8a6ea27fe07daf5bd599d604c7ca858cb767f26d212db0b7efb57607f92e6",
+        "bytes": 472232,
+        "width": 1208,
+        "height": 1700
+      },
+      {
+        "url": "files/d29a871d9f28a939649cc647dc4a4619c7a919d12fba74186a96c857f479086e.png",
+        "sha256": "d29a871d9f28a939649cc647dc4a4619c7a919d12fba74186a96c857f479086e",
+        "bytes": 235914,
+        "width": 1208,
+        "height": 1700
+      },
+      {
+        "url": "files/3c90f125dab224fd97f5318a37fca5c9cfba27f38f386b306f87f739b9166d5f.png",
+        "sha256": "3c90f125dab224fd97f5318a37fca5c9cfba27f38f386b306f87f739b9166d5f",
+        "bytes": 526809,
+        "width": 1212,
+        "height": 1700
+      }
+    ]
   }
 }

@@ -3753,6 +3753,74 @@
           "height": 91
         }
       ]
+    },
+    {
+      "id": "1907224605d460706680",
+      "title": "作业：原题与原答",
+      "course": "人工智能的数学基础",
+      "term": "",
+      "type": "作业",
+      "format": "PDF",
+      "ext": ".pdf",
+      "bytes": 256613,
+      "pages": 6,
+      "sha256": "5c81501853c00a0a98285383a8db53f094c9f3f276575372910d0d321e3ddeea",
+      "url": "previews/1907224605d460706680.pdf",
+      "reviewed": true,
+      "typeset_source_sha256": "ba352ba7fee7ccba663eddd2df720370e9c5ff2cedb11afcc0eda6f301e5e14c",
+      "asset_name": "5c81501853c00a0a98285383a8db53f094c9f3f276575372910d0d321e3ddeea.pdf",
+      "web_reading": "files/b7068516c7b1decb77be257992f599a58f9eb028d3f3480d9c9e74c4494a559e.html",
+      "web_images": [
+        {
+          "url": "files/bab3b6bf00a73d09cb825eabdf69ff8b8ec7ed84f1405bd6b1abe9a6ab76b214.jpg",
+          "sha256": "bab3b6bf00a73d09cb825eabdf69ff8b8ec7ed84f1405bd6b1abe9a6ab76b214",
+          "bytes": 53949,
+          "width": 678,
+          "height": 547
+        },
+        {
+          "url": "files/e17ed585e5750a7acc91a1c28dcc75fd606982ba324d89056e2c57193bae2b3c.png",
+          "sha256": "e17ed585e5750a7acc91a1c28dcc75fd606982ba324d89056e2c57193bae2b3c",
+          "bytes": 221141,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/07c8a6ea27fe07daf5bd599d604c7ca858cb767f26d212db0b7efb57607f92e6.png",
+          "sha256": "07c8a6ea27fe07daf5bd599d604c7ca858cb767f26d212db0b7efb57607f92e6",
+          "bytes": 472232,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/d29a871d9f28a939649cc647dc4a4619c7a919d12fba74186a96c857f479086e.png",
+          "sha256": "d29a871d9f28a939649cc647dc4a4619c7a919d12fba74186a96c857f479086e",
+          "bytes": 235914,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/3c90f125dab224fd97f5318a37fca5c9cfba27f38f386b306f87f739b9166d5f.png",
+          "sha256": "3c90f125dab224fd97f5318a37fca5c9cfba27f38f386b306f87f739b9166d5f",
+          "bytes": 526809,
+          "width": 1212,
+          "height": 1700
+        }
+      ],
+      "original_pages": 5,
+      "source_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "preserved_original_answers": true,
+      "transcription": {
+        "pdf": "previews/1907224605d460706680.pdf",
+        "pages": 6,
+        "source": "files/ba352ba7fee7ccba663eddd2df720370e9c5ff2cedb11afcc0eda6f301e5e14c.zip"
+      }
     }
   ],
   "packs": [
@@ -3990,6 +4058,20 @@
       "sha": "bf16bfdcce6c52df919b8029353d9b91873624be5a037d5dd7bb02d53ff7b583",
       "members": {
         "991e2cd66ce8687956a05d0174449cb8c1758a5c7646c26786235aff25af7df4.html": "991e2cd66ce8687956a05d0174449cb8c1758a5c7646c26786235aff25af7df4"
+      }
+    },
+    {
+      "name": "ai-homework-f227a5927db3561d.zip",
+      "sha": "f227a5927db3561d47dacf3bec974ec8ab2790f392db30cc2d5c578f90e9ac7d",
+      "members": {
+        "5c81501853c00a0a98285383a8db53f094c9f3f276575372910d0d321e3ddeea.pdf": "5c81501853c00a0a98285383a8db53f094c9f3f276575372910d0d321e3ddeea",
+        "ba352ba7fee7ccba663eddd2df720370e9c5ff2cedb11afcc0eda6f301e5e14c.zip": "ba352ba7fee7ccba663eddd2df720370e9c5ff2cedb11afcc0eda6f301e5e14c",
+        "b7068516c7b1decb77be257992f599a58f9eb028d3f3480d9c9e74c4494a559e.html": "b7068516c7b1decb77be257992f599a58f9eb028d3f3480d9c9e74c4494a559e",
+        "bab3b6bf00a73d09cb825eabdf69ff8b8ec7ed84f1405bd6b1abe9a6ab76b214.jpg": "bab3b6bf00a73d09cb825eabdf69ff8b8ec7ed84f1405bd6b1abe9a6ab76b214",
+        "e17ed585e5750a7acc91a1c28dcc75fd606982ba324d89056e2c57193bae2b3c.png": "e17ed585e5750a7acc91a1c28dcc75fd606982ba324d89056e2c57193bae2b3c",
+        "07c8a6ea27fe07daf5bd599d604c7ca858cb767f26d212db0b7efb57607f92e6.png": "07c8a6ea27fe07daf5bd599d604c7ca858cb767f26d212db0b7efb57607f92e6",
+        "d29a871d9f28a939649cc647dc4a4619c7a919d12fba74186a96c857f479086e.png": "d29a871d9f28a939649cc647dc4a4619c7a919d12fba74186a96c857f479086e",
+        "3c90f125dab224fd97f5318a37fca5c9cfba27f38f386b306f87f739b9166d5f.png": "3c90f125dab224fd97f5318a37fca5c9cfba27f38f386b306f87f739b9166d5f"
       }
     }
   ]

@@ -188,7 +188,11 @@ def article(docs,r,group,previews,meta,fragment,discovery=None,book=None,chapter
         pdf_label="已校"
     if pdf:links.insert(0,f'<a href="../{esc(pdf)}">打开{pdf_label} PDF</a>')
     if t:
-        links+=[dl(t["pdf"],r["title"]+"-排版.pdf","下载排版 PDF"),dl(t["source"],r["title"]+"-排版."+t["source"].rsplit(".",1)[-1],"下载排版源文件")]
+        if r.get("preserved_original_answers") and t["pdf"]==pdf:
+            t=dict(t)
+            links+=[dl(t["source"],r["title"]+"-排版."+t["source"].rsplit(".",1)[-1],"下载排版源文件")]
+        else:
+            links+=[dl(t["pdf"],r["title"]+"-排版.pdf","下载排版 PDF"),dl(t["source"],r["title"]+"-排版."+t["source"].rsplit(".",1)[-1],"下载排版源文件")]
     download='<section class="downloads" id="downloads"><h2>文件下载</h2><div class="actions">'+"".join(links)+'</div></section>'
     if r.get("source_pages") and r.get("original_pages"):
         download+=f'<details><summary>查看收录的原页码</summary><p>原册 {r["original_pages"]} 页，本版收录 {ranges(r["source_pages"])} 页。</p></details>'
@@ -238,8 +242,17 @@ def article(docs,r,group,previews,meta,fragment,discovery=None,book=None,chapter
     toolbar='<div class="reading-options" aria-label="阅读设置"><span>阅读字号</span><button type="button" id="font-down" aria-label="减小字号">A−</button><output id="font-value">18</output><button type="button" id="font-up" aria-label="增大字号">A＋</button><button type="button" id="copy-location">复制阅读链接</button><span id="reader-feedback" role="status"></span></div>' if fragment else ''
     settings='<details class="reading-settings"><summary>阅读设置</summary>'+toolbar+'</details>' if toolbar else ''
     page=back+'<div class="reading-grid"><article><header class="article-header">'+top+'</header>'+html+download+prevnext+'</article>'+toc+settings+'</div>'+script
+    if r.get("preserved_original_answers") and chapter:
+        topic_id=chapter["headings"][0]["id"]
+        page,n=re.subn(r'<h2\b[^>]*\bid="'+re.escape(topic_id)+r'"[^>]*>[\s\S]*?</h2>','',page,count=1)
+        if n!=1:raise ValueError("Edition topic title missing")
+        page=page.replace('<h1>','<h1 id="'+esc(topic_id)+'">',1)
+        page=re.sub(r'<(/?)h([34])\b',lambda m:'<'+m[1]+'h'+str(int(m[2])-1),page)
     filename=chapter["slug"] if chapter else rid
-    (docs/"articles"/(filename+".html")).write_text(document(title,page,base,True),encoding="utf8")
+    output=document(title,page,base,True)
+    if r.get("preserved_original_answers"):
+        output=output.replace('</head>','<link rel="stylesheet" href="../edition-notes.css"></head>')
+    (docs/"articles"/(filename+".html")).write_text(output,encoding="utf8")
 
 def make(docs,catalog,previews):
     rows=catalog["items"];groups=defaultdict(list);types=defaultdict(list);by_subject=defaultdict(list)
