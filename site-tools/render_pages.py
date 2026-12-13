@@ -252,6 +252,8 @@ def article(docs,r,group,previews,meta,fragment,discovery=None,book=None,chapter
     output=document(title,page,base,True)
     if r.get("preserved_original_answers"):
         output=output.replace('</head>','<link rel="stylesheet" href="../edition-notes.css"></head>')
+    if r.get("edition_stylesheet"):
+        output=output.replace('</head>','<link rel="stylesheet" href="../'+esc(r["edition_stylesheet"])+'"></head>')
     (docs/"articles"/(filename+".html")).write_text(output,encoding="utf8")
 
 def make(docs,catalog,previews):

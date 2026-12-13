@@ -1,5 +1,5 @@
 {
-  "catalog_content_sha256": "100649416f1e4b493e069bcefa7a07f18000608cdf4c4c7b286b079a4622ea50",
+  "catalog_content_sha256": "9bb8abeedaa27841eb664f7f5bb71a49b7a5107665772d2c868dcee3a18850b2",
   "documents": {
     "15f90fa8d44f35e3ba50": {
       "pdf_sha256": "f2232057e1af0aebc878880ea90199e2a5544f5dd7a873a09724ce22799bb2cb",
@@ -2019,6 +2019,18 @@
         "蒙特卡洛",
         "卷积",
         "频率原则"
+      ],
+      "pages": []
+    },
+    "472f337d28b58b980398": {
+      "pdf_sha256": "b7b5706ea15245830c3e241fc07abf7f3853c3e21825a1253d30f7b28427e641",
+      "tags": [
+        "图论",
+        "生成树",
+        "匹配",
+        "临界色图",
+        "Hamilton图",
+        "Ramsey数"
       ],
       "pages": []
     }

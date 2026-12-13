@@ -52,13 +52,28 @@ from html.parser import HTMLParser
 class BodySections(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.sections=[];self.parts=[];self.anchor='main';self.label='正文';self.heading=None;self.page=None
+        self.sections=[];self.parts=[];self.anchor='main';self.label='正文';self.heading=None;self.page=None;self.ignored_depth=0;self.clean_excerpt=False;self.display_parts=[];self.annotation_depth=0
     def flush(self):
         text=re.sub(r'\s+',' ',' '.join(self.parts)).strip()
-        if text:self.sections.append(dict(anchor=self.anchor,label=self.label,page=self.page,text=text))
-        self.parts=[]
+        if text:
+            section=dict(anchor=self.anchor,label=self.label,page=self.page,text=text)
+            if self.clean_excerpt:section['display_text']=re.sub(r'\s+',' ',' '.join(self.display_parts)).strip()
+            self.sections.append(section)
+        self.parts=[];self.display_parts=[]
     def handle_starttag(self,tag,attrs):
         attrs=dict(attrs)
+        void=tag in ('area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr')
+        if self.ignored_depth:
+            if not void:self.ignored_depth+=1
+            return
+        if attrs.get('data-search-ignore')=='true':
+            if attrs.get('id','').startswith('page-'):
+                try:self.page=int(attrs['id'][5:])
+                except ValueError:pass
+            if not void:self.ignored_depth=1
+            return
+        if attrs.get('data-search-clean')=='true':self.clean_excerpt=True
+        if self.clean_excerpt and tag=='annotation':self.annotation_depth+=1
         if tag in ('h1','h2','h3','h4','h5','h6') and attrs.get('id'):
             self.flush();self.anchor=attrs['id'];self.heading=[]
         if attrs.get('id','').startswith('page-'):
@@ -66,9 +81,15 @@ class BodySections(HTMLParser):
             except ValueError:pass
         if tag=='img' and attrs.get('alt'):self.parts.append(attrs['alt'])
     def handle_data(self,data):
+        if self.ignored_depth:return
         self.parts.append(data)
+        if self.clean_excerpt and not self.annotation_depth and self.heading is None:self.display_parts.append(data)
         if self.heading is not None:self.heading.append(data)
     def handle_endtag(self,tag):
+        if self.ignored_depth:
+            self.ignored_depth-=1
+            return
+        if self.clean_excerpt and tag=='annotation':self.annotation_depth-=1
         if tag in ('h1','h2','h3','h4','h5','h6') and self.heading is not None:
             self.label=''.join(self.heading).strip();self.heading=None
 
