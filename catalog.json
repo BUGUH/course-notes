@@ -4042,6 +4042,326 @@
         "pages": 21,
         "source": "files/105d31fefd935371677c61c1742c4bd9ba71a2efcbdde7e0cc673a5aa62a8747.zip"
       }
+    },
+    {
+      "id": "3406f6cb437f51b301b5",
+      "title": "HW1：原题与原答",
+      "course": "科学计算",
+      "term": "",
+      "type": "作业",
+      "format": "PDF",
+      "ext": ".pdf",
+      "bytes": 2281422,
+      "pages": 22,
+      "sha256": "467c6459f0b0801f7ce36bf9ca802d84ba114fda4488bfadd71518c8ee6f4989",
+      "url": "previews/3406f6cb437f51b301b5.pdf",
+      "reviewed": true,
+      "typeset_source_sha256": "640ed8c72d17fb74155e725dd11ade6ff3761a89de56af0917e81e4495ca160e",
+      "asset_name": "467c6459f0b0801f7ce36bf9ca802d84ba114fda4488bfadd71518c8ee6f4989.pdf",
+      "web_reading": "files/f31a756c08231e70e7e4218074867d1b5feaff5bbe29f258144ca23e4c78cc95.html",
+      "web_images": [
+        {
+          "url": "files/54791a9ecdff1c7ee1ca2ac01554aadf739d6d3cfa3dc71a80d12b7f718e78cd.jpg",
+          "sha256": "54791a9ecdff1c7ee1ca2ac01554aadf739d6d3cfa3dc71a80d12b7f718e78cd",
+          "bytes": 21429,
+          "width": 770,
+          "height": 67
+        },
+        {
+          "url": "files/30bd4fa81a342beb983aa73faef26d80e494fffd8e49f8f5502bcdbb61678b5e.jpg",
+          "sha256": "30bd4fa81a342beb983aa73faef26d80e494fffd8e49f8f5502bcdbb61678b5e",
+          "bytes": 81395,
+          "width": 901,
+          "height": 403
+        },
+        {
+          "url": "files/40f78edf061b0176860958d957a06db1d2dcc0a89e2981151a78642b75629a27.jpg",
+          "sha256": "40f78edf061b0176860958d957a06db1d2dcc0a89e2981151a78642b75629a27",
+          "bytes": 72898,
+          "width": 900,
+          "height": 175
+        },
+        {
+          "url": "files/f99029dfeaca3f2bb8777afacefd880b739b30980834e4ad34eca2113116fa47.jpg",
+          "sha256": "f99029dfeaca3f2bb8777afacefd880b739b30980834e4ad34eca2113116fa47",
+          "bytes": 42096,
+          "width": 552,
+          "height": 171
+        },
+        {
+          "url": "files/9ad924d5bf4b772de27b655d5a56edb1a1cda44df4356fdeed80ed9723f9f2ed.jpg",
+          "sha256": "9ad924d5bf4b772de27b655d5a56edb1a1cda44df4356fdeed80ed9723f9f2ed",
+          "bytes": 48225,
+          "width": 570,
+          "height": 202
+        },
+        {
+          "url": "files/0b18522edb111fc5694bbca5d7b8b839840bf51d3953a912987b1f99e8f2c53f.png",
+          "sha256": "0b18522edb111fc5694bbca5d7b8b839840bf51d3953a912987b1f99e8f2c53f",
+          "bytes": 201546,
+          "width": 1170,
+          "height": 330
+        },
+        {
+          "url": "files/36851b0b5013fef4aa6750030fd69b3e58d8dbda180f82e2f4422823ff2ddb4e.jpg",
+          "sha256": "36851b0b5013fef4aa6750030fd69b3e58d8dbda180f82e2f4422823ff2ddb4e",
+          "bytes": 119694,
+          "width": 816,
+          "height": 420
+        },
+        {
+          "url": "files/4ccdd2e4d73d711e87178c65a2191daccdef2565c54b24e496181857dbc8444e.jpg",
+          "sha256": "4ccdd2e4d73d711e87178c65a2191daccdef2565c54b24e496181857dbc8444e",
+          "bytes": 28742,
+          "width": 764,
+          "height": 120
+        },
+        {
+          "url": "files/44b7816c8ad93726260eeb9ca5e56e68c1dd4ccd4299bb063695d7bf272d0d57.jpg",
+          "sha256": "44b7816c8ad93726260eeb9ca5e56e68c1dd4ccd4299bb063695d7bf272d0d57",
+          "bytes": 61502,
+          "width": 948,
+          "height": 236
+        },
+        {
+          "url": "files/fb1e93b021a3ddd46f2420de4050be1cedd6b319d0f07f7a05335afc43a02a49.jpg",
+          "sha256": "fb1e93b021a3ddd46f2420de4050be1cedd6b319d0f07f7a05335afc43a02a49",
+          "bytes": 33841,
+          "width": 502,
+          "height": 142
+        },
+        {
+          "url": "files/2b5958dab154f90d2cec981f73dd7ac37f76434e2e7c0b7a9cb394044e36ace7.jpg",
+          "sha256": "2b5958dab154f90d2cec981f73dd7ac37f76434e2e7c0b7a9cb394044e36ace7",
+          "bytes": 166690,
+          "width": 628,
+          "height": 632
+        },
+        {
+          "url": "files/0714ba3b46cd06a1442bcad91f718e9791ff8adbce40ee548b7b11ccf335642d.jpg",
+          "sha256": "0714ba3b46cd06a1442bcad91f718e9791ff8adbce40ee548b7b11ccf335642d",
+          "bytes": 142874,
+          "width": 790,
+          "height": 553
+        },
+        {
+          "url": "files/e0084eb6f220135d72aa761d6c938da71477cead85c791700f991119199eaf9f.jpg",
+          "sha256": "e0084eb6f220135d72aa761d6c938da71477cead85c791700f991119199eaf9f",
+          "bytes": 125237,
+          "width": 538,
+          "height": 522
+        },
+        {
+          "url": "files/8e70a51d78fe4d1d4601e1b9941490b23ba5a5c5e7161cda1d354eee48456655.jpg",
+          "sha256": "8e70a51d78fe4d1d4601e1b9941490b23ba5a5c5e7161cda1d354eee48456655",
+          "bytes": 45002,
+          "width": 566,
+          "height": 201
+        },
+        {
+          "url": "files/cff7d8f1b188c6fa990106bd0de2c709ec793537cb7f6fdb4f5c1427913337ef.jpg",
+          "sha256": "cff7d8f1b188c6fa990106bd0de2c709ec793537cb7f6fdb4f5c1427913337ef",
+          "bytes": 56980,
+          "width": 778,
+          "height": 252
+        },
+        {
+          "url": "files/70571cb635dc432c647d3ac0f7af0c98cf7cf6bfcc5b066cf394c3249b327b65.png",
+          "sha256": "70571cb635dc432c647d3ac0f7af0c98cf7cf6bfcc5b066cf394c3249b327b65",
+          "bytes": 41828,
+          "width": 510,
+          "height": 111
+        },
+        {
+          "url": "files/8361aa025770ff832b028b4b26cc3e0ca66056dccbe8d7b94a84515a90888cd0.jpg",
+          "sha256": "8361aa025770ff832b028b4b26cc3e0ca66056dccbe8d7b94a84515a90888cd0",
+          "bytes": 92933,
+          "width": 1140,
+          "height": 337
+        },
+        {
+          "url": "files/be7b2545a6722d480e6d5769f78379e24f69c08658e9e1c1b2f49813e6f815d3.jpg",
+          "sha256": "be7b2545a6722d480e6d5769f78379e24f69c08658e9e1c1b2f49813e6f815d3",
+          "bytes": 222145,
+          "width": 790,
+          "height": 628
+        },
+        {
+          "url": "files/54754f571ab4e2ea5dcadbe562b39bf17995de1f543c803d287c898953bc7ea5.jpg",
+          "sha256": "54754f571ab4e2ea5dcadbe562b39bf17995de1f543c803d287c898953bc7ea5",
+          "bytes": 38150,
+          "width": 460,
+          "height": 198
+        },
+        {
+          "url": "files/a07ea133514489075b6f06f21b023c9d05acfd956c63b8e33945c04890018d78.jpg",
+          "sha256": "a07ea133514489075b6f06f21b023c9d05acfd956c63b8e33945c04890018d78",
+          "bytes": 32183,
+          "width": 270,
+          "height": 252
+        },
+        {
+          "url": "files/ce03b000c6cee18a6f8d70b65c48c087fd8a4b04fca68b0395d0f67f6f374791.jpg",
+          "sha256": "ce03b000c6cee18a6f8d70b65c48c087fd8a4b04fca68b0395d0f67f6f374791",
+          "bytes": 42430,
+          "width": 567,
+          "height": 455
+        },
+        {
+          "url": "files/797aa38d87d3f46aa103fe165ce545d66281f9c47a74d0e365f36e43957ec3a7.jpg",
+          "sha256": "797aa38d87d3f46aa103fe165ce545d66281f9c47a74d0e365f36e43957ec3a7",
+          "bytes": 134293,
+          "width": 690,
+          "height": 425
+        },
+        {
+          "url": "files/11167ee917f91f25e39cd6ac5c43d135bf9bb4e98ebc89b621c3aea72b826a49.png",
+          "sha256": "11167ee917f91f25e39cd6ac5c43d135bf9bb4e98ebc89b621c3aea72b826a49",
+          "bytes": 127433,
+          "width": 1812,
+          "height": 690
+        },
+        {
+          "url": "files/0c94541415f46a6e794c6f5e507c63d684f512257820ff89f458b966e0b21253.png",
+          "sha256": "0c94541415f46a6e794c6f5e507c63d684f512257820ff89f458b966e0b21253",
+          "bytes": 124097,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/e1746de5c078a7ec372f46a754539c5b6b4d59cb302da930aaabf8288072f737.png",
+          "sha256": "e1746de5c078a7ec372f46a754539c5b6b4d59cb302da930aaabf8288072f737",
+          "bytes": 573758,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/8c84d637e8f3684fe7853de1b87c857dbb6bfa54d57ceada6ee091e287087bf2.png",
+          "sha256": "8c84d637e8f3684fe7853de1b87c857dbb6bfa54d57ceada6ee091e287087bf2",
+          "bytes": 474312,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/e66581d35dc32990741dbf74223237dd0b0df25a7be6957836b9367ebbfdbd3b.png",
+          "sha256": "e66581d35dc32990741dbf74223237dd0b0df25a7be6957836b9367ebbfdbd3b",
+          "bytes": 146934,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/dc85da21ee4b8e198b04c1bdf49ba33e9ae8be9e3e999092045e258875449da4.png",
+          "sha256": "dc85da21ee4b8e198b04c1bdf49ba33e9ae8be9e3e999092045e258875449da4",
+          "bytes": 497615,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/c381b53e536d61924a7ae9b404d4a0f3c6c2f5a7160b52570b40de59980274b2.png",
+          "sha256": "c381b53e536d61924a7ae9b404d4a0f3c6c2f5a7160b52570b40de59980274b2",
+          "bytes": 664739,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/5fa312af19aeeb808ed146b7fad97d23c9656066b8271eed2014e91c41f8f653.png",
+          "sha256": "5fa312af19aeeb808ed146b7fad97d23c9656066b8271eed2014e91c41f8f653",
+          "bytes": 491471,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/2c4a44356be34ae2488e92121c5738d1a5cfb5e9ba0966b066e4fa530901a49f.png",
+          "sha256": "2c4a44356be34ae2488e92121c5738d1a5cfb5e9ba0966b066e4fa530901a49f",
+          "bytes": 103913,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/44d6bdc4679085e351b6feee5dcb3902582a68d66e9f5ea7e2dac67669839453.png",
+          "sha256": "44d6bdc4679085e351b6feee5dcb3902582a68d66e9f5ea7e2dac67669839453",
+          "bytes": 224555,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/86795cffca9ffca94f9523dcdd9fb2e3ce526a7b2c0183959fce506a5589cc02.png",
+          "sha256": "86795cffca9ffca94f9523dcdd9fb2e3ce526a7b2c0183959fce506a5589cc02",
+          "bytes": 617715,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/5abe77e74839a363394ab196ee4a69c1a7764e4c487828e70d8e393f7a5859ee.png",
+          "sha256": "5abe77e74839a363394ab196ee4a69c1a7764e4c487828e70d8e393f7a5859ee",
+          "bytes": 501303,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/fbe68e5e0d677bb8c9cb68adaa421c2391a9b9b6f467adbdea8a700b4bfc93ef.png",
+          "sha256": "fbe68e5e0d677bb8c9cb68adaa421c2391a9b9b6f467adbdea8a700b4bfc93ef",
+          "bytes": 124207,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/ae4faa0876107c43eb6703cf735a37bd7ca5b46b681976c5aa21d0dd2bcf0528.png",
+          "sha256": "ae4faa0876107c43eb6703cf735a37bd7ca5b46b681976c5aa21d0dd2bcf0528",
+          "bytes": 278294,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/0c3df2bf8ed04ff5a78942d163bd466212205ffacc9e17507a8c9028d7aab987.png",
+          "sha256": "0c3df2bf8ed04ff5a78942d163bd466212205ffacc9e17507a8c9028d7aab987",
+          "bytes": 66187,
+          "width": 1208,
+          "height": 1700
+        }
+      ],
+      "original_pages": 14,
+      "source_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "personal_originals": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        13
+      ],
+      "same_document_question_context_originals": [
+        1,
+        4,
+        8,
+        12,
+        14
+      ],
+      "preserved_original_answers": true,
+      "edition_stylesheet": "science-homework.css",
+      "transcription": {
+        "pdf": "previews/3406f6cb437f51b301b5.pdf",
+        "pages": 22,
+        "source": "files/640ed8c72d17fb74155e725dd11ade6ff3761a89de56af0917e81e4495ca160e.zip"
+      }
     }
   ],
   "packs": [
@@ -4327,6 +4647,52 @@
         "b5f1d1b7208f45b2ba643528e7a0240f9c90628c3a375bf6c8e1d783b836fa35.png": "b5f1d1b7208f45b2ba643528e7a0240f9c90628c3a375bf6c8e1d783b836fa35",
         "1e67bc0fe2a93eed44e5b732fbb4fd22e402b25eaf4a72a6d20e9c84d953c7de.png": "1e67bc0fe2a93eed44e5b732fbb4fd22e402b25eaf4a72a6d20e9c84d953c7de",
         "b5ca4d260022fc5b990916ba27d9238d4e8931fcc87c7bfc0d18260d7ade6bb7.html": "b5ca4d260022fc5b990916ba27d9238d4e8931fcc87c7bfc0d18260d7ade6bb7"
+      }
+    },
+    {
+      "name": "science-homework-13ff6aa4ace5ebcb.zip",
+      "sha": "13ff6aa4ace5ebcb110570fa34c9446374c077b6f0f3def2296fb0382ad6ac4e",
+      "members": {
+        "467c6459f0b0801f7ce36bf9ca802d84ba114fda4488bfadd71518c8ee6f4989.pdf": "467c6459f0b0801f7ce36bf9ca802d84ba114fda4488bfadd71518c8ee6f4989",
+        "640ed8c72d17fb74155e725dd11ade6ff3761a89de56af0917e81e4495ca160e.zip": "640ed8c72d17fb74155e725dd11ade6ff3761a89de56af0917e81e4495ca160e",
+        "f31a756c08231e70e7e4218074867d1b5feaff5bbe29f258144ca23e4c78cc95.html": "f31a756c08231e70e7e4218074867d1b5feaff5bbe29f258144ca23e4c78cc95",
+        "54791a9ecdff1c7ee1ca2ac01554aadf739d6d3cfa3dc71a80d12b7f718e78cd.jpg": "54791a9ecdff1c7ee1ca2ac01554aadf739d6d3cfa3dc71a80d12b7f718e78cd",
+        "30bd4fa81a342beb983aa73faef26d80e494fffd8e49f8f5502bcdbb61678b5e.jpg": "30bd4fa81a342beb983aa73faef26d80e494fffd8e49f8f5502bcdbb61678b5e",
+        "40f78edf061b0176860958d957a06db1d2dcc0a89e2981151a78642b75629a27.jpg": "40f78edf061b0176860958d957a06db1d2dcc0a89e2981151a78642b75629a27",
+        "f99029dfeaca3f2bb8777afacefd880b739b30980834e4ad34eca2113116fa47.jpg": "f99029dfeaca3f2bb8777afacefd880b739b30980834e4ad34eca2113116fa47",
+        "9ad924d5bf4b772de27b655d5a56edb1a1cda44df4356fdeed80ed9723f9f2ed.jpg": "9ad924d5bf4b772de27b655d5a56edb1a1cda44df4356fdeed80ed9723f9f2ed",
+        "0b18522edb111fc5694bbca5d7b8b839840bf51d3953a912987b1f99e8f2c53f.png": "0b18522edb111fc5694bbca5d7b8b839840bf51d3953a912987b1f99e8f2c53f",
+        "36851b0b5013fef4aa6750030fd69b3e58d8dbda180f82e2f4422823ff2ddb4e.jpg": "36851b0b5013fef4aa6750030fd69b3e58d8dbda180f82e2f4422823ff2ddb4e",
+        "4ccdd2e4d73d711e87178c65a2191daccdef2565c54b24e496181857dbc8444e.jpg": "4ccdd2e4d73d711e87178c65a2191daccdef2565c54b24e496181857dbc8444e",
+        "44b7816c8ad93726260eeb9ca5e56e68c1dd4ccd4299bb063695d7bf272d0d57.jpg": "44b7816c8ad93726260eeb9ca5e56e68c1dd4ccd4299bb063695d7bf272d0d57",
+        "fb1e93b021a3ddd46f2420de4050be1cedd6b319d0f07f7a05335afc43a02a49.jpg": "fb1e93b021a3ddd46f2420de4050be1cedd6b319d0f07f7a05335afc43a02a49",
+        "2b5958dab154f90d2cec981f73dd7ac37f76434e2e7c0b7a9cb394044e36ace7.jpg": "2b5958dab154f90d2cec981f73dd7ac37f76434e2e7c0b7a9cb394044e36ace7",
+        "0714ba3b46cd06a1442bcad91f718e9791ff8adbce40ee548b7b11ccf335642d.jpg": "0714ba3b46cd06a1442bcad91f718e9791ff8adbce40ee548b7b11ccf335642d",
+        "e0084eb6f220135d72aa761d6c938da71477cead85c791700f991119199eaf9f.jpg": "e0084eb6f220135d72aa761d6c938da71477cead85c791700f991119199eaf9f",
+        "8e70a51d78fe4d1d4601e1b9941490b23ba5a5c5e7161cda1d354eee48456655.jpg": "8e70a51d78fe4d1d4601e1b9941490b23ba5a5c5e7161cda1d354eee48456655",
+        "cff7d8f1b188c6fa990106bd0de2c709ec793537cb7f6fdb4f5c1427913337ef.jpg": "cff7d8f1b188c6fa990106bd0de2c709ec793537cb7f6fdb4f5c1427913337ef",
+        "70571cb635dc432c647d3ac0f7af0c98cf7cf6bfcc5b066cf394c3249b327b65.png": "70571cb635dc432c647d3ac0f7af0c98cf7cf6bfcc5b066cf394c3249b327b65",
+        "8361aa025770ff832b028b4b26cc3e0ca66056dccbe8d7b94a84515a90888cd0.jpg": "8361aa025770ff832b028b4b26cc3e0ca66056dccbe8d7b94a84515a90888cd0",
+        "be7b2545a6722d480e6d5769f78379e24f69c08658e9e1c1b2f49813e6f815d3.jpg": "be7b2545a6722d480e6d5769f78379e24f69c08658e9e1c1b2f49813e6f815d3",
+        "54754f571ab4e2ea5dcadbe562b39bf17995de1f543c803d287c898953bc7ea5.jpg": "54754f571ab4e2ea5dcadbe562b39bf17995de1f543c803d287c898953bc7ea5",
+        "a07ea133514489075b6f06f21b023c9d05acfd956c63b8e33945c04890018d78.jpg": "a07ea133514489075b6f06f21b023c9d05acfd956c63b8e33945c04890018d78",
+        "ce03b000c6cee18a6f8d70b65c48c087fd8a4b04fca68b0395d0f67f6f374791.jpg": "ce03b000c6cee18a6f8d70b65c48c087fd8a4b04fca68b0395d0f67f6f374791",
+        "797aa38d87d3f46aa103fe165ce545d66281f9c47a74d0e365f36e43957ec3a7.jpg": "797aa38d87d3f46aa103fe165ce545d66281f9c47a74d0e365f36e43957ec3a7",
+        "11167ee917f91f25e39cd6ac5c43d135bf9bb4e98ebc89b621c3aea72b826a49.png": "11167ee917f91f25e39cd6ac5c43d135bf9bb4e98ebc89b621c3aea72b826a49",
+        "0c94541415f46a6e794c6f5e507c63d684f512257820ff89f458b966e0b21253.png": "0c94541415f46a6e794c6f5e507c63d684f512257820ff89f458b966e0b21253",
+        "e1746de5c078a7ec372f46a754539c5b6b4d59cb302da930aaabf8288072f737.png": "e1746de5c078a7ec372f46a754539c5b6b4d59cb302da930aaabf8288072f737",
+        "8c84d637e8f3684fe7853de1b87c857dbb6bfa54d57ceada6ee091e287087bf2.png": "8c84d637e8f3684fe7853de1b87c857dbb6bfa54d57ceada6ee091e287087bf2",
+        "e66581d35dc32990741dbf74223237dd0b0df25a7be6957836b9367ebbfdbd3b.png": "e66581d35dc32990741dbf74223237dd0b0df25a7be6957836b9367ebbfdbd3b",
+        "dc85da21ee4b8e198b04c1bdf49ba33e9ae8be9e3e999092045e258875449da4.png": "dc85da21ee4b8e198b04c1bdf49ba33e9ae8be9e3e999092045e258875449da4",
+        "c381b53e536d61924a7ae9b404d4a0f3c6c2f5a7160b52570b40de59980274b2.png": "c381b53e536d61924a7ae9b404d4a0f3c6c2f5a7160b52570b40de59980274b2",
+        "5fa312af19aeeb808ed146b7fad97d23c9656066b8271eed2014e91c41f8f653.png": "5fa312af19aeeb808ed146b7fad97d23c9656066b8271eed2014e91c41f8f653",
+        "2c4a44356be34ae2488e92121c5738d1a5cfb5e9ba0966b066e4fa530901a49f.png": "2c4a44356be34ae2488e92121c5738d1a5cfb5e9ba0966b066e4fa530901a49f",
+        "44d6bdc4679085e351b6feee5dcb3902582a68d66e9f5ea7e2dac67669839453.png": "44d6bdc4679085e351b6feee5dcb3902582a68d66e9f5ea7e2dac67669839453",
+        "86795cffca9ffca94f9523dcdd9fb2e3ce526a7b2c0183959fce506a5589cc02.png": "86795cffca9ffca94f9523dcdd9fb2e3ce526a7b2c0183959fce506a5589cc02",
+        "5abe77e74839a363394ab196ee4a69c1a7764e4c487828e70d8e393f7a5859ee.png": "5abe77e74839a363394ab196ee4a69c1a7764e4c487828e70d8e393f7a5859ee",
+        "fbe68e5e0d677bb8c9cb68adaa421c2391a9b9b6f467adbdea8a700b4bfc93ef.png": "fbe68e5e0d677bb8c9cb68adaa421c2391a9b9b6f467adbdea8a700b4bfc93ef",
+        "ae4faa0876107c43eb6703cf735a37bd7ca5b46b681976c5aa21d0dd2bcf0528.png": "ae4faa0876107c43eb6703cf735a37bd7ca5b46b681976c5aa21d0dd2bcf0528",
+        "0c3df2bf8ed04ff5a78942d163bd466212205ffacc9e17507a8c9028d7aab987.png": "0c3df2bf8ed04ff5a78942d163bd466212205ffacc9e17507a8c9028d7aab987"
       }
     }
   ]

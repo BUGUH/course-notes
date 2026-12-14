@@ -1,5 +1,5 @@
 {
-  "catalog_content_sha256": "9bb8abeedaa27841eb664f7f5bb71a49b7a5107665772d2c868dcee3a18850b2",
+  "catalog_content_sha256": "08c963263ac83965c1dbecb6fb46d0a9c4bfffcce3ab083f6afa13746e7d3797",
   "documents": {
     "15f90fa8d44f35e3ba50": {
       "pdf_sha256": "f2232057e1af0aebc878880ea90199e2a5544f5dd7a873a09724ce22799bb2cb",
@@ -2031,6 +2031,19 @@
         "临界色图",
         "Hamilton图",
         "Ramsey数"
+      ],
+      "pages": []
+    },
+    "3406f6cb437f51b301b5": {
+      "pdf_sha256": "467c6459f0b0801f7ce36bf9ca802d84ba114fda4488bfadd71518c8ee6f4989",
+      "tags": [
+        "科学计算",
+        "数值稳定性",
+        "不动点迭代",
+        "Newton方法",
+        "LU分解",
+        "QR分解",
+        "矩阵范数"
       ],
       "pages": []
     }
