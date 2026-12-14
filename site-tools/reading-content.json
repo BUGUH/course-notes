@@ -9145,5 +9145,267 @@
         "height": 1700
       }
     ]
+  },
+  "cf4a227881c011ad6075": {
+    "source_sha256": "1ce21b9bf1a34b8060c5f0c283079cfba642389df5329fe91406ac6d74edb4d9",
+    "digest": "98fa1eff249c71b35c37d38aaa13c4938eb4aaa9b6b3016fd00f379b98afe7ff",
+    "headings": [
+      {
+        "id": "topic-parameters-and-convergence",
+        "name": "迭代参数与收敛性",
+        "level": 1
+      },
+      {
+        "id": "question-1",
+        "name": "原题 1",
+        "level": 2
+      },
+      {
+        "id": "question-1-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "question-2",
+        "name": "原题 2",
+        "level": 2
+      },
+      {
+        "id": "question-2-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "question-3",
+        "name": "原题 3",
+        "level": 2
+      },
+      {
+        "id": "question-3-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "topic-spectral-radius-and-sor",
+        "name": "谱半径与 SOR 实验",
+        "level": 1
+      },
+      {
+        "id": "question-4",
+        "name": "原题 4",
+        "level": 2
+      },
+      {
+        "id": "question-4-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "topic-conjugate-gradients",
+        "name": "共轭梯度与迭代记录",
+        "level": 1
+      },
+      {
+        "id": "question-5",
+        "name": "原题 5",
+        "level": 2
+      },
+      {
+        "id": "question-5-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "question-6",
+        "name": "原题 6",
+        "level": 2
+      },
+      {
+        "id": "question-6-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "question-7",
+        "name": "原题 7",
+        "level": 2
+      },
+      {
+        "id": "question-7-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "topic-orthogonal-transforms-and-qr",
+        "name": "正交变换与 QR 分解",
+        "level": 1
+      },
+      {
+        "id": "question-8",
+        "name": "原题 8",
+        "level": 2
+      },
+      {
+        "id": "question-8-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "question-9",
+        "name": "原题 9",
+        "level": 2
+      },
+      {
+        "id": "question-9-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "question-10",
+        "name": "原题 10",
+        "level": 2
+      },
+      {
+        "id": "question-10-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "question-11",
+        "name": "原题 11",
+        "level": 2
+      },
+      {
+        "id": "question-11-answer",
+        "name": "本人原答",
+        "level": 3
+      }
+    ],
+    "formula_blocks": 288,
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "images": [
+      {
+        "url": "files/bf10163983f505d43500c1a82551c98dcfec155c806cf3ce6828f557ffcc257c.png",
+        "sha256": "bf10163983f505d43500c1a82551c98dcfec155c806cf3ce6828f557ffcc257c",
+        "bytes": 101130,
+        "width": 1800,
+        "height": 319
+      },
+      {
+        "url": "files/7adac8a9a2c0fcebbafbd5f35f9bc7690f9b85fe4844f83a2b6d171ca30e4307.jpg",
+        "sha256": "7adac8a9a2c0fcebbafbd5f35f9bc7690f9b85fe4844f83a2b6d171ca30e4307",
+        "bytes": 136782,
+        "width": 844,
+        "height": 431
+      },
+      {
+        "url": "files/85b6e34b5342d17992e9ec4b3b9f1c0f865e1957ea24ca8a4520df0579ae9db7.jpg",
+        "sha256": "85b6e34b5342d17992e9ec4b3b9f1c0f865e1957ea24ca8a4520df0579ae9db7",
+        "bytes": 206420,
+        "width": 2048,
+        "height": 1536
+      },
+      {
+        "url": "files/f967adf945772988a911cb3c025216a0ffc20ff17814b8a74b50f4b2e1f9da4c.jpg",
+        "sha256": "f967adf945772988a911cb3c025216a0ffc20ff17814b8a74b50f4b2e1f9da4c",
+        "bytes": 70702,
+        "width": 790,
+        "height": 590
+      },
+      {
+        "url": "files/210c0d22f773c076cc5a58795114b7400b33fac177bcc28e248b9c80a5cf6907.png",
+        "sha256": "210c0d22f773c076cc5a58795114b7400b33fac177bcc28e248b9c80a5cf6907",
+        "bytes": 65027,
+        "width": 638,
+        "height": 165
+      },
+      {
+        "url": "files/800474aa6fd6a16aa8f4c27e06839652671bd4c72f03a786353868018931279e.png",
+        "sha256": "800474aa6fd6a16aa8f4c27e06839652671bd4c72f03a786353868018931279e",
+        "bytes": 204330,
+        "width": 570,
+        "height": 430
+      },
+      {
+        "url": "files/0499987f2018e749077fb2fc5aa67bbd25ec52e195018ef1ba2a210d78f02c27.jpg",
+        "sha256": "0499987f2018e749077fb2fc5aa67bbd25ec52e195018ef1ba2a210d78f02c27",
+        "bytes": 23451,
+        "width": 506,
+        "height": 144
+      },
+      {
+        "url": "files/91b604b8c6a7a74b41ac057d35c50ac6bee6647a145ddef8d94994227925193e.png",
+        "sha256": "91b604b8c6a7a74b41ac057d35c50ac6bee6647a145ddef8d94994227925193e",
+        "bytes": 135859,
+        "width": 1208,
+        "height": 1700
+      },
+      {
+        "url": "files/36e5020e6e71a69a3040f0deeb75e39c2586291bba9516de89042413f4c6f6e8.png",
+        "sha256": "36e5020e6e71a69a3040f0deeb75e39c2586291bba9516de89042413f4c6f6e8",
+        "bytes": 409322,
+        "width": 1208,
+        "height": 1700
+      },
+      {
+        "url": "files/eab754ea6378f0bb4e78c418e702b91b869e11ebaf9a17589887197e8c1fe40d.png",
+        "sha256": "eab754ea6378f0bb4e78c418e702b91b869e11ebaf9a17589887197e8c1fe40d",
+        "bytes": 346108,
+        "width": 1208,
+        "height": 1700
+      },
+      {
+        "url": "files/cdd4bafa878ecb3a66bd6ceff3f2f0dba724590fb5641557f5bf8c210f08ff84.png",
+        "sha256": "cdd4bafa878ecb3a66bd6ceff3f2f0dba724590fb5641557f5bf8c210f08ff84",
+        "bytes": 476689,
+        "width": 1208,
+        "height": 1700
+      },
+      {
+        "url": "files/40f5f0430e3059d606fdc0487c1409e6baac29cdd68e7a3cc1edd6373ce99a74.png",
+        "sha256": "40f5f0430e3059d606fdc0487c1409e6baac29cdd68e7a3cc1edd6373ce99a74",
+        "bytes": 782099,
+        "width": 1408,
+        "height": 3182
+      },
+      {
+        "url": "files/aa65d04c5a7168d6cf2078c6462f936a1dfd5faf705542f7647124090622e87b.png",
+        "sha256": "aa65d04c5a7168d6cf2078c6462f936a1dfd5faf705542f7647124090622e87b",
+        "bytes": 550309,
+        "width": 1208,
+        "height": 1700
+      },
+      {
+        "url": "files/d055659ae635c899f8e0497071cddce941a1817ad79b2316d12172d11c64eee8.png",
+        "sha256": "d055659ae635c899f8e0497071cddce941a1817ad79b2316d12172d11c64eee8",
+        "bytes": 206860,
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "url": "files/f8d651e7de786a02863f22e75649d48a2619505c1a5f8cd943d78dabf370dabc.png",
+        "sha256": "f8d651e7de786a02863f22e75649d48a2619505c1a5f8cd943d78dabf370dabc",
+        "bytes": 358172,
+        "width": 1208,
+        "height": 1700
+      },
+      {
+        "url": "files/09c5ca9d61212a2e38466997bdb4dc7df249fead049c7e65a1cdec52e7bc3c1f.png",
+        "sha256": "09c5ca9d61212a2e38466997bdb4dc7df249fead049c7e65a1cdec52e7bc3c1f",
+        "bytes": 101886,
+        "width": 1191,
+        "height": 1684
+      }
+    ]
   }
 }

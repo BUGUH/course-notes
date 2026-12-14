@@ -1,5 +1,5 @@
 {
-  "catalog_content_sha256": "08c963263ac83965c1dbecb6fb46d0a9c4bfffcce3ab083f6afa13746e7d3797",
+  "catalog_content_sha256": "b03a7e706bdafc50a23485683e0378700b15c1ad90365488cdbc5be287d704f1",
   "documents": {
     "15f90fa8d44f35e3ba50": {
       "pdf_sha256": "f2232057e1af0aebc878880ea90199e2a5544f5dd7a873a09724ce22799bb2cb",
@@ -2044,6 +2044,18 @@
         "LU分解",
         "QR分解",
         "矩阵范数"
+      ],
+      "pages": []
+    },
+    "cf4a227881c011ad6075": {
+      "pdf_sha256": "92169feb6350863d16e834eb94402986908e3964287b8749bcfcbd4388ec6882",
+      "tags": [
+        "科学计算",
+        "迭代法",
+        "谱半径",
+        "共轭梯度",
+        "Householder变换",
+        "QR分解"
       ],
       "pages": []
     }
