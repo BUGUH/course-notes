@@ -4525,6 +4525,124 @@
         "pages": 18,
         "source": "files/1ce21b9bf1a34b8060c5f0c283079cfba642389df5329fe91406ac6d74edb4d9.zip"
       }
+    },
+    {
+      "id": "554221879c0059ac4035",
+      "title": "HW4：原题与原答",
+      "course": "科学计算",
+      "term": "",
+      "type": "作业",
+      "format": "PDF",
+      "ext": ".pdf",
+      "bytes": 527698,
+      "pages": 9,
+      "sha256": "823d93e020e56b341f54d6ee435e391f188abc2f7e2f77a4113a01248cc09b9e",
+      "url": "previews/554221879c0059ac4035.pdf",
+      "reviewed": true,
+      "typeset_source_sha256": "8f1b4fb2539d8b636532f667646121258d4340b69f3d48bf00ced1a92b07cc3d",
+      "asset_name": "823d93e020e56b341f54d6ee435e391f188abc2f7e2f77a4113a01248cc09b9e.pdf",
+      "web_reading": "files/38c61d86e5317a750edc0fb430466bbea9c454e4d8605fabc8fdf8f2abdde7ad.html",
+      "web_images": [
+        {
+          "url": "files/90ff067d284a53a1c0624bc43de3a5e7152ef4e031a28dbb45bc60e6b7802ce7.jpg",
+          "sha256": "90ff067d284a53a1c0624bc43de3a5e7152ef4e031a28dbb45bc60e6b7802ce7",
+          "bytes": 123702,
+          "width": 1016,
+          "height": 706
+        },
+        {
+          "url": "files/97287b2138db76eb4c0c6d035d1a4c532ef2c376e8e9a45cda21b8af3a7fd703.jpg",
+          "sha256": "97287b2138db76eb4c0c6d035d1a4c532ef2c376e8e9a45cda21b8af3a7fd703",
+          "bytes": 62048,
+          "width": 672,
+          "height": 682
+        },
+        {
+          "url": "files/7656fd4cccb080b52cfb60f11d10bef2580ca380e7ccf4778f247082bb2ed76e.jpg",
+          "sha256": "7656fd4cccb080b52cfb60f11d10bef2580ca380e7ccf4778f247082bb2ed76e",
+          "bytes": 51172,
+          "width": 708,
+          "height": 321
+        },
+        {
+          "url": "files/2d6a14693662651245187ca54726871a70faa5bcaec8dc4550cfa56c731a9315.jpg",
+          "sha256": "2d6a14693662651245187ca54726871a70faa5bcaec8dc4550cfa56c731a9315",
+          "bytes": 122850,
+          "width": 1016,
+          "height": 706
+        },
+        {
+          "url": "files/a4352c607e53bfa61f8becdc2ff89643ea6735cac41dfd2660b7035f80efa012.png",
+          "sha256": "a4352c607e53bfa61f8becdc2ff89643ea6735cac41dfd2660b7035f80efa012",
+          "bytes": 403204,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/2d73a1fa31cbb1e9daf60bfb65a2c87df7865b0b94565fffe2a33a970f12647a.png",
+          "sha256": "2d73a1fa31cbb1e9daf60bfb65a2c87df7865b0b94565fffe2a33a970f12647a",
+          "bytes": 350683,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/764fe7696b2e8e64b3bde7e6c7e74905ea86de2706c3dab9698a64b8f22da324.png",
+          "sha256": "764fe7696b2e8e64b3bde7e6c7e74905ea86de2706c3dab9698a64b8f22da324",
+          "bytes": 387356,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/b22f86295e481f8507e7d3d33266bef6c139e2a523c20a509a44ff3add7ed554.png",
+          "sha256": "b22f86295e481f8507e7d3d33266bef6c139e2a523c20a509a44ff3add7ed554",
+          "bytes": 243413,
+          "width": 1208,
+          "height": 1700
+        },
+        {
+          "url": "files/2f86133739bfe83cb022af240ae85c6cc685091bb81448f81e66578fdc553a78.png",
+          "sha256": "2f86133739bfe83cb022af240ae85c6cc685091bb81448f81e66578fdc553a78",
+          "bytes": 147787,
+          "width": 1191,
+          "height": 1684
+        },
+        {
+          "url": "files/27494f9f766d65cbb7f9ff34ebb0b21adff7a885ca694f88238a79cf550db5d4.png",
+          "sha256": "27494f9f766d65cbb7f9ff34ebb0b21adff7a885ca694f88238a79cf550db5d4",
+          "bytes": 130621,
+          "width": 1208,
+          "height": 1700
+        }
+      ],
+      "original_pages": 7,
+      "source_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "personal_originals": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "same_document_question_context_originals": [
+        5,
+        6
+      ],
+      "excluded_blank_template_originals": [
+        7
+      ],
+      "preserved_original_answers": true,
+      "edition_stylesheet": "science-hw4.css",
+      "transcription": {
+        "pdf": "previews/554221879c0059ac4035.pdf",
+        "pages": 9,
+        "source": "files/8f1b4fb2539d8b636532f667646121258d4340b69f3d48bf00ced1a92b07cc3d.zip"
+      }
     }
   ],
   "packs": [
@@ -4881,6 +4999,25 @@
         "d055659ae635c899f8e0497071cddce941a1817ad79b2316d12172d11c64eee8.png": "d055659ae635c899f8e0497071cddce941a1817ad79b2316d12172d11c64eee8",
         "f8d651e7de786a02863f22e75649d48a2619505c1a5f8cd943d78dabf370dabc.png": "f8d651e7de786a02863f22e75649d48a2619505c1a5f8cd943d78dabf370dabc",
         "09c5ca9d61212a2e38466997bdb4dc7df249fead049c7e65a1cdec52e7bc3c1f.png": "09c5ca9d61212a2e38466997bdb4dc7df249fead049c7e65a1cdec52e7bc3c1f"
+      }
+    },
+    {
+      "name": "science-homework-9e6e33c38a93d4ce.zip",
+      "sha": "9e6e33c38a93d4cec83ba53aefb73a88793b0f7966277e02a0e0ce347b46f295",
+      "members": {
+        "823d93e020e56b341f54d6ee435e391f188abc2f7e2f77a4113a01248cc09b9e.pdf": "823d93e020e56b341f54d6ee435e391f188abc2f7e2f77a4113a01248cc09b9e",
+        "8f1b4fb2539d8b636532f667646121258d4340b69f3d48bf00ced1a92b07cc3d.zip": "8f1b4fb2539d8b636532f667646121258d4340b69f3d48bf00ced1a92b07cc3d",
+        "38c61d86e5317a750edc0fb430466bbea9c454e4d8605fabc8fdf8f2abdde7ad.html": "38c61d86e5317a750edc0fb430466bbea9c454e4d8605fabc8fdf8f2abdde7ad",
+        "90ff067d284a53a1c0624bc43de3a5e7152ef4e031a28dbb45bc60e6b7802ce7.jpg": "90ff067d284a53a1c0624bc43de3a5e7152ef4e031a28dbb45bc60e6b7802ce7",
+        "97287b2138db76eb4c0c6d035d1a4c532ef2c376e8e9a45cda21b8af3a7fd703.jpg": "97287b2138db76eb4c0c6d035d1a4c532ef2c376e8e9a45cda21b8af3a7fd703",
+        "7656fd4cccb080b52cfb60f11d10bef2580ca380e7ccf4778f247082bb2ed76e.jpg": "7656fd4cccb080b52cfb60f11d10bef2580ca380e7ccf4778f247082bb2ed76e",
+        "2d6a14693662651245187ca54726871a70faa5bcaec8dc4550cfa56c731a9315.jpg": "2d6a14693662651245187ca54726871a70faa5bcaec8dc4550cfa56c731a9315",
+        "a4352c607e53bfa61f8becdc2ff89643ea6735cac41dfd2660b7035f80efa012.png": "a4352c607e53bfa61f8becdc2ff89643ea6735cac41dfd2660b7035f80efa012",
+        "2d73a1fa31cbb1e9daf60bfb65a2c87df7865b0b94565fffe2a33a970f12647a.png": "2d73a1fa31cbb1e9daf60bfb65a2c87df7865b0b94565fffe2a33a970f12647a",
+        "764fe7696b2e8e64b3bde7e6c7e74905ea86de2706c3dab9698a64b8f22da324.png": "764fe7696b2e8e64b3bde7e6c7e74905ea86de2706c3dab9698a64b8f22da324",
+        "b22f86295e481f8507e7d3d33266bef6c139e2a523c20a509a44ff3add7ed554.png": "b22f86295e481f8507e7d3d33266bef6c139e2a523c20a509a44ff3add7ed554",
+        "2f86133739bfe83cb022af240ae85c6cc685091bb81448f81e66578fdc553a78.png": "2f86133739bfe83cb022af240ae85c6cc685091bb81448f81e66578fdc553a78",
+        "27494f9f766d65cbb7f9ff34ebb0b21adff7a885ca694f88238a79cf550db5d4.png": "27494f9f766d65cbb7f9ff34ebb0b21adff7a885ca694f88238a79cf550db5d4"
       }
     }
   ]

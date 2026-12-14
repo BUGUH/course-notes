@@ -9407,5 +9407,192 @@
         "height": 1684
       }
     ]
+  },
+  "554221879c0059ac4035": {
+    "source_sha256": "8f1b4fb2539d8b636532f667646121258d4340b69f3d48bf00ced1a92b07cc3d",
+    "digest": "38c61d86e5317a750edc0fb430466bbea9c454e4d8605fabc8fdf8f2abdde7ad",
+    "headings": [
+      {
+        "id": "topic-polynomial-interpolation",
+        "name": "插值多项式与等距节点",
+        "level": 1
+      },
+      {
+        "id": "question-1",
+        "name": "原题 1",
+        "level": 2
+      },
+      {
+        "id": "question-1-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "question-2",
+        "name": "原题 2",
+        "level": 2
+      },
+      {
+        "id": "question-2-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "question-3",
+        "name": "原题 3",
+        "level": 2
+      },
+      {
+        "id": "question-3-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "topic-uniform-approximation-and-error",
+        "name": "最佳一致逼近与插值误差",
+        "level": 1
+      },
+      {
+        "id": "question-4",
+        "name": "原题 4",
+        "level": 2
+      },
+      {
+        "id": "question-4-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "question-5",
+        "name": "原题 5",
+        "level": 2
+      },
+      {
+        "id": "question-5-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "topic-periodic-cubic-splines",
+        "name": "周期三次样条",
+        "level": 1
+      },
+      {
+        "id": "question-6",
+        "name": "原题 6",
+        "level": 2
+      },
+      {
+        "id": "question-6-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "question-7",
+        "name": "原题 7",
+        "level": 2
+      },
+      {
+        "id": "question-7-answer",
+        "name": "本人原答",
+        "level": 3
+      },
+      {
+        "id": "topic-chebyshev-interpolation",
+        "name": "切比雪夫节点插值",
+        "level": 1
+      },
+      {
+        "id": "question-8",
+        "name": "原题 8",
+        "level": 2
+      },
+      {
+        "id": "question-8-answer",
+        "name": "本人原答",
+        "level": 3
+      }
+    ],
+    "formula_blocks": 151,
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "images": [
+      {
+        "url": "files/90ff067d284a53a1c0624bc43de3a5e7152ef4e031a28dbb45bc60e6b7802ce7.jpg",
+        "sha256": "90ff067d284a53a1c0624bc43de3a5e7152ef4e031a28dbb45bc60e6b7802ce7",
+        "bytes": 123702,
+        "width": 1016,
+        "height": 706
+      },
+      {
+        "url": "files/97287b2138db76eb4c0c6d035d1a4c532ef2c376e8e9a45cda21b8af3a7fd703.jpg",
+        "sha256": "97287b2138db76eb4c0c6d035d1a4c532ef2c376e8e9a45cda21b8af3a7fd703",
+        "bytes": 62048,
+        "width": 672,
+        "height": 682
+      },
+      {
+        "url": "files/7656fd4cccb080b52cfb60f11d10bef2580ca380e7ccf4778f247082bb2ed76e.jpg",
+        "sha256": "7656fd4cccb080b52cfb60f11d10bef2580ca380e7ccf4778f247082bb2ed76e",
+        "bytes": 51172,
+        "width": 708,
+        "height": 321
+      },
+      {
+        "url": "files/2d6a14693662651245187ca54726871a70faa5bcaec8dc4550cfa56c731a9315.jpg",
+        "sha256": "2d6a14693662651245187ca54726871a70faa5bcaec8dc4550cfa56c731a9315",
+        "bytes": 122850,
+        "width": 1016,
+        "height": 706
+      },
+      {
+        "url": "files/a4352c607e53bfa61f8becdc2ff89643ea6735cac41dfd2660b7035f80efa012.png",
+        "sha256": "a4352c607e53bfa61f8becdc2ff89643ea6735cac41dfd2660b7035f80efa012",
+        "bytes": 403204,
+        "width": 1208,
+        "height": 1700
+      },
+      {
+        "url": "files/2d73a1fa31cbb1e9daf60bfb65a2c87df7865b0b94565fffe2a33a970f12647a.png",
+        "sha256": "2d73a1fa31cbb1e9daf60bfb65a2c87df7865b0b94565fffe2a33a970f12647a",
+        "bytes": 350683,
+        "width": 1208,
+        "height": 1700
+      },
+      {
+        "url": "files/764fe7696b2e8e64b3bde7e6c7e74905ea86de2706c3dab9698a64b8f22da324.png",
+        "sha256": "764fe7696b2e8e64b3bde7e6c7e74905ea86de2706c3dab9698a64b8f22da324",
+        "bytes": 387356,
+        "width": 1208,
+        "height": 1700
+      },
+      {
+        "url": "files/b22f86295e481f8507e7d3d33266bef6c139e2a523c20a509a44ff3add7ed554.png",
+        "sha256": "b22f86295e481f8507e7d3d33266bef6c139e2a523c20a509a44ff3add7ed554",
+        "bytes": 243413,
+        "width": 1208,
+        "height": 1700
+      },
+      {
+        "url": "files/2f86133739bfe83cb022af240ae85c6cc685091bb81448f81e66578fdc553a78.png",
+        "sha256": "2f86133739bfe83cb022af240ae85c6cc685091bb81448f81e66578fdc553a78",
+        "bytes": 147787,
+        "width": 1191,
+        "height": 1684
+      },
+      {
+        "url": "files/27494f9f766d65cbb7f9ff34ebb0b21adff7a885ca694f88238a79cf550db5d4.png",
+        "sha256": "27494f9f766d65cbb7f9ff34ebb0b21adff7a885ca694f88238a79cf550db5d4",
+        "bytes": 130621,
+        "width": 1208,
+        "height": 1700
+      }
+    ]
   }
 }

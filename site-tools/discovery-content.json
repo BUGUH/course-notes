@@ -1,5 +1,5 @@
 {
-  "catalog_content_sha256": "b03a7e706bdafc50a23485683e0378700b15c1ad90365488cdbc5be287d704f1",
+  "catalog_content_sha256": "c7e10d66ab1f656dd5e8c9b412a2c6d3b31fd13b5e79e50ef667b884acee0516",
   "documents": {
     "15f90fa8d44f35e3ba50": {
       "pdf_sha256": "f2232057e1af0aebc878880ea90199e2a5544f5dd7a873a09724ce22799bb2cb",
@@ -2056,6 +2056,17 @@
         "共轭梯度",
         "Householder变换",
         "QR分解"
+      ],
+      "pages": []
+    },
+    "554221879c0059ac4035": {
+      "pdf_sha256": "823d93e020e56b341f54d6ee435e391f188abc2f7e2f77a4113a01248cc09b9e",
+      "tags": [
+        "多项式插值",
+        "最佳一致逼近",
+        "误差估计",
+        "周期样条",
+        "切比雪夫节点"
       ],
       "pages": []
     }
