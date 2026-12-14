@@ -1,5 +1,5 @@
 {
-  "catalog_content_sha256": "c7e10d66ab1f656dd5e8c9b412a2c6d3b31fd13b5e79e50ef667b884acee0516",
+  "catalog_content_sha256": "867582c5482a75382027c11f7ef752f789e5ac5a51e7665141a904ed4a8dc6ab",
   "documents": {
     "15f90fa8d44f35e3ba50": {
       "pdf_sha256": "f2232057e1af0aebc878880ea90199e2a5544f5dd7a873a09724ce22799bb2cb",
@@ -2067,6 +2067,21 @@
         "误差估计",
         "周期样条",
         "切比雪夫节点"
+      ],
+      "pages": []
+    },
+    "a8d31b9144c47bb50763": {
+      "pdf_sha256": "82cc7b6944438ec640965e006a9880dd5f1a2b0feeb74d6dff3962fadbfd450e",
+      "tags": [
+        "交叉熵",
+        "反向传播",
+        "自适应优化",
+        "高维空间",
+        "神经网络",
+        "注意力机制",
+        "Transformer",
+        "频率原则",
+        "Dropout"
       ],
       "pages": []
     }

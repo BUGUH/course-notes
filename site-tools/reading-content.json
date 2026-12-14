@@ -9594,5 +9594,568 @@
         "height": 1700
       }
     ]
+  },
+  "a8d31b9144c47bb50763": {
+    "source_sha256": "beef53c3b18f465da5b61fcf8501d2a2b1cb62b352612143b6df544c70388c7f",
+    "digest": "9483f962ccdf956b0161dbb0f7fd3031411c109574f35894876a7388cc819a8c",
+    "headings": [
+      {
+        "id": "topic-loss",
+        "name": "交叉熵、似然与困惑度",
+        "level": 1
+      },
+      {
+        "id": "原页-1",
+        "name": "原页 1",
+        "level": 2
+      },
+      {
+        "id": "交叉熵与似然",
+        "name": "交叉熵与似然",
+        "level": 3
+      },
+      {
+        "id": "困惑度",
+        "name": "困惑度",
+        "level": 3
+      },
+      {
+        "id": "topic-optimization",
+        "name": "反向传播与自适应优化",
+        "level": 1
+      },
+      {
+        "id": "原页-2",
+        "name": "原页 2",
+        "level": 2
+      },
+      {
+        "id": "负梯度方向",
+        "name": "负梯度方向",
+        "level": 3
+      },
+      {
+        "id": "向后传播方法两层神经网络",
+        "name": "向后传播方法：两层神经网络",
+        "level": 3
+      },
+      {
+        "id": "原页-3",
+        "name": "原页 3",
+        "level": 2
+      },
+      {
+        "id": "带动量的梯度下降法",
+        "name": "带动量的梯度下降法",
+        "level": 3
+      },
+      {
+        "id": "自适应优化方法",
+        "name": "自适应优化方法",
+        "level": 3
+      },
+      {
+        "id": "topic-high-dimension",
+        "name": "高维空间与函数逼近",
+        "level": 1
+      },
+      {
+        "id": "原页-4",
+        "name": "原页 4",
+        "level": 2
+      },
+      {
+        "id": "距离与角度的集中效应",
+        "name": "距离与角度的集中效应",
+        "level": 3
+      },
+      {
+        "id": "原页-5",
+        "name": "原页 5",
+        "level": 2
+      },
+      {
+        "id": "高维空间与线性可分性",
+        "name": "高维空间与线性可分性",
+        "level": 3
+      },
+      {
+        "id": "维数灾难",
+        "name": "维数灾难",
+        "level": 3
+      },
+      {
+        "id": "蒙特卡洛方法",
+        "name": "蒙特卡洛方法",
+        "level": 3
+      },
+      {
+        "id": "原页-6",
+        "name": "原页 6",
+        "level": 2
+      },
+      {
+        "id": "圈选barron空间的逼近率",
+        "name": "圈选：Barron空间的逼近率",
+        "level": 3
+      },
+      {
+        "id": "topic-convolution",
+        "name": "卷积网络：参数计数原题",
+        "level": 1
+      },
+      {
+        "id": "原页-7",
+        "name": "原页 7",
+        "level": 2
+      },
+      {
+        "id": "原题数数有几个参数",
+        "name": "原题：数数有几个参数",
+        "level": 3
+      },
+      {
+        "id": "topic-residual",
+        "name": "残差网络与梯度传播",
+        "level": 1
+      },
+      {
+        "id": "原页-8",
+        "name": "原页 8",
+        "level": 2
+      },
+      {
+        "id": "深层网络退化现象",
+        "name": "深层网络退化现象",
+        "level": 3
+      },
+      {
+        "id": "原页-9",
+        "name": "原页 9",
+        "level": 2
+      },
+      {
+        "id": "原题残差网络的梯度反向传播",
+        "name": "原题：残差网络的梯度反向传播",
+        "level": 3
+      },
+      {
+        "id": "topic-lstm",
+        "name": "LSTM：门与记忆状态",
+        "level": 1
+      },
+      {
+        "id": "原页-10",
+        "name": "原页 10",
+        "level": 2
+      },
+      {
+        "id": "长短期记忆网络原圈选与旁注",
+        "name": "长短期记忆网络：原圈选与旁注",
+        "level": 3
+      },
+      {
+        "id": "topic-attention",
+        "name": "注意力与 Transformer",
+        "level": 1
+      },
+      {
+        "id": "原页-11",
+        "name": "原页 11",
+        "level": 2
+      },
+      {
+        "id": "输入输出与损失",
+        "name": "输入、输出与损失",
+        "level": 3
+      },
+      {
+        "id": "嵌入与位置编码",
+        "name": "嵌入与位置编码",
+        "level": 3
+      },
+      {
+        "id": "注意力机制",
+        "name": "注意力机制",
+        "level": 3
+      },
+      {
+        "id": "原页-12",
+        "name": "原页 12",
+        "level": 2
+      },
+      {
+        "id": "mask归一化与加权求和",
+        "name": "Mask、归一化与加权求和",
+        "level": 3
+      },
+      {
+        "id": "原注1位置编码的必要参考",
+        "name": "原注1：位置编码的必要参考",
+        "level": 3
+      },
+      {
+        "id": "原页-13",
+        "name": "原页 13",
+        "level": 2
+      },
+      {
+        "id": "原注2layernorm",
+        "name": "原注2：LayerNorm",
+        "level": 3
+      },
+      {
+        "id": "source-heading-35",
+        "name": "原注3：多头注意力机制",
+        "level": 3
+      },
+      {
+        "id": "原注4输出与逐词fnn",
+        "name": "原注4：输出与逐词FNN",
+        "level": 3
+      },
+      {
+        "id": "topic-frequency",
+        "name": "频率原则与高维频率",
+        "level": 1
+      },
+      {
+        "id": "原页-14",
+        "name": "原页 14",
+        "level": 2
+      },
+      {
+        "id": "频率原则",
+        "name": "频率原则",
+        "level": 3
+      },
+      {
+        "id": "高维频率",
+        "name": "高维频率",
+        "level": 3
+      },
+      {
+        "id": "topic-dynamics",
+        "name": "初始化、动力学与相图",
+        "level": 1
+      },
+      {
+        "id": "原页-15",
+        "name": "原页 15",
+        "level": 2
+      },
+      {
+        "id": "动力学与初始化",
+        "name": "动力学与初始化",
+        "level": 3
+      },
+      {
+        "id": "原损失与两列偏导",
+        "name": "原损失与两列偏导",
+        "level": 3
+      },
+      {
+        "id": "归一化相图与凝聚",
+        "name": "归一化、相图与凝聚",
+        "level": 3
+      },
+      {
+        "id": "dropout",
+        "name": "Dropout",
+        "level": 3
+      },
+      {
+        "id": "原页-16",
+        "name": "原页 16",
+        "level": 2
+      },
+      {
+        "id": "原页-17",
+        "name": "原页 17",
+        "level": 2
+      },
+      {
+        "id": "本人圈选gamma0",
+        "name": "本人圈选：γ′=0",
+        "level": 3
+      },
+      {
+        "id": "topic-condensation-dropout",
+        "name": "凝聚猜想与 Dropout",
+        "level": 1
+      },
+      {
+        "id": "原页-18",
+        "name": "原页 18",
+        "level": 2
+      },
+      {
+        "id": "dropout-1",
+        "name": "Dropout",
+        "level": 3
+      },
+      {
+        "id": "topic-embedding-rank",
+        "name": "临界点嵌入与模型秩",
+        "level": 1
+      },
+      {
+        "id": "原页-19",
+        "name": "原页 19",
+        "level": 2
+      },
+      {
+        "id": "embedding",
+        "name": "Embedding",
+        "level": 3
+      },
+      {
+        "id": "原页-20",
+        "name": "原页 20",
+        "level": 2
+      },
+      {
+        "id": "linear",
+        "name": "Linear",
+        "level": 3
+      },
+      {
+        "id": "non-linear",
+        "name": "Non-linear",
+        "level": 3
+      },
+      {
+        "id": "topic-representation",
+        "name": "信息表示：册末短记",
+        "level": 1
+      },
+      {
+        "id": "原页-21",
+        "name": "原页 21",
+        "level": 2
+      }
+    ],
+    "formula_blocks": 316,
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "images": [
+      {
+        "url": "files/8aeeb9ee6469d4e0640929edadcc0c38d36c3ff19e701fa82647b660bf3d6904.png",
+        "sha256": "8aeeb9ee6469d4e0640929edadcc0c38d36c3ff19e701fa82647b660bf3d6904",
+        "bytes": 74070,
+        "width": 814,
+        "height": 1163
+      },
+      {
+        "url": "files/b47c3544d8043fb373d9112e9b19104eb023b6bc07993002e2c7d7ef7c2eca73.png",
+        "sha256": "b47c3544d8043fb373d9112e9b19104eb023b6bc07993002e2c7d7ef7c2eca73",
+        "bytes": 53189,
+        "width": 1175,
+        "height": 677
+      },
+      {
+        "url": "files/047efcf4a8e8d54f2d5f278387750786fe74a64857ed2572c310af2010ad6ac5.png",
+        "sha256": "047efcf4a8e8d54f2d5f278387750786fe74a64857ed2572c310af2010ad6ac5",
+        "bytes": 114851,
+        "width": 1037,
+        "height": 1473
+      },
+      {
+        "url": "files/ea8804f74a3d88bc8b07059ee3a4efca1725cec28f0e1b1f3b0ee6381c88fa31.png",
+        "sha256": "ea8804f74a3d88bc8b07059ee3a4efca1725cec28f0e1b1f3b0ee6381c88fa31",
+        "bytes": 3641,
+        "width": 691,
+        "height": 510
+      },
+      {
+        "url": "files/18da87050e02dfa37d10833292a2d528bf934c2253ae3646ad1ab2be09a13c26.png",
+        "sha256": "18da87050e02dfa37d10833292a2d528bf934c2253ae3646ad1ab2be09a13c26",
+        "bytes": 135922,
+        "width": 1280,
+        "height": 838
+      },
+      {
+        "url": "files/f4e0c276d10789bd710a06f66a3973bec69b95631d284eac2f51e14be31efa13.png",
+        "sha256": "f4e0c276d10789bd710a06f66a3973bec69b95631d284eac2f51e14be31efa13",
+        "bytes": 21631,
+        "width": 374,
+        "height": 224
+      },
+      {
+        "url": "files/d989088920705e9304ad7cf15304a6dc4a9ff74219b4ca6defa6a345479cd39a.png",
+        "sha256": "d989088920705e9304ad7cf15304a6dc4a9ff74219b4ca6defa6a345479cd39a",
+        "bytes": 54210,
+        "width": 1165,
+        "height": 167
+      },
+      {
+        "url": "files/a15d517cb7445dd1583f77c3d8d61cdd231134ebf418050fcd50dd3017ae642c.png",
+        "sha256": "a15d517cb7445dd1583f77c3d8d61cdd231134ebf418050fcd50dd3017ae642c",
+        "bytes": 7845,
+        "width": 639,
+        "height": 256
+      },
+      {
+        "url": "files/4668330b014e06895d13fcbcdab0f303a87fc7d4479f46a79a87cc5e5ad7e8e2.png",
+        "sha256": "4668330b014e06895d13fcbcdab0f303a87fc7d4479f46a79a87cc5e5ad7e8e2",
+        "bytes": 713440,
+        "width": 1800,
+        "height": 1131
+      },
+      {
+        "url": "files/cb78b19e062bd74ffa685ec46884e786226ceabbf9d4f66eefea024eaa1391ec.jpg",
+        "sha256": "cb78b19e062bd74ffa685ec46884e786226ceabbf9d4f66eefea024eaa1391ec",
+        "bytes": 64729,
+        "width": 1600,
+        "height": 338
+      },
+      {
+        "url": "files/2bc40e3657219ea019fb837ff27184cfc76a11c66f44acfb5428aafb12ee31b9.png",
+        "sha256": "2bc40e3657219ea019fb837ff27184cfc76a11c66f44acfb5428aafb12ee31b9",
+        "bytes": 346785,
+        "width": 1204,
+        "height": 1696
+      },
+      {
+        "url": "files/7e1c07c85e2e02001c37be9d35a6053713da00664790071f55832a4d488a141c.png",
+        "sha256": "7e1c07c85e2e02001c37be9d35a6053713da00664790071f55832a4d488a141c",
+        "bytes": 107761,
+        "width": 1110,
+        "height": 568
+      },
+      {
+        "url": "files/7de47c8f3f4770cc93abfb965f2695a8b21258c4826d392204c6b0d6700663ea.png",
+        "sha256": "7de47c8f3f4770cc93abfb965f2695a8b21258c4826d392204c6b0d6700663ea",
+        "bytes": 612,
+        "width": 33,
+        "height": 35
+      },
+      {
+        "url": "files/e5561ed14c975c6109fb7c1b25eaa0d93f6764ecfcd1ef0290e1754c7a79e979.png",
+        "sha256": "e5561ed14c975c6109fb7c1b25eaa0d93f6764ecfcd1ef0290e1754c7a79e979",
+        "bytes": 166093,
+        "width": 1040,
+        "height": 335
+      },
+      {
+        "url": "files/cef2cf2357f803b50a4c68dd6e6d4012e0dc1fc7f1cb7285baab32325a637c34.png",
+        "sha256": "cef2cf2357f803b50a4c68dd6e6d4012e0dc1fc7f1cb7285baab32325a637c34",
+        "bytes": 601,
+        "width": 29,
+        "height": 34
+      },
+      {
+        "url": "files/16faacd1c1e9030735bc49780f51dce84709817a706443ff1883d90a9917091a.png",
+        "sha256": "16faacd1c1e9030735bc49780f51dce84709817a706443ff1883d90a9917091a",
+        "bytes": 698,
+        "width": 37,
+        "height": 35
+      },
+      {
+        "url": "files/eb5a8c24fe9868337b864f9dbf09a21a82c43fb8ee081e0a71a5acb230e0393a.png",
+        "sha256": "eb5a8c24fe9868337b864f9dbf09a21a82c43fb8ee081e0a71a5acb230e0393a",
+        "bytes": 123141,
+        "width": 1629,
+        "height": 385
+      },
+      {
+        "url": "files/a1a1ac4735a8bd68d49f7b6f2c09faa04063d4739674aefde52aaecda9e9912e.png",
+        "sha256": "a1a1ac4735a8bd68d49f7b6f2c09faa04063d4739674aefde52aaecda9e9912e",
+        "bytes": 121704,
+        "width": 1618,
+        "height": 370
+      },
+      {
+        "url": "files/7265df66ba7e9e7eaf816768e32ab0decd22b2f5574141483a7e45f6eef8d5fe.png",
+        "sha256": "7265df66ba7e9e7eaf816768e32ab0decd22b2f5574141483a7e45f6eef8d5fe",
+        "bytes": 47252,
+        "width": 1618,
+        "height": 189
+      },
+      {
+        "url": "files/059e89386e518206de3dbcc031044857df5bd7f0b7d0afbbdf81300863fad483.png",
+        "sha256": "059e89386e518206de3dbcc031044857df5bd7f0b7d0afbbdf81300863fad483",
+        "bytes": 258792,
+        "width": 1182,
+        "height": 1198
+      },
+      {
+        "url": "files/a487f02d8b4d78dbdeea403127da4d222a63c5c4d66046de83622b2cf5c9733a.png",
+        "sha256": "a487f02d8b4d78dbdeea403127da4d222a63c5c4d66046de83622b2cf5c9733a",
+        "bytes": 359147,
+        "width": 1180,
+        "height": 1608
+      },
+      {
+        "url": "files/50430f9f791de8373cb438ac7bd987c297bdb8a56524c8c156fbd1debf730122.png",
+        "sha256": "50430f9f791de8373cb438ac7bd987c297bdb8a56524c8c156fbd1debf730122",
+        "bytes": 579617,
+        "width": 1800,
+        "height": 1495
+      },
+      {
+        "url": "files/7cb3b38a8529fc1c7c87f568e19d0d03124bdffd97f675959b23468e651e2bfa.png",
+        "sha256": "7cb3b38a8529fc1c7c87f568e19d0d03124bdffd97f675959b23468e651e2bfa",
+        "bytes": 124446,
+        "width": 1365,
+        "height": 513
+      },
+      {
+        "url": "files/3b2889fbb004d804410f920df205826502c150cffc19d82d9aed9783baa45a1b.png",
+        "sha256": "3b2889fbb004d804410f920df205826502c150cffc19d82d9aed9783baa45a1b",
+        "bytes": 168540,
+        "width": 1800,
+        "height": 248
+      },
+      {
+        "url": "files/0498cd8515209980fa1b7545b260130b47ce22666ebb42545111fc685edf061e.png",
+        "sha256": "0498cd8515209980fa1b7545b260130b47ce22666ebb42545111fc685edf061e",
+        "bytes": 605587,
+        "width": 1800,
+        "height": 1210
+      },
+      {
+        "url": "files/3094eb8064ebbe151f67d3d488804fc2c4c87c4ee09aeb54ec1eb1a3f749ff22.png",
+        "sha256": "3094eb8064ebbe151f67d3d488804fc2c4c87c4ee09aeb54ec1eb1a3f749ff22",
+        "bytes": 39878,
+        "width": 985,
+        "height": 202
+      },
+      {
+        "url": "files/f33cd9c8b1387fa263ff12f048de2eb69ebfa1c2dac329c14df5ad680fc8d2ae.png",
+        "sha256": "f33cd9c8b1387fa263ff12f048de2eb69ebfa1c2dac329c14df5ad680fc8d2ae",
+        "bytes": 111730,
+        "width": 1027,
+        "height": 478
+      },
+      {
+        "url": "files/4ef8a3e40f02d6c2c614ac94c7216aebdae7febf24c251e370a5146db432bf04.png",
+        "sha256": "4ef8a3e40f02d6c2c614ac94c7216aebdae7febf24c251e370a5146db432bf04",
+        "bytes": 56155,
+        "width": 1034,
+        "height": 224
+      }
+    ]
   }
 }
