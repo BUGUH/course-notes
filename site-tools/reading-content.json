@@ -10157,5 +10157,662 @@
         "height": 224
       }
     ]
+  },
+  "b1e59708a46bcf6bcc0e": {
+    "source_sha256": "56c67a7b250295bef4ffc35a54b39a2db9219ba6b53fd7e04cd4c67a9673d89b",
+    "digest": "84c6be34f4a20ccad8cf87da89ddb1bf63363350ecc2e689046e6d6dbf59b286",
+    "images": [
+      {
+        "url": "files/89d42f61bba6ac6ddc769009943b028cab56095b5c1102dba7889a7b17a935a2.webp",
+        "sha256": "89d42f61bba6ac6ddc769009943b028cab56095b5c1102dba7889a7b17a935a2",
+        "bytes": 220076,
+        "width": 1176,
+        "height": 1668
+      },
+      {
+        "url": "files/5a96e67a269050ddd17b7dd3f8302655bb69b3ff515b3fd1d92989eb7e42ba6d.webp",
+        "sha256": "5a96e67a269050ddd17b7dd3f8302655bb69b3ff515b3fd1d92989eb7e42ba6d",
+        "bytes": 132558,
+        "width": 1100,
+        "height": 1034
+      },
+      {
+        "url": "files/710e565f8fc38ba5dc1291922fa6e4c1f7d3af6e359c0ddceeb399cc22aadbbf.webp",
+        "sha256": "710e565f8fc38ba5dc1291922fa6e4c1f7d3af6e359c0ddceeb399cc22aadbbf",
+        "bytes": 75408,
+        "width": 1030,
+        "height": 840
+      },
+      {
+        "url": "files/216781e67a41ed0a8c2483480f942df4d3220708f54686a778bde498e1392395.webp",
+        "sha256": "216781e67a41ed0a8c2483480f942df4d3220708f54686a778bde498e1392395",
+        "bytes": 155354,
+        "width": 1156,
+        "height": 1624
+      },
+      {
+        "url": "files/71de99d7db213279832cd1c729139eb3c543811712c81d9ab8acf8ded277dafb.webp",
+        "sha256": "71de99d7db213279832cd1c729139eb3c543811712c81d9ab8acf8ded277dafb",
+        "bytes": 257930,
+        "width": 1198,
+        "height": 1604
+      },
+      {
+        "url": "files/7503d6630ddf44bcf445c672043e576634a826d525c199ee4a98e52e5286bbb2.webp",
+        "sha256": "7503d6630ddf44bcf445c672043e576634a826d525c199ee4a98e52e5286bbb2",
+        "bytes": 111774,
+        "width": 1182,
+        "height": 936
+      },
+      {
+        "url": "files/a72c1fd755b17f7e7b12a7cc576335f6e307e1945336520953f042d4bd0327a7.webp",
+        "sha256": "a72c1fd755b17f7e7b12a7cc576335f6e307e1945336520953f042d4bd0327a7",
+        "bytes": 201580,
+        "width": 1210,
+        "height": 1430
+      },
+      {
+        "url": "files/b627d940621935a15421f723e26ab722af37bd7447702d07f3e313c867c6dfe5.webp",
+        "sha256": "b627d940621935a15421f723e26ab722af37bd7447702d07f3e313c867c6dfe5",
+        "bytes": 103220,
+        "width": 1044,
+        "height": 936
+      },
+      {
+        "url": "files/96392e07df3da511663f9f581dbe17929672579ac42699971a9374680bea6eec.webp",
+        "sha256": "96392e07df3da511663f9f581dbe17929672579ac42699971a9374680bea6eec",
+        "bytes": 238862,
+        "width": 1178,
+        "height": 1476
+      },
+      {
+        "url": "files/6bc345c76ff91a0a76d467d88c7dbf345cf4d1409b0f7b549bf56f43f6b2e0ce.webp",
+        "sha256": "6bc345c76ff91a0a76d467d88c7dbf345cf4d1409b0f7b549bf56f43f6b2e0ce",
+        "bytes": 136438,
+        "width": 1182,
+        "height": 870
+      },
+      {
+        "url": "files/18371b5ec2802bfc90d2a26fedd5c906bab9d4b5127b6a5db9c3351a68589ad6.webp",
+        "sha256": "18371b5ec2802bfc90d2a26fedd5c906bab9d4b5127b6a5db9c3351a68589ad6",
+        "bytes": 279838,
+        "width": 1196,
+        "height": 1174
+      },
+      {
+        "url": "files/fc6620b7da334e70fae5d923ad02be5ef1e091387c88e359afab863f734f366e.webp",
+        "sha256": "fc6620b7da334e70fae5d923ad02be5ef1e091387c88e359afab863f734f366e",
+        "bytes": 261254,
+        "width": 1204,
+        "height": 1696
+      },
+      {
+        "url": "files/e1b3432819805da6c4df1e6e5d88814ef4a5084139d5d0ce6657a8c1d43bf225.webp",
+        "sha256": "e1b3432819805da6c4df1e6e5d88814ef4a5084139d5d0ce6657a8c1d43bf225",
+        "bytes": 36788,
+        "width": 421,
+        "height": 435
+      },
+      {
+        "url": "files/66e54a67674736fbc6f76086b7bbbcc5cadb2d4aeb68951d49219525ff692fb9.webp",
+        "sha256": "66e54a67674736fbc6f76086b7bbbcc5cadb2d4aeb68951d49219525ff692fb9",
+        "bytes": 149330,
+        "width": 1152,
+        "height": 900
+      },
+      {
+        "url": "files/10ca9e8addfff92456af239be3275c626a46f0c0dd79579837022a1e648ca630.svg",
+        "sha256": "10ca9e8addfff92456af239be3275c626a46f0c0dd79579837022a1e648ca630",
+        "bytes": 3213
+      },
+      {
+        "url": "files/66b6bf5528dc0e7d9fd985ab9872527ff656a5bd4daea1b821303d4ebf3d48c2.svg",
+        "sha256": "66b6bf5528dc0e7d9fd985ab9872527ff656a5bd4daea1b821303d4ebf3d48c2",
+        "bytes": 2789
+      }
+    ],
+    "headings": [
+      {
+        "id": "topic-exercise-notes",
+        "name": "综合习题选记",
+        "level": 1
+      },
+      {
+        "id": "完整原题",
+        "name": "2.1.1（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有黑色作答及图",
+        "name": "原有黑色作答及图",
+        "level": 4
+      },
+      {
+        "id": "完整原题-1",
+        "name": "2.1.2（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有记录",
+        "name": "原有记录",
+        "level": 4
+      },
+      {
+        "id": "完整原题-2",
+        "name": "2.3.4（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有绿色作答",
+        "name": "原有绿色作答",
+        "level": 4
+      },
+      {
+        "id": "完整原题-3",
+        "name": "5.1.4（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有绿色记录",
+        "name": "原有绿色记录",
+        "level": 4
+      },
+      {
+        "id": "完整原题-4",
+        "name": "1.8.5（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有绿色图与记录",
+        "name": "原有绿色图与记录",
+        "level": 4
+      },
+      {
+        "id": "topic-basic-trees",
+        "name": "圈、度与树",
+        "level": 1
+      },
+      {
+        "id": "d1.-基础",
+        "name": "D1. 基础",
+        "level": 2
+      },
+      {
+        "id": "圈",
+        "name": "圈",
+        "level": 3
+      },
+      {
+        "id": "度",
+        "name": "度",
+        "level": 3
+      },
+      {
+        "id": "完整原题原页边栏有题号部分作答",
+        "name": "2.1.3（完整原题，原页边栏有题号/部分作答）",
+        "level": 3
+      },
+      {
+        "id": "原边栏亮蓝色作答",
+        "name": "原边栏亮蓝色作答",
+        "level": 4
+      },
+      {
+        "id": "完整原题-5",
+        "name": "1.4.7（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原标1.4.7的强连通提示",
+        "name": "原标1.4.7的强连通提示",
+        "level": 4
+      },
+      {
+        "id": "笔记p1012",
+        "name": "笔记P10–12",
+        "level": 3
+      },
+      {
+        "id": "d1.-树",
+        "name": "D1. 树",
+        "level": 2
+      },
+      {
+        "id": "完整原题-6",
+        "name": "2.3.6（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原标b的亮蓝色记录及深蓝旁注",
+        "name": "原标(b)的亮蓝色记录及深蓝旁注",
+        "level": 4
+      },
+      {
+        "id": "topic-matching-cover",
+        "name": "匹配与覆盖",
+        "level": 1
+      },
+      {
+        "id": "d2-匹配",
+        "name": "D2 匹配",
+        "level": 2
+      },
+      {
+        "id": "könig定理与覆盖",
+        "name": "König定理与覆盖",
+        "level": 3
+      },
+      {
+        "id": "tutte定理与1因子",
+        "name": "Tutte定理与1因子",
+        "level": 3
+      },
+      {
+        "id": "topic-connectivity",
+        "name": "连通度",
+        "level": 1
+      },
+      {
+        "id": "d2连通度",
+        "name": "D2：连通度",
+        "level": 2
+      },
+      {
+        "id": "p3437p382连通图的刻画",
+        "name": "P34–37，P38：2连通图的刻画",
+        "level": 3
+      },
+      {
+        "id": "k连通扩张引理原记录",
+        "name": "k连通扩张引理（原记录）",
+        "level": 3
+      },
+      {
+        "id": "完整原题-7",
+        "name": "4.3.3（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有黑色作答",
+        "name": "原有黑色作答",
+        "level": 4
+      },
+      {
+        "id": "完整原题-8",
+        "name": "4.3.5（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有黑色亮蓝作答",
+        "name": "原有黑色/亮蓝作答",
+        "level": 4
+      },
+      {
+        "id": "完整原题-9",
+        "name": "4.3.9（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有黑色起式深蓝短证及图",
+        "name": "原有黑色起式、深蓝短证及图",
+        "level": 4
+      },
+      {
+        "id": "topic-coloring-planar",
+        "name": "染色与平面图",
+        "level": 1
+      },
+      {
+        "id": "d3染色",
+        "name": "D3：染色",
+        "level": 2
+      },
+      {
+        "id": "完整原题-10",
+        "name": "6.1.3（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有黑色亮蓝作答-1",
+        "name": "原有黑色/亮蓝作答",
+        "level": 4
+      },
+      {
+        "id": "topic-hamilton",
+        "name": "Hamilton图",
+        "level": 1
+      },
+      {
+        "id": "d3hamilton图",
+        "name": "D3：Hamilton图",
+        "level": 2
+      },
+      {
+        "id": "完整原题-11",
+        "name": "1.8.4（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有亮蓝深蓝作答",
+        "name": "原有亮蓝/深蓝作答",
+        "level": 4
+      },
+      {
+        "id": "完整原题-12",
+        "name": "1.8.5（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有黑色提示深蓝集合计数及原圈图",
+        "name": "原有黑色提示、深蓝集合计数及原圈图",
+        "level": 4
+      },
+      {
+        "id": "完整原题-13",
+        "name": "1.8.6（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有黑色三条提示",
+        "name": "原有黑色三条提示",
+        "level": 4
+      },
+      {
+        "id": "ce连通度与独立数原记录",
+        "name": "C–E：连通度与独立数（原记录）",
+        "level": 3
+      },
+      {
+        "id": "完整原题-14",
+        "name": "1.8.7（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有黑色起式与紫色提示",
+        "name": "原有黑色起式与紫色提示",
+        "level": 4
+      },
+      {
+        "id": "topic-ramsey-basic",
+        "name": "Ramsey递推与基本例子",
+        "level": 1
+      },
+      {
+        "id": "d3ramsey",
+        "name": "D3：Ramsey",
+        "level": 2
+      },
+      {
+        "id": "原递推与基石",
+        "name": "原递推与基石",
+        "level": 3
+      },
+      {
+        "id": "test原给出的全部记录",
+        "name": "test（原给出的全部记录）",
+        "level": 3
+      },
+      {
+        "id": "原有亮蓝深蓝部分证明",
+        "name": "原有亮蓝/深蓝部分证明",
+        "level": 4
+      },
+      {
+        "id": "p5263",
+        "name": "P52–63",
+        "level": 3
+      },
+      {
+        "id": "topic-paths-trees-review",
+        "name": "连通性、距离与树的习题",
+        "level": 1
+      },
+      {
+        "id": "过一遍作业",
+        "name": "过一遍作业",
+        "level": 2
+      },
+      {
+        "id": "完整原题-15",
+        "name": "1.4.7（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有黑色题记亮蓝作答与紫色旁注",
+        "name": "原有黑色题记、亮蓝作答与紫色旁注",
+        "level": 4
+      },
+      {
+        "id": "完整原题-16",
+        "name": "1.5.17（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原标c的偶数情形作答",
+        "name": "原标(c)的偶数情形作答",
+        "level": 4
+      },
+      {
+        "id": "完整原题-17",
+        "name": "2.1.1（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原标bc的亮蓝作答",
+        "name": "原标(b)/(c)的亮蓝作答",
+        "level": 4
+      },
+      {
+        "id": "完整原题原页边栏有题号部分作答-1",
+        "name": "2.1.3（完整原题，原页边栏有题号/部分作答）",
+        "level": 3
+      },
+      {
+        "id": "原有蓝色计数与紫色旁注",
+        "name": "原有蓝色计数与紫色旁注",
+        "level": 4
+      },
+      {
+        "id": "topic-matrix-tree",
+        "name": "矩阵树定理与生成树计数",
+        "level": 1
+      },
+      {
+        "id": "完整原题-18",
+        "name": "2.3.4（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有黑色式深蓝证明与紫色标记",
+        "name": "原有黑色式、深蓝证明与紫色标记",
+        "level": 4
+      },
+      {
+        "id": "完整原题-19",
+        "name": "2.3.6（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原标bc的黑深蓝紫色作答",
+        "name": "原标(b)/(c)的黑/深蓝/紫色作答",
+        "level": 4
+      },
+      {
+        "id": "topic-matching-exercises",
+        "name": "匹配、覆盖与积和式习题",
+        "level": 1
+      },
+      {
+        "id": "完整原题-20",
+        "name": "5.1.4（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有黑色式深蓝对应与紫色旁注",
+        "name": "原有黑色式、深蓝对应与紫色旁注",
+        "level": 4
+      },
+      {
+        "id": "完整原题-21",
+        "name": "5.1.6（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有黑色命题与深蓝紫色归纳记录",
+        "name": "原有黑色命题与深蓝/紫色归纳记录",
+        "level": 4
+      },
+      {
+        "id": "完整原题-22",
+        "name": "5.1.9（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有深蓝上界与紫色构造",
+        "name": "原有深蓝上界与紫色构造",
+        "level": 4
+      },
+      {
+        "id": "完整原题-23",
+        "name": "5.1.10（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原标b的原矩阵草图及深蓝计数",
+        "name": "原标(b)的原矩阵草图及深蓝计数",
+        "level": 4
+      },
+      {
+        "id": "topic-connectivity-hamilton-exercises",
+        "name": "连通度与Hamilton图习题",
+        "level": 1
+      },
+      {
+        "id": "完整原题-24",
+        "name": "4.3.3（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有黑色起式深蓝反设与紫色估计",
+        "name": "原有黑色起式、深蓝反设与紫色估计",
+        "level": 4
+      },
+      {
+        "id": "完整原题-25",
+        "name": "4.3.4（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有黑深蓝记录与小图",
+        "name": "原有黑/深蓝记录与小图",
+        "level": 4
+      },
+      {
+        "id": "完整原题-26",
+        "name": "4.3.5（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有黑色式与深蓝作答图",
+        "name": "原有黑色式与深蓝作答/图",
+        "level": 4
+      },
+      {
+        "id": "完整原题-27",
+        "name": "4.3.9（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有黑色题记与紫色圈图证明",
+        "name": "原有黑色题记与紫色圈图/证明",
+        "level": 4
+      },
+      {
+        "id": "完整原题-28",
+        "name": "1.8.4（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有紫色再证",
+        "name": "原有紫色再证",
+        "level": 4
+      },
+      {
+        "id": "完整原题-29",
+        "name": "1.8.7（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有紫色证明",
+        "name": "原有紫色证明",
+        "level": 4
+      },
+      {
+        "id": "topic-ramsey-critical-coloring",
+        "name": "Ramsey数与临界着色",
+        "level": 1
+      },
+      {
+        "id": "ramsey原再次记录r349",
+        "name": "Ramsey：原再次记录R(3,4)=9",
+        "level": 2
+      },
+      {
+        "id": "完整原题-30",
+        "name": "6.1.1（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原标b的深蓝记录",
+        "name": "原标(b)的深蓝记录",
+        "level": 4
+      },
+      {
+        "id": "完整原题-31",
+        "name": "6.1.2（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原标d的黑色题记与深蓝证明",
+        "name": "原标(d)的黑色题记与深蓝证明",
+        "level": 4
+      },
+      {
+        "id": "完整原题-32",
+        "name": "6.1.3（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原标a的黑色短记",
+        "name": "原标(a)的黑色短记",
+        "level": 4
+      },
+      {
+        "id": "完整原题-33",
+        "name": "6.3.4（完整原题）",
+        "level": 3
+      },
+      {
+        "id": "原有黑色题记深蓝左向证明及图",
+        "name": "原有黑色题记、深蓝左向证明及图",
+        "level": 4
+      }
+    ],
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "formula_blocks": 1057
   }
 }

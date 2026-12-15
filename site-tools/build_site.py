@@ -26,6 +26,9 @@ def sha(path):
             h.update(chunk)
     return h.hexdigest()
 
+# Exact original2 native glyphs from graph review; no general SVG input.
+NATIVE_GLYPH_ASSETS = frozenset(('10ca9e8addfff92456af239be3275c626a46f0c0dd79579837022a1e648ca630.svg', '66b6bf5528dc0e7d9fd985ab9872527ff656a5bd4daea1b821303d4ebf3d48c2.svg'))
+
 def restore(pack):
     url = BASE + CAT["tag"] + "/" + pack["name"]
     with tempfile.TemporaryDirectory() as folder:
@@ -48,7 +51,7 @@ def restore(pack):
         with zipfile.ZipFile(archive) as z:
             if set(z.namelist())!=set(pack["members"]): raise ValueError("Unexpected bundle contents")
             for name, expected in pack["members"].items():
-                if not re.fullmatch(r"[0-9a-f]{64}\.(pdf|zip|tex|goodnotes|html|png|jpg|webp)",name): raise ValueError("Invalid asset name")
+                if not re.fullmatch(r"[0-9a-f]{64}\.(pdf|zip|tex|goodnotes|html|png|jpg|webp)",name) and name not in NATIVE_GLYPH_ASSETS: raise ValueError("Invalid asset name")
                 dst=DOCS/"files"/name
                 with z.open(name) as src,dst.open("wb") as out: shutil.copyfileobj(src,out)
                 if sha(dst)!=expected: raise ValueError("Asset digest mismatch")
