@@ -26,8 +26,8 @@ def sha(path):
             h.update(chunk)
     return h.hexdigest()
 
-# Exact original2 native glyphs from graph review; no general SVG input.
-NATIVE_GLYPH_ASSETS = frozenset(('10ca9e8addfff92456af239be3275c626a46f0c0dd79579837022a1e648ca630.svg', '66b6bf5528dc0e7d9fd985ab9872527ff656a5bd4daea1b821303d4ebf3d48c2.svg'))
+# Exact source-bound native glyphs from reviewed graph and geometry notes; no general SVG input.
+NATIVE_GLYPH_ASSETS = frozenset(('10ca9e8addfff92456af239be3275c626a46f0c0dd79579837022a1e648ca630.svg', '31ed76d8a7ac75eb175c85f0c6919c685efc6741800d2577c9bae35797c69f1a.svg', '66b6bf5528dc0e7d9fd985ab9872527ff656a5bd4daea1b821303d4ebf3d48c2.svg', '7f825e81456e80d762a5313022521e8f545100fe63707444811305b462acfccc.svg'))
 
 def restore(pack):
     url = BASE + CAT["tag"] + "/" + pack["name"]

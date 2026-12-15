@@ -48,7 +48,9 @@ function openOriginalImage(source,trigger,label) {
   const area=document.createElement('div');area.className='source-figure-zoom-area';
   const image=document.createElement('canvas');image.width=source.naturalWidth||source.width;image.height=source.naturalHeight||source.height;
   image.setAttribute('role','img');image.setAttribute('aria-label',label);
-  image.getContext('2d',{alpha:false}).drawImage(source,0,0);area.append(image);dialog.append(header,area);
+  const imageContext=image.getContext('2d',{alpha:false});
+  imageContext.fillStyle='#fff';imageContext.fillRect(0,0,image.width,image.height);
+  imageContext.drawImage(source,0,0);area.append(image);dialog.append(header,area);
   const previousOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
   dialog.addEventListener('close',()=>{document.body.style.overflow=previousOverflow;dialog.remove();trigger.focus({preventScroll:true});},{once:true});
   document.body.append(dialog);dialog.showModal();close.focus();

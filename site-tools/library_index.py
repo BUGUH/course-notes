@@ -52,7 +52,7 @@ from html.parser import HTMLParser
 class BodySections(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.sections=[];self.parts=[];self.anchor='main';self.label='正文';self.heading=None;self.page=None;self.ignored_depth=0;self.clean_excerpt=False;self.display_parts=[];self.annotation_depth=0
+        self.sections=[];self.parts=[];self.anchor='main';self.label='正文';self.heading=None;self.page=None;self.ignored_depth=0;self.clean_excerpt=False;self.display_parts=[];self.annotation_depth=0;self.heading_caption_only=False
     def flush(self):
         text=re.sub(r'\s+',' ',' '.join(self.parts)).strip()
         if text:
@@ -75,14 +75,14 @@ class BodySections(HTMLParser):
         if attrs.get('data-search-clean')=='true':self.clean_excerpt=True
         if self.clean_excerpt and tag=='annotation':self.annotation_depth+=1
         if tag in ('h1','h2','h3','h4','h5','h6') and attrs.get('id'):
-            self.flush();self.anchor=attrs['id'];self.heading=[]
+            self.flush();self.anchor=attrs['id'];self.heading=[];self.heading_caption_only=attrs.get('data-search-caption')=='true'
         if attrs.get('id','').startswith('page-'):
             try:self.page=int(attrs['id'][5:])
             except ValueError:pass
         if tag=='img' and attrs.get('alt'):self.parts.append(attrs['alt'])
     def handle_data(self,data):
         if self.ignored_depth:return
-        self.parts.append(data)
+        if self.heading is None or not self.heading_caption_only:self.parts.append(data)
         if self.clean_excerpt and not self.annotation_depth and self.heading is None:self.display_parts.append(data)
         if self.heading is not None:self.heading.append(data)
     def handle_endtag(self,tag):
@@ -91,7 +91,7 @@ class BodySections(HTMLParser):
             return
         if self.clean_excerpt and tag=='annotation':self.annotation_depth-=1
         if tag in ('h1','h2','h3','h4','h5','h6') and self.heading is not None:
-            self.label=''.join(self.heading).strip();self.heading=None
+            self.label=''.join(self.heading).strip();self.heading=None;self.heading_caption_only=False
 
 def body_sections(html):
     parser=BodySections();parser.feed(html);parser.flush();return parser.sections
