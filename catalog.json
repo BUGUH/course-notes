@@ -5731,6 +5731,122 @@
         "pages": 91,
         "source": "files/d0ce677e6bb750c7bbbaada886b58553e05e57b42c1983e3c293ff859237ed36.zip"
       }
+    },
+    {
+      "id": "4b9b4ced0e89ac817d7b",
+      "title": "物理学引论",
+      "course": "大学物理",
+      "term": "",
+      "type": "笔记",
+      "format": "PDF",
+      "ext": ".pdf",
+      "bytes": 1153317,
+      "pages": 9,
+      "sha256": "115788a0e6cdc111b2fd4fe04d2ebfda58991786611cc9c59ab6ee3be46c7a06",
+      "url": "previews/4b9b4ced0e89ac817d7b.pdf",
+      "reviewed": true,
+      "typeset_source_sha256": "bd609e5506935a002308b4eac4f30cc88cd1cabc64fee38c5e7718d6a1f1f385",
+      "asset_name": "115788a0e6cdc111b2fd4fe04d2ebfda58991786611cc9c59ab6ee3be46c7a06.pdf",
+      "web_reading": "files/16ba630f634c6fef4dff801b358efcd926989b896bc56c92eb5d9d8b1eb024bd.html",
+      "web_images": [
+        {
+          "url": "files/91d6138788fbdb4d295508aa6c312855989f404da47f771b61b1adb33d895771.png",
+          "sha256": "91d6138788fbdb4d295508aa6c312855989f404da47f771b61b1adb33d895771",
+          "bytes": 308751,
+          "width": 1489,
+          "height": 1938
+        },
+        {
+          "url": "files/14aeed841a4c2eaa0b443649faa643dfc7de27519941d22bb7b9eb791c46223e.png",
+          "sha256": "14aeed841a4c2eaa0b443649faa643dfc7de27519941d22bb7b9eb791c46223e",
+          "bytes": 202810,
+          "width": 2229,
+          "height": 1069
+        },
+        {
+          "url": "files/90d31fb8edd2baca39e7f6f48bd9ce0f3e975149bbeaedc3a4d4a30ffa78d6f0.png",
+          "sha256": "90d31fb8edd2baca39e7f6f48bd9ce0f3e975149bbeaedc3a4d4a30ffa78d6f0",
+          "bytes": 80645,
+          "width": 1413,
+          "height": 275
+        },
+        {
+          "url": "files/2be5144154eeb632e5f8613ed0465a310391871e76c5bbafd88f2d3c7aad0df2.png",
+          "sha256": "2be5144154eeb632e5f8613ed0465a310391871e76c5bbafd88f2d3c7aad0df2",
+          "bytes": 140320,
+          "width": 1350,
+          "height": 463
+        },
+        {
+          "url": "files/9712518391e14c6e24e17d9b1163a775abbc6b2a6dc45d0623edaa923209c57b.png",
+          "sha256": "9712518391e14c6e24e17d9b1163a775abbc6b2a6dc45d0623edaa923209c57b",
+          "bytes": 155120,
+          "width": 1489,
+          "height": 1138
+        },
+        {
+          "url": "files/ff927aae04c6b0c00904acd8ab6ca81178bf12cd0b70a41593c0ca7edaaf8363.svg",
+          "sha256": "ff927aae04c6b0c00904acd8ab6ca81178bf12cd0b70a41593c0ca7edaaf8363",
+          "bytes": 1537530
+        },
+        {
+          "url": "files/28c7fdc9b09df398194fb63f1f95c72dcc2eb33596a9322ecaf214638553d9d3.svg",
+          "sha256": "28c7fdc9b09df398194fb63f1f95c72dcc2eb33596a9322ecaf214638553d9d3",
+          "bytes": 457783
+        },
+        {
+          "url": "files/878f687540def36f39d7a774494b626904f7f534a0a4b7170489251cfc658797.svg",
+          "sha256": "878f687540def36f39d7a774494b626904f7f534a0a4b7170489251cfc658797",
+          "bytes": 457695
+        },
+        {
+          "url": "files/ba994d3bafbaff25e334ee051bd44fa1211f4dddaac24d54fa659550e2e52990.svg",
+          "sha256": "ba994d3bafbaff25e334ee051bd44fa1211f4dddaac24d54fa659550e2e52990",
+          "bytes": 7156626
+        },
+        {
+          "url": "files/c7caaf43da990efdd8254eca698d1786207e37aaf36cbcbdf4d432502ff90675.svg",
+          "sha256": "c7caaf43da990efdd8254eca698d1786207e37aaf36cbcbdf4d432502ff90675",
+          "bytes": 60439
+        },
+        {
+          "url": "files/aa29b261a6ab66c219e2763fb24a3ee0560c17a1df08e77edae50081eb76c584.svg",
+          "sha256": "aa29b261a6ab66c219e2763fb24a3ee0560c17a1df08e77edae50081eb76c584",
+          "bytes": 5579215
+        },
+        {
+          "url": "files/d5bf443c157f52ef698128e18e8b20fa4fb71168d8d3f748243fb5b44cc931b9.svg",
+          "sha256": "d5bf443c157f52ef698128e18e8b20fa4fb71168d8d3f748243fb5b44cc931b9",
+          "bytes": 58567
+        },
+        {
+          "url": "files/3e725fdaab5056ef3b13eb73c89541cd91e6de659abb4b08b67a4e12456feb39.svg",
+          "sha256": "3e725fdaab5056ef3b13eb73c89541cd91e6de659abb4b08b67a4e12456feb39",
+          "bytes": 777204
+        }
+      ],
+      "original_pages": 5,
+      "source_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "personal_originals": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "preserved_original_answers": true,
+      "edition_stylesheet": "physics-intro-notes.css",
+      "transcription": {
+        "pdf": "previews/4b9b4ced0e89ac817d7b.pdf",
+        "pages": 9,
+        "source": "files/bd609e5506935a002308b4eac4f30cc88cd1cabc64fee38c5e7718d6a1f1f385.zip"
+      }
     }
   ],
   "packs": [
@@ -6253,6 +6369,28 @@
         "f610e87f8ed3db5181d9393009dad4bcef2e46e04638342fe015c83133a2d77e.png": "f610e87f8ed3db5181d9393009dad4bcef2e46e04638342fe015c83133a2d77e",
         "f77987270b533af11892166ad16a695e53353c78b049a86923cc94d5158a6c82.png": "f77987270b533af11892166ad16a695e53353c78b049a86923cc94d5158a6c82",
         "340ed692e9b464f6e43497d5fdd0b2b1febed107fdc7d17a76dc50f73d81f7f9.html": "340ed692e9b464f6e43497d5fdd0b2b1febed107fdc7d17a76dc50f73d81f7f9"
+      }
+    },
+    {
+      "name": "physics-intro-notes-a2b7715917209115.zip",
+      "sha": "a2b7715917209115ca76fca5586c3b4c7930154e2a12345e34b9ba57f4e99bd3",
+      "members": {
+        "115788a0e6cdc111b2fd4fe04d2ebfda58991786611cc9c59ab6ee3be46c7a06.pdf": "115788a0e6cdc111b2fd4fe04d2ebfda58991786611cc9c59ab6ee3be46c7a06",
+        "bd609e5506935a002308b4eac4f30cc88cd1cabc64fee38c5e7718d6a1f1f385.zip": "bd609e5506935a002308b4eac4f30cc88cd1cabc64fee38c5e7718d6a1f1f385",
+        "91d6138788fbdb4d295508aa6c312855989f404da47f771b61b1adb33d895771.png": "91d6138788fbdb4d295508aa6c312855989f404da47f771b61b1adb33d895771",
+        "14aeed841a4c2eaa0b443649faa643dfc7de27519941d22bb7b9eb791c46223e.png": "14aeed841a4c2eaa0b443649faa643dfc7de27519941d22bb7b9eb791c46223e",
+        "90d31fb8edd2baca39e7f6f48bd9ce0f3e975149bbeaedc3a4d4a30ffa78d6f0.png": "90d31fb8edd2baca39e7f6f48bd9ce0f3e975149bbeaedc3a4d4a30ffa78d6f0",
+        "2be5144154eeb632e5f8613ed0465a310391871e76c5bbafd88f2d3c7aad0df2.png": "2be5144154eeb632e5f8613ed0465a310391871e76c5bbafd88f2d3c7aad0df2",
+        "9712518391e14c6e24e17d9b1163a775abbc6b2a6dc45d0623edaa923209c57b.png": "9712518391e14c6e24e17d9b1163a775abbc6b2a6dc45d0623edaa923209c57b",
+        "ff927aae04c6b0c00904acd8ab6ca81178bf12cd0b70a41593c0ca7edaaf8363.svg": "ff927aae04c6b0c00904acd8ab6ca81178bf12cd0b70a41593c0ca7edaaf8363",
+        "28c7fdc9b09df398194fb63f1f95c72dcc2eb33596a9322ecaf214638553d9d3.svg": "28c7fdc9b09df398194fb63f1f95c72dcc2eb33596a9322ecaf214638553d9d3",
+        "878f687540def36f39d7a774494b626904f7f534a0a4b7170489251cfc658797.svg": "878f687540def36f39d7a774494b626904f7f534a0a4b7170489251cfc658797",
+        "ba994d3bafbaff25e334ee051bd44fa1211f4dddaac24d54fa659550e2e52990.svg": "ba994d3bafbaff25e334ee051bd44fa1211f4dddaac24d54fa659550e2e52990",
+        "c7caaf43da990efdd8254eca698d1786207e37aaf36cbcbdf4d432502ff90675.svg": "c7caaf43da990efdd8254eca698d1786207e37aaf36cbcbdf4d432502ff90675",
+        "aa29b261a6ab66c219e2763fb24a3ee0560c17a1df08e77edae50081eb76c584.svg": "aa29b261a6ab66c219e2763fb24a3ee0560c17a1df08e77edae50081eb76c584",
+        "d5bf443c157f52ef698128e18e8b20fa4fb71168d8d3f748243fb5b44cc931b9.svg": "d5bf443c157f52ef698128e18e8b20fa4fb71168d8d3f748243fb5b44cc931b9",
+        "3e725fdaab5056ef3b13eb73c89541cd91e6de659abb4b08b67a4e12456feb39.svg": "3e725fdaab5056ef3b13eb73c89541cd91e6de659abb4b08b67a4e12456feb39",
+        "16ba630f634c6fef4dff801b358efcd926989b896bc56c92eb5d9d8b1eb024bd.html": "16ba630f634c6fef4dff801b358efcd926989b896bc56c92eb5d9d8b1eb024bd"
       }
     }
   ]

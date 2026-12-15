@@ -27,7 +27,7 @@ def sha(path):
     return h.hexdigest()
 
 # Exact source-bound native glyphs from reviewed graph and geometry notes; no general SVG input.
-NATIVE_GLYPH_ASSETS = frozenset(('10ca9e8addfff92456af239be3275c626a46f0c0dd79579837022a1e648ca630.svg', '31ed76d8a7ac75eb175c85f0c6919c685efc6741800d2577c9bae35797c69f1a.svg', '66b6bf5528dc0e7d9fd985ab9872527ff656a5bd4daea1b821303d4ebf3d48c2.svg', '7f825e81456e80d762a5313022521e8f545100fe63707444811305b462acfccc.svg'))
+NATIVE_GLYPH_ASSETS = frozenset(('10ca9e8addfff92456af239be3275c626a46f0c0dd79579837022a1e648ca630.svg', '28c7fdc9b09df398194fb63f1f95c72dcc2eb33596a9322ecaf214638553d9d3.svg', '31ed76d8a7ac75eb175c85f0c6919c685efc6741800d2577c9bae35797c69f1a.svg', '3e725fdaab5056ef3b13eb73c89541cd91e6de659abb4b08b67a4e12456feb39.svg', '66b6bf5528dc0e7d9fd985ab9872527ff656a5bd4daea1b821303d4ebf3d48c2.svg', '7f825e81456e80d762a5313022521e8f545100fe63707444811305b462acfccc.svg', '878f687540def36f39d7a774494b626904f7f534a0a4b7170489251cfc658797.svg', 'aa29b261a6ab66c219e2763fb24a3ee0560c17a1df08e77edae50081eb76c584.svg', 'ba994d3bafbaff25e334ee051bd44fa1211f4dddaac24d54fa659550e2e52990.svg', 'c7caaf43da990efdd8254eca698d1786207e37aaf36cbcbdf4d432502ff90675.svg', 'd5bf443c157f52ef698128e18e8b20fa4fb71168d8d3f748243fb5b44cc931b9.svg', 'ff927aae04c6b0c00904acd8ab6ca81178bf12cd0b70a41593c0ca7edaaf8363.svg'))
 
 def restore(pack):
     url = BASE + CAT["tag"] + "/" + pack["name"]
