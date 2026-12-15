@@ -11900,5 +11900,1485 @@
       5
     ],
     "formula_blocks": 125
+  },
+  "3dd27f5af6ec18efe26b": {
+    "source_sha256": "7fc038255367885f56721758c4677b4c4ee00de57ec200ec2f934307e1c91592",
+    "digest": "c487eb01365138750f3a6d804e00dba02048a4903a0709abc1895a3aabaa7ba9",
+    "images": [
+      {
+        "url": "files/0e8eafff6e32e6164496a7f1be217a758bbe90c2323d5b3f543733c252b63e94.png",
+        "sha256": "0e8eafff6e32e6164496a7f1be217a758bbe90c2323d5b3f543733c252b63e94",
+        "bytes": 20117,
+        "width": 520,
+        "height": 457
+      },
+      {
+        "url": "files/f9081484bd8b6269f88c41683dceeee2d86b0aca3cf41d5749b03e4c1d3b0899.png",
+        "sha256": "f9081484bd8b6269f88c41683dceeee2d86b0aca3cf41d5749b03e4c1d3b0899",
+        "bytes": 9326,
+        "width": 811,
+        "height": 117
+      },
+      {
+        "url": "files/32cd732396bc2d3fe02fa948204adc824a31077233cbee85c238e9bf1fb7c9d0.png",
+        "sha256": "32cd732396bc2d3fe02fa948204adc824a31077233cbee85c238e9bf1fb7c9d0",
+        "bytes": 19879,
+        "width": 754,
+        "height": 300
+      },
+      {
+        "url": "files/d79482cbe7f5c4d02ccc2255e0893f187e5a38ad0441eadaef713e6c05395d91.png",
+        "sha256": "d79482cbe7f5c4d02ccc2255e0893f187e5a38ad0441eadaef713e6c05395d91",
+        "bytes": 542506,
+        "width": 2321,
+        "height": 2169
+      },
+      {
+        "url": "files/3c47b4ae4c6c3e5538b3ae487ed087288f6be1ead68e7e72b5e30090173652b1.png",
+        "sha256": "3c47b4ae4c6c3e5538b3ae487ed087288f6be1ead68e7e72b5e30090173652b1",
+        "bytes": 49413,
+        "width": 1002,
+        "height": 383
+      },
+      {
+        "url": "files/fb5a1b94619dd7020ab2c4a325d4c37752510cafbcfedc2cbaec0847944625cb.png",
+        "sha256": "fb5a1b94619dd7020ab2c4a325d4c37752510cafbcfedc2cbaec0847944625cb",
+        "bytes": 111920,
+        "width": 2229,
+        "height": 341
+      },
+      {
+        "url": "files/fb153573111ac46c66a5a4840a37e67ff5bb4f0ad2ae204e905ac9546df2e942.png",
+        "sha256": "fb153573111ac46c66a5a4840a37e67ff5bb4f0ad2ae204e905ac9546df2e942",
+        "bytes": 139400,
+        "width": 2236,
+        "height": 613
+      },
+      {
+        "url": "files/3c3f15c0ef4d4f583bad2828ab11b27fada8bd500d7d0b3ea80e89a4d67a90fd.png",
+        "sha256": "3c3f15c0ef4d4f583bad2828ab11b27fada8bd500d7d0b3ea80e89a4d67a90fd",
+        "bytes": 36956,
+        "width": 785,
+        "height": 453
+      },
+      {
+        "url": "files/1487f5aed8e95028ffd10d13df5301f4dd807f1c3025bd210591e619b58e49ec.png",
+        "sha256": "1487f5aed8e95028ffd10d13df5301f4dd807f1c3025bd210591e619b58e49ec",
+        "bytes": 42151,
+        "width": 1975,
+        "height": 124
+      },
+      {
+        "url": "files/f7c9365064f6a1c54bb172abdca9205f29950d760cf16d8d1cc50b2d38721b4f.png",
+        "sha256": "f7c9365064f6a1c54bb172abdca9205f29950d760cf16d8d1cc50b2d38721b4f",
+        "bytes": 6350,
+        "width": 470,
+        "height": 141
+      },
+      {
+        "url": "files/80cdcbe87d8cde63f96d88468a378bc266aa950c174323228535f3632e799a28.png",
+        "sha256": "80cdcbe87d8cde63f96d88468a378bc266aa950c174323228535f3632e799a28",
+        "bytes": 23830,
+        "width": 756,
+        "height": 256
+      },
+      {
+        "url": "files/3edc7d8da71e75ee4c3e3cf1f0cb53fd71bec9d5708d3dc6a9497cc2b3495914.png",
+        "sha256": "3edc7d8da71e75ee4c3e3cf1f0cb53fd71bec9d5708d3dc6a9497cc2b3495914",
+        "bytes": 20540,
+        "width": 757,
+        "height": 282
+      },
+      {
+        "url": "files/e83205e2b31a64628cef7d42ede4fb0c0e030ed4e83f76091859720ed37c5478.png",
+        "sha256": "e83205e2b31a64628cef7d42ede4fb0c0e030ed4e83f76091859720ed37c5478",
+        "bytes": 16297,
+        "width": 696,
+        "height": 259
+      },
+      {
+        "url": "files/46a512d2da39272561e5758ba945afb8648f0c465142365ac3c9a530cbddd932.png",
+        "sha256": "46a512d2da39272561e5758ba945afb8648f0c465142365ac3c9a530cbddd932",
+        "bytes": 10269,
+        "width": 462,
+        "height": 278
+      },
+      {
+        "url": "files/a7b805d05349314c8ea92f2ddb577a52bea0547fbf54874aa8ec140226c7c773.png",
+        "sha256": "a7b805d05349314c8ea92f2ddb577a52bea0547fbf54874aa8ec140226c7c773",
+        "bytes": 136761,
+        "width": 2210,
+        "height": 711
+      },
+      {
+        "url": "files/5699024eeb2ef7cb721a0dcb3f6feb6cb3fd8987e72b78df0b3aa25403666101.png",
+        "sha256": "5699024eeb2ef7cb721a0dcb3f6feb6cb3fd8987e72b78df0b3aa25403666101",
+        "bytes": 288989,
+        "width": 2288,
+        "height": 1231
+      },
+      {
+        "url": "files/47508b790493a9549b0532e75c9ca7a241198d0f8c42377bd2045ca99655ac57.png",
+        "sha256": "47508b790493a9549b0532e75c9ca7a241198d0f8c42377bd2045ca99655ac57",
+        "bytes": 93545,
+        "width": 2191,
+        "height": 397
+      },
+      {
+        "url": "files/645087cd7d035e118a10dbeb87a836dbd01270eacad173365d76b9104baac1eb.png",
+        "sha256": "645087cd7d035e118a10dbeb87a836dbd01270eacad173365d76b9104baac1eb",
+        "bytes": 190719,
+        "width": 2130,
+        "height": 946
+      },
+      {
+        "url": "files/afc5c627b7de365d01eb0816bdadb002e2095962b37ff67dc894eb84fad18f17.png",
+        "sha256": "afc5c627b7de365d01eb0816bdadb002e2095962b37ff67dc894eb84fad18f17",
+        "bytes": 124080,
+        "width": 1835,
+        "height": 631
+      },
+      {
+        "url": "files/b0e48a5ea977504aaf58efd485800cc6a15ddc811142c1200f78733a1c5cbb1c.png",
+        "sha256": "b0e48a5ea977504aaf58efd485800cc6a15ddc811142c1200f78733a1c5cbb1c",
+        "bytes": 40952,
+        "width": 963,
+        "height": 335
+      },
+      {
+        "url": "files/42c906b7540ca8c1f02de5391cc8862f069f924bc2bd8fdc0d60e6a8bb62fe49.png",
+        "sha256": "42c906b7540ca8c1f02de5391cc8862f069f924bc2bd8fdc0d60e6a8bb62fe49",
+        "bytes": 183189,
+        "width": 2275,
+        "height": 624
+      },
+      {
+        "url": "files/f4a89de06aac513ee41b5fa2b5a18d865118d3e9be182981c93b199678d99ea3.png",
+        "sha256": "f4a89de06aac513ee41b5fa2b5a18d865118d3e9be182981c93b199678d99ea3",
+        "bytes": 210309,
+        "width": 2301,
+        "height": 873
+      },
+      {
+        "url": "files/c12f562fa64aa48e71d72a090d6464c0e0279362d4b2aad8eb16db3ef863d611.png",
+        "sha256": "c12f562fa64aa48e71d72a090d6464c0e0279362d4b2aad8eb16db3ef863d611",
+        "bytes": 27048,
+        "width": 1429,
+        "height": 118
+      },
+      {
+        "url": "files/98eff0b893e43538e88ffe1ff293bf8b19189acb78d805cf7f8bdd09bbae1d78.png",
+        "sha256": "98eff0b893e43538e88ffe1ff293bf8b19189acb78d805cf7f8bdd09bbae1d78",
+        "bytes": 319214,
+        "width": 2367,
+        "height": 998
+      },
+      {
+        "url": "files/54da400ea7a5ae32d3668a2bd9bc9c901b65d90018a5340473f608bb71b7e900.png",
+        "sha256": "54da400ea7a5ae32d3668a2bd9bc9c901b65d90018a5340473f608bb71b7e900",
+        "bytes": 279889,
+        "width": 2157,
+        "height": 1444
+      },
+      {
+        "url": "files/5e768aa52458fbbcc2e1b6346607ce90bb56ee0c76c9a51ace200f4cb96e7f75.png",
+        "sha256": "5e768aa52458fbbcc2e1b6346607ce90bb56ee0c76c9a51ace200f4cb96e7f75",
+        "bytes": 280103,
+        "width": 2179,
+        "height": 1212
+      },
+      {
+        "url": "files/4372d1c745959eaad25cc1068976df65f28165f6613a25d53e268b570b534717.png",
+        "sha256": "4372d1c745959eaad25cc1068976df65f28165f6613a25d53e268b570b534717",
+        "bytes": 176612,
+        "width": 2167,
+        "height": 1142
+      },
+      {
+        "url": "files/b2000ec9fc0a692ade87b2ace10256b95489356da08929d2032697b4993bc10f.png",
+        "sha256": "b2000ec9fc0a692ade87b2ace10256b95489356da08929d2032697b4993bc10f",
+        "bytes": 4419,
+        "width": 262,
+        "height": 111
+      },
+      {
+        "url": "files/0ee0dc3eac7c92c7631531364bd3824d53cf1e7552a005ad14d60017cb472b3d.png",
+        "sha256": "0ee0dc3eac7c92c7631531364bd3824d53cf1e7552a005ad14d60017cb472b3d",
+        "bytes": 21345,
+        "width": 1411,
+        "height": 250
+      },
+      {
+        "url": "files/4051ad4986e8a333667e25b6784616ce2e4dc671af6daaafe1fad25dc5aeb3cd.png",
+        "sha256": "4051ad4986e8a333667e25b6784616ce2e4dc671af6daaafe1fad25dc5aeb3cd",
+        "bytes": 34769,
+        "width": 563,
+        "height": 311
+      },
+      {
+        "url": "files/9a6b3ff6a418ec3c05230f24beea91c4f23d7ae4e1797dd509e955ec3b5ca5f2.png",
+        "sha256": "9a6b3ff6a418ec3c05230f24beea91c4f23d7ae4e1797dd509e955ec3b5ca5f2",
+        "bytes": 2600,
+        "width": 77,
+        "height": 144
+      },
+      {
+        "url": "files/b4b9c23edc81aff28e32b3fafa997ebbedf17da308519fcd1e2e39d4079ef0d2.png",
+        "sha256": "b4b9c23edc81aff28e32b3fafa997ebbedf17da308519fcd1e2e39d4079ef0d2",
+        "bytes": 25407,
+        "width": 624,
+        "height": 463
+      },
+      {
+        "url": "files/edf4f7a147e20582ccac7f73e1c81bfc3c088ca8236490240957c6ac452cf258.png",
+        "sha256": "edf4f7a147e20582ccac7f73e1c81bfc3c088ca8236490240957c6ac452cf258",
+        "bytes": 22209,
+        "width": 636,
+        "height": 423
+      },
+      {
+        "url": "files/e88a565b79c44689fb1daedce2917e8de701e41800f9b1eb5c99a6dc66d78375.png",
+        "sha256": "e88a565b79c44689fb1daedce2917e8de701e41800f9b1eb5c99a6dc66d78375",
+        "bytes": 10214,
+        "width": 310,
+        "height": 393
+      },
+      {
+        "url": "files/55680071827af2b56f10b826a20a62d4d7df7ed6ab682871527f914f29c5a75e.png",
+        "sha256": "55680071827af2b56f10b826a20a62d4d7df7ed6ab682871527f914f29c5a75e",
+        "bytes": 108113,
+        "width": 1746,
+        "height": 662
+      },
+      {
+        "url": "files/f0c4d588557d3b4f46776a1b78722ef8b3f019ac3cf4aa2c49873d618ce9ad3b.png",
+        "sha256": "f0c4d588557d3b4f46776a1b78722ef8b3f019ac3cf4aa2c49873d618ce9ad3b",
+        "bytes": 12741,
+        "width": 528,
+        "height": 332
+      },
+      {
+        "url": "files/855cab0717abc3d13a8e41181aa21129e90812db6923ac6a7f9885fef9870cfc.png",
+        "sha256": "855cab0717abc3d13a8e41181aa21129e90812db6923ac6a7f9885fef9870cfc",
+        "bytes": 208021,
+        "width": 2300,
+        "height": 751
+      },
+      {
+        "url": "files/87c85238b268edbd3f83036c264b1a8b0efafe9b1d2396425ac5d05923d451c8.png",
+        "sha256": "87c85238b268edbd3f83036c264b1a8b0efafe9b1d2396425ac5d05923d451c8",
+        "bytes": 98554,
+        "width": 2000,
+        "height": 443
+      },
+      {
+        "url": "files/2905f651c2d7537ac2b9b355fe986ea5006588377cfccb4d8821b775d0b37317.png",
+        "sha256": "2905f651c2d7537ac2b9b355fe986ea5006588377cfccb4d8821b775d0b37317",
+        "bytes": 70964,
+        "width": 1744,
+        "height": 367
+      },
+      {
+        "url": "files/a636afa932654f26c1356e7d624b93fd0bdae1571aaba01074a40d6fdb3ae6a1.png",
+        "sha256": "a636afa932654f26c1356e7d624b93fd0bdae1571aaba01074a40d6fdb3ae6a1",
+        "bytes": 74923,
+        "width": 1920,
+        "height": 366
+      },
+      {
+        "url": "files/58421fa8b878a1885aa00c4d63a24a254b8c10cbb920d643052de8c0819665b8.png",
+        "sha256": "58421fa8b878a1885aa00c4d63a24a254b8c10cbb920d643052de8c0819665b8",
+        "bytes": 6999,
+        "width": 672,
+        "height": 224
+      },
+      {
+        "url": "files/8cbf5f571286dcc372778ad688d24fa8fad634723313d16887b210291f4fd884.png",
+        "sha256": "8cbf5f571286dcc372778ad688d24fa8fad634723313d16887b210291f4fd884",
+        "bytes": 13683,
+        "width": 449,
+        "height": 260
+      },
+      {
+        "url": "files/8a056e4959ed6f75f9259c03e289e51e66d98dccfdc3cb3957ab03acb6337e75.png",
+        "sha256": "8a056e4959ed6f75f9259c03e289e51e66d98dccfdc3cb3957ab03acb6337e75",
+        "bytes": 1220,
+        "width": 61,
+        "height": 78
+      },
+      {
+        "url": "files/5d8aacb57201b9346ee24ce224ebcc2efd2802c7bd3f9b02de2e539d04b617c3.png",
+        "sha256": "5d8aacb57201b9346ee24ce224ebcc2efd2802c7bd3f9b02de2e539d04b617c3",
+        "bytes": 82218,
+        "width": 889,
+        "height": 673
+      },
+      {
+        "url": "files/f33c5deeb241a5a5de13d250203df431986fc4b8a18965e5268164f81e0ed66f.png",
+        "sha256": "f33c5deeb241a5a5de13d250203df431986fc4b8a18965e5268164f81e0ed66f",
+        "bytes": 61932,
+        "width": 770,
+        "height": 513
+      },
+      {
+        "url": "files/347f8514d87a6b060897f9a2b7fbbd421f7ad8fc58f4c119d96a533741562d90.png",
+        "sha256": "347f8514d87a6b060897f9a2b7fbbd421f7ad8fc58f4c119d96a533741562d90",
+        "bytes": 102955,
+        "width": 1368,
+        "height": 806
+      },
+      {
+        "url": "files/24677157389f08ba2aba2f49f726536c368b1caf146a6b402cc7caabb316f0eb.png",
+        "sha256": "24677157389f08ba2aba2f49f726536c368b1caf146a6b402cc7caabb316f0eb",
+        "bytes": 22325,
+        "width": 816,
+        "height": 304
+      },
+      {
+        "url": "files/3a310eff4f7d23d552758405303b46496cb27906fe7ddc9e5fbdba422479a239.png",
+        "sha256": "3a310eff4f7d23d552758405303b46496cb27906fe7ddc9e5fbdba422479a239",
+        "bytes": 2223,
+        "width": 269,
+        "height": 269
+      },
+      {
+        "url": "files/9f6053ef6d43afaba0c8d207f3afc6bad6d624819840023edd711f963abd00b8.png",
+        "sha256": "9f6053ef6d43afaba0c8d207f3afc6bad6d624819840023edd711f963abd00b8",
+        "bytes": 8066,
+        "width": 552,
+        "height": 232
+      },
+      {
+        "url": "files/393d765ade3bdbbc1587b38cf6e294d293561003c6305b210ba434177f79d93d.png",
+        "sha256": "393d765ade3bdbbc1587b38cf6e294d293561003c6305b210ba434177f79d93d",
+        "bytes": 17489,
+        "width": 387,
+        "height": 315
+      },
+      {
+        "url": "files/c8a00cfb8d5b25909956934a9f9bd3e11ce9ad04556995abeb14670ae0a6f238.png",
+        "sha256": "c8a00cfb8d5b25909956934a9f9bd3e11ce9ad04556995abeb14670ae0a6f238",
+        "bytes": 15960,
+        "width": 227,
+        "height": 266
+      },
+      {
+        "url": "files/0a957ad8003100f87ce618742106903be29ae11de78e290fc0c4ebbc54ae7a2d.png",
+        "sha256": "0a957ad8003100f87ce618742106903be29ae11de78e290fc0c4ebbc54ae7a2d",
+        "bytes": 179295,
+        "width": 2319,
+        "height": 583
+      },
+      {
+        "url": "files/8cb2b30271de55c866febee6a2369bd2da2bbebbce2476ade91423d727f6b4ff.png",
+        "sha256": "8cb2b30271de55c866febee6a2369bd2da2bbebbce2476ade91423d727f6b4ff",
+        "bytes": 20730,
+        "width": 480,
+        "height": 407
+      },
+      {
+        "url": "files/2313b7dfec5df343ff10d06d41f150fc18aa23f509a8125e346ba20c4f393da4.png",
+        "sha256": "2313b7dfec5df343ff10d06d41f150fc18aa23f509a8125e346ba20c4f393da4",
+        "bytes": 139823,
+        "width": 2202,
+        "height": 386
+      },
+      {
+        "url": "files/459f388dccb5824c8ce6967f971f1b3863c0a1dacc4d181c4031f2f652778444.png",
+        "sha256": "459f388dccb5824c8ce6967f971f1b3863c0a1dacc4d181c4031f2f652778444",
+        "bytes": 21540,
+        "width": 684,
+        "height": 185
+      },
+      {
+        "url": "files/ddf2121c869e551ff612863f7e30a1bf0448c3bd0044682037d28387b85d2524.png",
+        "sha256": "ddf2121c869e551ff612863f7e30a1bf0448c3bd0044682037d28387b85d2524",
+        "bytes": 125724,
+        "width": 2105,
+        "height": 447
+      },
+      {
+        "url": "files/76e8b6f37f890b7846740303f80f0c84af50c159a9f948d5bbad5387b277af67.png",
+        "sha256": "76e8b6f37f890b7846740303f80f0c84af50c159a9f948d5bbad5387b277af67",
+        "bytes": 13796,
+        "width": 578,
+        "height": 236
+      },
+      {
+        "url": "files/5af59f40fcffbe8f28ef48287aab23940ff824808f9bb79016ece1e26df7fc7b.png",
+        "sha256": "5af59f40fcffbe8f28ef48287aab23940ff824808f9bb79016ece1e26df7fc7b",
+        "bytes": 13314,
+        "width": 462,
+        "height": 280
+      },
+      {
+        "url": "files/3680bb676bf136a1f7f4171d029867a0ea52e4f7fd0fda96c7a3948bcae03c82.png",
+        "sha256": "3680bb676bf136a1f7f4171d029867a0ea52e4f7fd0fda96c7a3948bcae03c82",
+        "bytes": 263712,
+        "width": 2230,
+        "height": 1217
+      },
+      {
+        "url": "files/bc453c473f7d9797b5f5ed41418d100447ec1d5b0dc700d764e3e538fd5862c0.png",
+        "sha256": "bc453c473f7d9797b5f5ed41418d100447ec1d5b0dc700d764e3e538fd5862c0",
+        "bytes": 146033,
+        "width": 1664,
+        "height": 743
+      },
+      {
+        "url": "files/5665fd5b9bab0fe67d5747fdaa93d485322711d8d4aa409a5f35edafa8657214.png",
+        "sha256": "5665fd5b9bab0fe67d5747fdaa93d485322711d8d4aa409a5f35edafa8657214",
+        "bytes": 18210,
+        "width": 320,
+        "height": 307
+      },
+      {
+        "url": "files/ca0c556dfb0cfc4768821e5ba9afb5f2c71b35bb0a80ec81e4b3162427c2dbee.png",
+        "sha256": "ca0c556dfb0cfc4768821e5ba9afb5f2c71b35bb0a80ec81e4b3162427c2dbee",
+        "bytes": 7053,
+        "width": 277,
+        "height": 149
+      },
+      {
+        "url": "files/1135c4c2cb539d14eee510d903f446c3f5fb524d944e422c7ae77db9bb08ddcc.png",
+        "sha256": "1135c4c2cb539d14eee510d903f446c3f5fb524d944e422c7ae77db9bb08ddcc",
+        "bytes": 227215,
+        "width": 2361,
+        "height": 963
+      },
+      {
+        "url": "files/ea8bbf22e3dd524582d1868e7cdcb00951adbedf3789a846416fb07979e3d48d.png",
+        "sha256": "ea8bbf22e3dd524582d1868e7cdcb00951adbedf3789a846416fb07979e3d48d",
+        "bytes": 315223,
+        "width": 2265,
+        "height": 1407
+      },
+      {
+        "url": "files/a8a2abec1f14690df1afde85b1bfe642bca3634caf727d88a7098a08b5a39643.png",
+        "sha256": "a8a2abec1f14690df1afde85b1bfe642bca3634caf727d88a7098a08b5a39643",
+        "bytes": 38820,
+        "width": 1558,
+        "height": 209
+      },
+      {
+        "url": "files/a0c54717afb4e5b8f2f2d2e098dea9063ba312542d5dced634ffeaef56cec936.png",
+        "sha256": "a0c54717afb4e5b8f2f2d2e098dea9063ba312542d5dced634ffeaef56cec936",
+        "bytes": 73003,
+        "width": 1665,
+        "height": 459
+      },
+      {
+        "url": "files/697a5b222fc2c2fb4a34cc0cb4ad22efdd11de2b2d1ebfd87fe69063a03a2053.png",
+        "sha256": "697a5b222fc2c2fb4a34cc0cb4ad22efdd11de2b2d1ebfd87fe69063a03a2053",
+        "bytes": 9467,
+        "width": 360,
+        "height": 209
+      },
+      {
+        "url": "files/d0bd7fc15acb8d418856dc6e39e182ac425e63cf24e78a4a595b7d2c4fc4e248.png",
+        "sha256": "d0bd7fc15acb8d418856dc6e39e182ac425e63cf24e78a4a595b7d2c4fc4e248",
+        "bytes": 298298,
+        "width": 2350,
+        "height": 1315
+      },
+      {
+        "url": "files/d6348ea527cf399a0a5a983e2345b67d9f9daf2ec96ab36d5374b89e36942ccc.png",
+        "sha256": "d6348ea527cf399a0a5a983e2345b67d9f9daf2ec96ab36d5374b89e36942ccc",
+        "bytes": 14435,
+        "width": 417,
+        "height": 326
+      },
+      {
+        "url": "files/7b51ca757ac512681b3fe8755cac37bb2bfb84d5dcde9ced6633024dc599c276.png",
+        "sha256": "7b51ca757ac512681b3fe8755cac37bb2bfb84d5dcde9ced6633024dc599c276",
+        "bytes": 22670,
+        "width": 549,
+        "height": 346
+      },
+      {
+        "url": "files/e2e1882d0f83693ea77503fe13615b0fe72107ae8d4974484d4ce1c3fee9df88.png",
+        "sha256": "e2e1882d0f83693ea77503fe13615b0fe72107ae8d4974484d4ce1c3fee9df88",
+        "bytes": 186927,
+        "width": 2377,
+        "height": 746
+      },
+      {
+        "url": "files/81a877150cf08f977f8505d9cd218034bbc0bdfe2545fbce4e84a8b65dd4ee51.png",
+        "sha256": "81a877150cf08f977f8505d9cd218034bbc0bdfe2545fbce4e84a8b65dd4ee51",
+        "bytes": 267336,
+        "width": 2213,
+        "height": 863
+      },
+      {
+        "url": "files/cca5d526c0c4ff93ed7233dbfed6ef938d0ee946c92d3b964800deb8a9934226.png",
+        "sha256": "cca5d526c0c4ff93ed7233dbfed6ef938d0ee946c92d3b964800deb8a9934226",
+        "bytes": 279982,
+        "width": 2293,
+        "height": 1221
+      },
+      {
+        "url": "files/6fd5c6ee64c7394bd1af6a2f11bfe3605e8dad0f6e642cf70c3a5bb3d3d543ac.png",
+        "sha256": "6fd5c6ee64c7394bd1af6a2f11bfe3605e8dad0f6e642cf70c3a5bb3d3d543ac",
+        "bytes": 394893,
+        "width": 2261,
+        "height": 1522
+      },
+      {
+        "url": "files/4455824b334e0b654c17fafd510881f5347b19f7b29a489bdcbd7ed3f383f108.png",
+        "sha256": "4455824b334e0b654c17fafd510881f5347b19f7b29a489bdcbd7ed3f383f108",
+        "bytes": 354496,
+        "width": 2242,
+        "height": 1564
+      },
+      {
+        "url": "files/039c0ae58dea6d974c68deea41731467c1c7fb0c08785ad14fc11b91c835af3c.png",
+        "sha256": "039c0ae58dea6d974c68deea41731467c1c7fb0c08785ad14fc11b91c835af3c",
+        "bytes": 174955,
+        "width": 2164,
+        "height": 779
+      },
+      {
+        "url": "files/fb4f097db202ffdbc53860d75b58b113d2c8effff8c7eb683ec876cb699d7966.png",
+        "sha256": "fb4f097db202ffdbc53860d75b58b113d2c8effff8c7eb683ec876cb699d7966",
+        "bytes": 239842,
+        "width": 2188,
+        "height": 934
+      },
+      {
+        "url": "files/5b82c0ad154ddfbbf53e46fb05c20d0ecd36381370d0b2b1acda847d3cd6a1c6.png",
+        "sha256": "5b82c0ad154ddfbbf53e46fb05c20d0ecd36381370d0b2b1acda847d3cd6a1c6",
+        "bytes": 337064,
+        "width": 2355,
+        "height": 1679
+      },
+      {
+        "url": "files/0021d5a5c97d6700d5610bd5c4af6d0f761ec05e9417d0f0d6719a7587adc316.png",
+        "sha256": "0021d5a5c97d6700d5610bd5c4af6d0f761ec05e9417d0f0d6719a7587adc316",
+        "bytes": 96460,
+        "width": 1442,
+        "height": 632
+      },
+      {
+        "url": "files/c6b3f9b7ae206c5027173b6c5207a211a7006e72f6d4d69fdeec6bd30175f6d7.png",
+        "sha256": "c6b3f9b7ae206c5027173b6c5207a211a7006e72f6d4d69fdeec6bd30175f6d7",
+        "bytes": 222617,
+        "width": 1943,
+        "height": 1035
+      },
+      {
+        "url": "files/c839636db6021d6748b04b44565094f98c0c26695d395576fab66f85f21dd64f.png",
+        "sha256": "c839636db6021d6748b04b44565094f98c0c26695d395576fab66f85f21dd64f",
+        "bytes": 379851,
+        "width": 2196,
+        "height": 1902
+      },
+      {
+        "url": "files/81a839697a3c4724aaa671cc2a709be5ba163ce9783743f8a3c7971c19eca01b.png",
+        "sha256": "81a839697a3c4724aaa671cc2a709be5ba163ce9783743f8a3c7971c19eca01b",
+        "bytes": 430646,
+        "width": 2355,
+        "height": 1631
+      },
+      {
+        "url": "files/b6ac3ee6980718b4bec00d9947e935be8ce60916b18e5a6e84c54080077a2599.png",
+        "sha256": "b6ac3ee6980718b4bec00d9947e935be8ce60916b18e5a6e84c54080077a2599",
+        "bytes": 383014,
+        "width": 2385,
+        "height": 1363
+      },
+      {
+        "url": "files/84f8f8e3c25a0750cda1fa3194a966bdca21ce9706d07c0f55ed8c8c42d2735d.png",
+        "sha256": "84f8f8e3c25a0750cda1fa3194a966bdca21ce9706d07c0f55ed8c8c42d2735d",
+        "bytes": 477854,
+        "width": 2332,
+        "height": 1790
+      },
+      {
+        "url": "files/bd177054a4dff0dbf8c4e69c2f3e6f3b544f69d284d51fbdccf080641cd66286.png",
+        "sha256": "bd177054a4dff0dbf8c4e69c2f3e6f3b544f69d284d51fbdccf080641cd66286",
+        "bytes": 70163,
+        "width": 2354,
+        "height": 545
+      },
+      {
+        "url": "files/c4a17b4fb6013a9fb7b3d6be1546524c3c461bb6bf30c9b9cb542f5909ffd884.png",
+        "sha256": "c4a17b4fb6013a9fb7b3d6be1546524c3c461bb6bf30c9b9cb542f5909ffd884",
+        "bytes": 174293,
+        "width": 2353,
+        "height": 748
+      },
+      {
+        "url": "files/e94dc577560420bb3c6d8d5aaf7419aad960f89affbd357eb0b9d64e87b561a2.png",
+        "sha256": "e94dc577560420bb3c6d8d5aaf7419aad960f89affbd357eb0b9d64e87b561a2",
+        "bytes": 119866,
+        "width": 2096,
+        "height": 697
+      },
+      {
+        "url": "files/67e529d636b75acc527be7d97f76914be2e598169c506548f88258e9644ead5a.png",
+        "sha256": "67e529d636b75acc527be7d97f76914be2e598169c506548f88258e9644ead5a",
+        "bytes": 252751,
+        "width": 2372,
+        "height": 1123
+      },
+      {
+        "url": "files/e0ac395a3cb6c07422b8d8fc792757ad78673f0988af8afa1d2c32119022a7be.png",
+        "sha256": "e0ac395a3cb6c07422b8d8fc792757ad78673f0988af8afa1d2c32119022a7be",
+        "bytes": 246894,
+        "width": 2359,
+        "height": 934
+      },
+      {
+        "url": "files/88b063b4d919877a42a24cfffd8f1a964e99022ac824a2d5b64147c032560007.png",
+        "sha256": "88b063b4d919877a42a24cfffd8f1a964e99022ac824a2d5b64147c032560007",
+        "bytes": 78746,
+        "width": 2306,
+        "height": 341
+      },
+      {
+        "url": "files/84ec09f35dd345b97aea28d7a3ded5d21a831c945579d103aadd7010f25a4fff.png",
+        "sha256": "84ec09f35dd345b97aea28d7a3ded5d21a831c945579d103aadd7010f25a4fff",
+        "bytes": 432205,
+        "width": 2375,
+        "height": 1737
+      },
+      {
+        "url": "files/b2420e64e38b189527ad4f860d3a1f58a9a006ec36b7a98036a356d5de7a4eca.svg",
+        "sha256": "b2420e64e38b189527ad4f860d3a1f58a9a006ec36b7a98036a356d5de7a4eca",
+        "bytes": 20963
+      },
+      {
+        "url": "files/978c8040788faef4d7b529287275a1b7436b2b8e04199d1b6e05649f3011a45c.svg",
+        "sha256": "978c8040788faef4d7b529287275a1b7436b2b8e04199d1b6e05649f3011a45c",
+        "bytes": 13338
+      },
+      {
+        "url": "files/3baf872b5e69a4823576a7651d4c8e6ea6729510203153c9cc8ff0da7e0fe82c.svg",
+        "sha256": "3baf872b5e69a4823576a7651d4c8e6ea6729510203153c9cc8ff0da7e0fe82c",
+        "bytes": 504582
+      }
+    ],
+    "headings": [
+      {
+        "id": "topic-euler-newton",
+        "name": "欧拉法、隐式迭代与中点法",
+        "level": 1
+      },
+      {
+        "id": "原页-1",
+        "name": "原页 1",
+        "level": 2
+      },
+      {
+        "id": "ode",
+        "name": "ODE",
+        "level": 3
+      },
+      {
+        "id": "newton",
+        "name": "1. Newton",
+        "level": 3
+      },
+      {
+        "id": "euler",
+        "name": "2. Euler",
+        "level": 3
+      },
+      {
+        "id": "原页-2",
+        "name": "原页 2",
+        "level": 2
+      },
+      {
+        "id": "theorem-euler-method-is-convergent",
+        "name": "Theorem: Euler method is convergent",
+        "level": 3
+      },
+      {
+        "id": "e.g.",
+        "name": "e.g.",
+        "level": 3
+      },
+      {
+        "id": "原页-3",
+        "name": "原页 3",
+        "level": 2
+      },
+      {
+        "id": "backward-euler-q1",
+        "name": "Backward Euler: Q1",
+        "level": 3
+      },
+      {
+        "id": "q2-newton-method-to-solve-nonlinear-eqn.",
+        "name": "Q2: Newton method to solve nonlinear eqn.",
+        "level": 3
+      },
+      {
+        "id": "原页-4",
+        "name": "原页 4",
+        "level": 2
+      },
+      {
+        "id": "midpoint-method",
+        "name": "Midpoint method",
+        "level": 3
+      },
+      {
+        "id": "topic-multistep",
+        "name": "插值、多步法与零稳定性",
+        "level": 1
+      },
+      {
+        "id": "原页-5",
+        "name": "原页 5",
+        "level": 2
+      },
+      {
+        "id": "translation",
+        "name": "① Translation",
+        "level": 3
+      },
+      {
+        "id": "scaling",
+        "name": "② Scaling",
+        "level": 3
+      },
+      {
+        "id": "section",
+        "name": "③",
+        "level": 3
+      },
+      {
+        "id": "原页-6",
+        "name": "原页 6",
+        "level": 2
+      },
+      {
+        "id": "general-formulation-of-multistep-methods",
+        "name": "General formulation of multistep methods",
+        "level": 3
+      },
+      {
+        "id": "accuracy-截断误差",
+        "name": "Accuracy: 截断误差",
+        "level": 3
+      },
+      {
+        "id": "construct-generating-polynomial-of-those-coefficients",
+        "name": "Construct generating polynomial of those coefficients",
+        "level": 3
+      },
+      {
+        "id": "原页-7",
+        "name": "原页 7",
+        "level": 2
+      },
+      {
+        "id": "ex1",
+        "name": "Ex1",
+        "level": 3
+      },
+      {
+        "id": "ex2",
+        "name": "Ex2",
+        "level": 3
+      },
+      {
+        "id": "ex3",
+        "name": "Ex3",
+        "level": 3
+      },
+      {
+        "id": "stability",
+        "name": "2. Stability",
+        "level": 3
+      },
+      {
+        "id": "原页-8",
+        "name": "原页 8",
+        "level": 2
+      },
+      {
+        "id": "theorem",
+        "name": "Theorem",
+        "level": 3
+      },
+      {
+        "id": "theorem-1",
+        "name": "Theorem",
+        "level": 3
+      },
+      {
+        "id": "topic-runge-kutta",
+        "name": "单步法与 Runge–Kutta 方法",
+        "level": 1
+      },
+      {
+        "id": "general-formulation-of-one-step-method",
+        "name": "General formulation of one step method",
+        "level": 3
+      },
+      {
+        "id": "原页-9",
+        "name": "原页 9",
+        "level": 2
+      },
+      {
+        "id": "thm",
+        "name": "Thm",
+        "level": 3
+      },
+      {
+        "id": "construction-of-phityh",
+        "name": "Construction of ϕ(t,y,h)",
+        "level": 3
+      },
+      {
+        "id": "原页-10",
+        "name": "原页 10",
+        "level": 2
+      },
+      {
+        "id": "ex",
+        "name": "Ex",
+        "level": 3
+      },
+      {
+        "id": "oder-condition",
+        "name": "Oder condition",
+        "level": 3
+      },
+      {
+        "id": "trucation-error-analysis",
+        "name": "Trucation Error Analysis",
+        "level": 3
+      },
+      {
+        "id": "原页-11",
+        "name": "原页 11",
+        "level": 2
+      },
+      {
+        "id": "topic-absolute-stiff",
+        "name": "绝对稳定性与刚性方程",
+        "level": 1
+      },
+      {
+        "id": "absolutestability",
+        "name": "A(bsolute)–Stability",
+        "level": 3
+      },
+      {
+        "id": "原页-12",
+        "name": "原页 12",
+        "level": 2
+      },
+      {
+        "id": "eulers-method",
+        "name": "Euler’s method",
+        "level": 3
+      },
+      {
+        "id": "implicit-eulers-method",
+        "name": "Implicit Euler’s method",
+        "level": 3
+      },
+      {
+        "id": "implicit-rk-n1",
+        "name": "Implicit RK (N=1)",
+        "level": 3
+      },
+      {
+        "id": "explicit-rk-n2",
+        "name": "Explicit RK (N=2)",
+        "level": 3
+      },
+      {
+        "id": "multistep-method",
+        "name": "Multistep Method",
+        "level": 3
+      },
+      {
+        "id": "原页-13",
+        "name": "原页 13",
+        "level": 2
+      },
+      {
+        "id": "stiff-ode刚性的",
+        "name": "Stiff ODE（刚性的）",
+        "level": 3
+      },
+      {
+        "id": "topic-hamilton-symplectic",
+        "name": "哈密顿系统、保辛格式与不变量",
+        "level": 1
+      },
+      {
+        "id": "hamiltonian-system",
+        "name": "Hamiltonian System",
+        "level": 3
+      },
+      {
+        "id": "n-body-problem",
+        "name": "N-body problem",
+        "level": 3
+      },
+      {
+        "id": "原页-14",
+        "name": "原页 14",
+        "level": 2
+      },
+      {
+        "id": "ex1-1",
+        "name": "Ex1",
+        "level": 3
+      },
+      {
+        "id": "explicit-euler",
+        "name": "(1) Explicit Euler",
+        "level": 3
+      },
+      {
+        "id": "implicit-euler",
+        "name": "(2) Implicit Euler",
+        "level": 3
+      },
+      {
+        "id": "symplectic-euler",
+        "name": "(3) Symplectic Euler",
+        "level": 3
+      },
+      {
+        "id": "implicit-midpoint",
+        "name": "(4) Implicit Midpoint",
+        "level": 3
+      },
+      {
+        "id": "原页-15",
+        "name": "原页 15",
+        "level": 2
+      },
+      {
+        "id": "thm-poincare-hamiltonian-leftrightarrow-symplecticity",
+        "name": "Thm (Poincare): Hamiltonian ⇔ Symplecticity",
+        "level": 3
+      },
+      {
+        "id": "symplectic-numerical-method",
+        "name": "Symplectic Numerical Method",
+        "level": 3
+      },
+      {
+        "id": "thm-rk-method-beginarraycccahlinebtendarray",
+        "name": "Thm: RK method cAbT",
+        "level": 3
+      },
+      {
+        "id": "原页-16",
+        "name": "原页 16",
+        "level": 2
+      },
+      {
+        "id": "quadratic-invariant",
+        "name": "Quadratic Invariant",
+        "level": 3
+      },
+      {
+        "id": "thm-1",
+        "name": "Thm",
+        "level": 3
+      },
+      {
+        "id": "原页-17",
+        "name": "原页 17",
+        "level": 2
+      },
+      {
+        "id": "topic-adaptive-error",
+        "name": "误差控制与自适应步长",
+        "level": 1
+      },
+      {
+        "id": "error-control",
+        "name": "Error control",
+        "level": 3
+      },
+      {
+        "id": "ex-milne-device",
+        "name": "Ex: Milne device",
+        "level": 3
+      },
+      {
+        "id": "原页-18",
+        "name": "原页 18",
+        "level": 2
+      },
+      {
+        "id": "topic-poisson-difference",
+        "name": "Poisson 方程与五点差分",
+        "level": 1
+      },
+      {
+        "id": "原页-19",
+        "name": "原页 19",
+        "level": 2
+      },
+      {
+        "id": "pde-analytical-solution-of-possion-eq.",
+        "name": "PDE: Analytical solution of Possion eq.",
+        "level": 3
+      },
+      {
+        "id": "原页-20",
+        "name": "原页 20",
+        "level": 2
+      },
+      {
+        "id": "tensor-product-structure-of-a_m2",
+        "name": "Tensor product structure of Am(2)",
+        "level": 3
+      },
+      {
+        "id": "原页-21",
+        "name": "原页 21",
+        "level": 2
+      },
+      {
+        "id": "accuracy-of-u_n",
+        "name": "Accuracy of un",
+        "level": 3
+      },
+      {
+        "id": "原页-22",
+        "name": "原页 22",
+        "level": 2
+      },
+      {
+        "id": "topic-fourier-spectral",
+        "name": "Fourier 变换、快速求解与谱方法",
+        "level": 1
+      },
+      {
+        "id": "fourier-transform",
+        "name": "Fourier Transform",
+        "level": 3
+      },
+      {
+        "id": "discrete-data",
+        "name": "Discrete data",
+        "level": 3
+      },
+      {
+        "id": "shannon-sampling-theorem",
+        "name": "Shannon Sampling Theorem",
+        "level": 3
+      },
+      {
+        "id": "原页-23",
+        "name": "原页 23",
+        "level": 2
+      },
+      {
+        "id": "discrete-fourier-transform",
+        "name": "Discrete Fourier Transform",
+        "level": 3
+      },
+      {
+        "id": "fast-fourier-transform-fft",
+        "name": "Fast Fourier Transform (FFT)",
+        "level": 3
+      },
+      {
+        "id": "原页-24",
+        "name": "原页 24",
+        "level": 2
+      },
+      {
+        "id": "butterfly-algorithm",
+        "name": "Butterfly Algorithm",
+        "level": 3
+      },
+      {
+        "id": "fast-sine-transform",
+        "name": "Fast Sine Transform",
+        "level": 3
+      },
+      {
+        "id": "fast-poisson-solver",
+        "name": "Fast Poisson Solver",
+        "level": 3
+      },
+      {
+        "id": "原页-25",
+        "name": "原页 25",
+        "level": 2
+      },
+      {
+        "id": "fast-poisson-solver-1",
+        "name": "Fast Poisson Solver",
+        "level": 3
+      },
+      {
+        "id": "原页-26",
+        "name": "原页 26",
+        "level": 2
+      },
+      {
+        "id": "specture-method-for-pde",
+        "name": "Specture method for PDE",
+        "level": 3
+      },
+      {
+        "id": "topic-variational",
+        "name": "弱形式、能量与变分问题",
+        "level": 1
+      },
+      {
+        "id": "原页-27",
+        "name": "原页 27",
+        "level": 2
+      },
+      {
+        "id": "laxmilgram-thm.",
+        "name": "Lax–Milgram Thm.",
+        "level": 3
+      },
+      {
+        "id": "weierstrass-counter-example",
+        "name": "Weierstrass counter example",
+        "level": 3
+      },
+      {
+        "id": "原页-28",
+        "name": "原页 28",
+        "level": 2
+      },
+      {
+        "id": "poincarefriedrichs-inequality",
+        "name": "Poincare–Friedrichs inequality",
+        "level": 3
+      },
+      {
+        "id": "ritzgalerkin-formulation",
+        "name": "Ritz–Galerkin Formulation",
+        "level": 3
+      },
+      {
+        "id": "topic-fem-1d-error",
+        "name": "一维有限元与误差估计",
+        "level": 1
+      },
+      {
+        "id": "原页-29",
+        "name": "原页 29",
+        "level": 2
+      },
+      {
+        "id": "review",
+        "name": "Review",
+        "level": 3
+      },
+      {
+        "id": "原页-30",
+        "name": "原页 30",
+        "level": 2
+      },
+      {
+        "id": "convergence",
+        "name": "Convergence",
+        "level": 3
+      },
+      {
+        "id": "原页-31",
+        "name": "原页 31",
+        "level": 2
+      },
+      {
+        "id": "topic-fem-2d",
+        "name": "二维 Courant 元与刚度矩阵",
+        "level": 1
+      },
+      {
+        "id": "dim-fem",
+        "name": "2-dim FEM",
+        "level": 3
+      },
+      {
+        "id": "原页-32",
+        "name": "原页 32",
+        "level": 2
+      },
+      {
+        "id": "topic-advection-schemes",
+        "name": "对流方程、线方法与差分格式",
+        "level": 1
+      },
+      {
+        "id": "flux-function",
+        "name": "flux function",
+        "level": 3
+      },
+      {
+        "id": "numerical-methods-for-advection-equation",
+        "name": "Numerical Methods for Advection Equation",
+        "level": 3
+      },
+      {
+        "id": "原页-33",
+        "name": "原页 33",
+        "level": 2
+      },
+      {
+        "id": "method-of-lines",
+        "name": "Method of lines",
+        "level": 3
+      },
+      {
+        "id": "step-1-discrete-in-space-by-central-difference",
+        "name": "Step 1: Discrete in space by central difference",
+        "level": 3
+      },
+      {
+        "id": "step-2-discrete-in-time-by-forward-euler",
+        "name": "Step 2: Discrete in time by Forward Euler",
+        "level": 3
+      },
+      {
+        "id": "原页-34",
+        "name": "原页 34",
+        "level": 2
+      },
+      {
+        "id": "原页-35",
+        "name": "原页 35",
+        "level": 2
+      },
+      {
+        "id": "direct-analysis-for-lax-fredrichs-scheme",
+        "name": "Direct Analysis for Lax-Fredrichs scheme",
+        "level": 3
+      },
+      {
+        "id": "原页-36",
+        "name": "原页 36",
+        "level": 2
+      },
+      {
+        "id": "topic-lax-fourier",
+        "name": "Lax 等价定理与 Fourier 稳定性分析",
+        "level": 1
+      },
+      {
+        "id": "general-theory-of-lax-equivalence",
+        "name": "General Theory of Lax Equivalence",
+        "level": 3
+      },
+      {
+        "id": "原页-37",
+        "name": "原页 37",
+        "level": 2
+      },
+      {
+        "id": "lax-equivalence-thm.",
+        "name": "Lax Equivalence Thm.",
+        "level": 3
+      },
+      {
+        "id": "von-neunmen-analysis-consider-cauthy-problem",
+        "name": "von Neunmen Analysis (Consider Cauthy Problem)",
+        "level": 3
+      },
+      {
+        "id": "原页-38",
+        "name": "原页 38",
+        "level": 2
+      },
+      {
+        "id": "原页-39",
+        "name": "原页 39",
+        "level": 2
+      },
+      {
+        "id": "simple-form",
+        "name": "Simple form",
+        "level": 3
+      },
+      {
+        "id": "topic-modified-equation",
+        "name": "修正方程、迎风格式与数值耗散",
+        "level": 1
+      },
+      {
+        "id": "modified-equation",
+        "name": "Modified Equation",
+        "level": 3
+      },
+      {
+        "id": "原页-40",
+        "name": "原页 40",
+        "level": 2
+      },
+      {
+        "id": "upwind-scheme-a0",
+        "name": "Upwind Scheme (a>0)",
+        "level": 3
+      },
+      {
+        "id": "原页-41",
+        "name": "原页 41",
+        "level": 2
+      },
+      {
+        "id": "laxw-scheme",
+        "name": "Lax–W scheme",
+        "level": 3
+      },
+      {
+        "id": "原页-42",
+        "name": "原页 42",
+        "level": 2
+      },
+      {
+        "id": "leap-frog",
+        "name": "Leap-Frog",
+        "level": 3
+      },
+      {
+        "id": "topic-characteristics-cfl",
+        "name": "特征追踪与 CFL 条件",
+        "level": 1
+      },
+      {
+        "id": "原页-43",
+        "name": "原页 43",
+        "level": 2
+      },
+      {
+        "id": "characteristic-tracing",
+        "name": "Characteristic tracing",
+        "level": 3
+      },
+      {
+        "id": "cfl-condition-courantfriedrichslevy",
+        "name": "CFL condition (Courant–Friedrichs–Levy)",
+        "level": 3
+      },
+      {
+        "id": "原页-44",
+        "name": "原页 44",
+        "level": 2
+      },
+      {
+        "id": "topic-conservation-riemann",
+        "name": "守恒律、Riemann 问题与激波",
+        "level": 1
+      },
+      {
+        "id": "conservation-law",
+        "name": "Conservation law",
+        "level": 3
+      },
+      {
+        "id": "原页-45",
+        "name": "原页 45",
+        "level": 2
+      },
+      {
+        "id": "riemann-problem",
+        "name": "Riemann Problem",
+        "level": 3
+      },
+      {
+        "id": "re-conservation-law5.29",
+        "name": "Re: conservation law5.29",
+        "level": 3
+      },
+      {
+        "id": "原页-46",
+        "name": "原页 46",
+        "level": 2
+      },
+      {
+        "id": "burgers-eq.-conservative-and-non-conservative-form",
+        "name": "Burgers eq.: conservative and non-conservative form",
+        "level": 3
+      },
+      {
+        "id": "topic-conservative-flux",
+        "name": "守恒格式、数值通量与收敛定理",
+        "level": 1
+      },
+      {
+        "id": "conservative-scheme",
+        "name": "Conservative Scheme",
+        "level": 3
+      },
+      {
+        "id": "原页-47",
+        "name": "原页 47",
+        "level": 2
+      },
+      {
+        "id": "lax-w-scheme",
+        "name": "Lax-W scheme",
+        "level": 3
+      },
+      {
+        "id": "laxwendroff-thm",
+        "name": "Lax–Wendroff Thm",
+        "level": 3
+      }
+    ],
+    "page_anchors": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "formula_blocks": 1735
   }
 }
