@@ -46,11 +46,13 @@ function openOriginalImage(source,trigger,label) {
   const close=document.createElement('button');close.type='button';close.textContent='关闭';
   close.addEventListener('click',()=>dialog.close());header.append(title,close);
   const area=document.createElement('div');area.className='source-figure-zoom-area';
-  const image=document.createElement('canvas');image.width=source.naturalWidth||source.width;image.height=source.naturalHeight||source.height;
+  // Native SVG traces stay vector sources; rasterize at 4x for legible small handwritten fragments.
+  const nativeScale=source.classList.contains('source-native-trace')&&/\.svg(?:$|[?#])/i.test(source.currentSrc||source.src)?4:1;
+  const image=document.createElement('canvas');image.width=Math.round((source.naturalWidth||source.width)*nativeScale);image.height=Math.round((source.naturalHeight||source.height)*nativeScale);
   image.setAttribute('role','img');image.setAttribute('aria-label',label);
   const imageContext=image.getContext('2d',{alpha:false});
   imageContext.fillStyle='#fff';imageContext.fillRect(0,0,image.width,image.height);
-  imageContext.drawImage(source,0,0);area.append(image);dialog.append(header,area);
+  imageContext.drawImage(source,0,0,image.width,image.height);area.append(image);dialog.append(header,area);
   const previousOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
   dialog.addEventListener('close',()=>{document.body.style.overflow=previousOverflow;dialog.remove();trigger.focus({preventScroll:true});},{once:true});
   document.body.append(dialog);dialog.showModal();close.focus();
