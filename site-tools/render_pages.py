@@ -247,7 +247,7 @@ def article(docs,r,group,previews,meta,fragment,discovery=None,book=None,chapter
         page,n=re.subn(r'<h2\b[^>]*\bid="'+re.escape(topic_id)+r'"[^>]*>[\s\S]*?</h2>','',page,count=1)
         if n!=1:raise ValueError("Edition topic title missing")
         page=page.replace('<h1>','<h1 id="'+esc(topic_id)+'">',1)
-        page=re.sub(r'<(/?)h([34])\b',lambda m:'<'+m[1]+'h'+str(int(m[2])-1),page)
+        page=re.sub(r'<(/?)h([3-6])\b',lambda m:'<'+m[1]+'h'+str(int(m[2])-1),page)
     filename=chapter["slug"] if chapter else rid
     output=document(title,page,base,True)
     if r.get("preserved_original_answers"):
