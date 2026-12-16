@@ -6626,6 +6626,51 @@
         "pages": 103,
         "source": "files/7fc038255367885f56721758c4677b4c4ee00de57ec200ec2f934307e1c91592.zip"
       }
+    },
+    {
+      "id": "4db441cf1d5cf8a6405e",
+      "title": "复域中的常微分方程 · 原文与独立勘校",
+      "course": "常微分方程",
+      "term": "",
+      "type": "专题报告",
+      "format": "PDF",
+      "ext": ".pdf",
+      "bytes": 322001,
+      "pages": 11,
+      "sha256": "e6ea768f4b5aa129511abc747fac61470f3be0f601cf9177427180f76967e09b",
+      "url": "previews/4db441cf1d5cf8a6405e.pdf",
+      "reviewed": true,
+      "typeset_source_sha256": "34595a8c03b6e2a7275440ba66fc8a1e05643fe181590be7975cc7f95243bfd5",
+      "asset_name": "e6ea768f4b5aa129511abc747fac61470f3be0f601cf9177427180f76967e09b.pdf",
+      "web_reading": "files/351a018524b300a4ccb7d67a2d03d452b9a7278a9a24f00f70bcf73cd3c5ac46.html",
+      "web_images": [],
+      "original_pages": 8,
+      "source_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "personal_originals": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "edition_stylesheet": "complex-ode-report.css",
+      "transcription": {
+        "pdf": "previews/4db441cf1d5cf8a6405e.pdf",
+        "pages": 11,
+        "source": "files/34595a8c03b6e2a7275440ba66fc8a1e05643fe181590be7975cc7f95243bfd5.zip"
+      }
     }
   ],
   "packs": [
@@ -7273,6 +7318,15 @@
         "978c8040788faef4d7b529287275a1b7436b2b8e04199d1b6e05649f3011a45c.svg": "978c8040788faef4d7b529287275a1b7436b2b8e04199d1b6e05649f3011a45c",
         "3baf872b5e69a4823576a7651d4c8e6ea6729510203153c9cc8ff0da7e0fe82c.svg": "3baf872b5e69a4823576a7651d4c8e6ea6729510203153c9cc8ff0da7e0fe82c",
         "c487eb01365138750f3a6d804e00dba02048a4903a0709abc1895a3aabaa7ba9.html": "c487eb01365138750f3a6d804e00dba02048a4903a0709abc1895a3aabaa7ba9"
+      }
+    },
+    {
+      "name": "complex-ode-report-ae9868bf4df6a3db.zip",
+      "sha": "ae9868bf4df6a3dbd5978b186d166a851aa008b983a3d778654e60e66c1c625b",
+      "members": {
+        "e6ea768f4b5aa129511abc747fac61470f3be0f601cf9177427180f76967e09b.pdf": "e6ea768f4b5aa129511abc747fac61470f3be0f601cf9177427180f76967e09b",
+        "34595a8c03b6e2a7275440ba66fc8a1e05643fe181590be7975cc7f95243bfd5.zip": "34595a8c03b6e2a7275440ba66fc8a1e05643fe181590be7975cc7f95243bfd5",
+        "351a018524b300a4ccb7d67a2d03d452b9a7278a9a24f00f70bcf73cd3c5ac46.html": "351a018524b300a4ccb7d67a2d03d452b9a7278a9a24f00f70bcf73cd3c5ac46"
       }
     }
   ]

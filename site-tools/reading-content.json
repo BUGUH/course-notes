@@ -13380,5 +13380,134 @@
       47
     ],
     "formula_blocks": 1735
+  },
+  "4db441cf1d5cf8a6405e": {
+    "source_sha256": "34595a8c03b6e2a7275440ba66fc8a1e05643fe181590be7975cc7f95243bfd5",
+    "digest": "351a018524b300a4ccb7d67a2d03d452b9a7278a9a24f00f70bcf73cd3c5ac46",
+    "images": [],
+    "headings": [
+      {
+        "id": "复域中常微分方程解的基本性质",
+        "name": "复域中常微分方程解的基本性质",
+        "level": 1
+      },
+      {
+        "id": "实域中解的存在唯一性压缩原理",
+        "name": "实域中解的存在唯一性：压缩原理",
+        "level": 2
+      },
+      {
+        "id": "复域中解存在唯一性证明中的一些差别",
+        "name": "复域中解存在唯一性证明中的一些差别",
+        "level": 2
+      },
+      {
+        "id": "复域中解的解析性",
+        "name": "复域中解的解析性",
+        "level": 2
+      },
+      {
+        "id": "低阶方程的frobenius方法",
+        "name": "低阶方程的Frobenius方法",
+        "level": 1
+      },
+      {
+        "id": "从一阶方程引入",
+        "name": "从一阶方程引入",
+        "level": 2
+      },
+      {
+        "id": "求二阶方程正则解frobenius方法",
+        "name": "求二阶方程正则解：Frobenius方法",
+        "level": 2
+      },
+      {
+        "id": "解特殊的复域常微分方程",
+        "name": "解特殊的复域常微分方程",
+        "level": 1
+      },
+      {
+        "id": "euler方程",
+        "name": "Euler方程",
+        "level": 2
+      },
+      {
+        "id": "bessel方程",
+        "name": "Bessel方程",
+        "level": 2
+      },
+      {
+        "id": "超几何函数和合流超几何函数",
+        "name": "超几何函数和合流超几何函数",
+        "level": 2
+      },
+      {
+        "id": "original-references",
+        "name": "References",
+        "level": 1
+      },
+      {
+        "id": "迁移勘校独立说明",
+        "name": "迁移勘校（独立说明）",
+        "level": 1
+      },
+      {
+        "id": "原第1页单点可微与解析",
+        "name": "原第1页：单点可微与解析",
+        "level": 2
+      },
+      {
+        "id": "原第2页实域压缩法的记号与前提",
+        "name": "原第2页：实域压缩法的记号与前提",
+        "level": 2
+      },
+      {
+        "id": "原第2页复域迭代与形式级数",
+        "name": "原第2页：复域迭代与形式级数",
+        "level": 2
+      },
+      {
+        "id": "原第3页riccati递推",
+        "name": "原第3页：Riccati递推",
+        "level": 2
+      },
+      {
+        "id": "原第3至4页laurent分类与一阶方程",
+        "name": "原第3至4页：Laurent分类与一阶方程",
+        "level": 2
+      },
+      {
+        "id": "原第4至5页frobenius的范围与整数差情形",
+        "name": "原第4至5页：Frobenius的范围与整数差情形",
+        "level": 2
+      },
+      {
+        "id": "原第6页euler方程的单值性与记号",
+        "name": "原第6页：Euler方程的单值性与记号",
+        "level": 2
+      },
+      {
+        "id": "原第6页bessel系数",
+        "name": "原第6页：Bessel系数",
+        "level": 2
+      },
+      {
+        "id": "原第7页第二类bessel与wronskian",
+        "name": "原第7页：第二类Bessel与Wronskian",
+        "level": 2
+      },
+      {
+        "id": "原第7至8页超几何与kummer函数",
+        "name": "原第7至8页：超几何与Kummer函数",
+        "level": 2
+      },
+      {
+        "id": "校核链接与七项原参考分列",
+        "name": "校核链接（与七项原参考分列）",
+        "level": 2
+      }
+    ],
+    "page_anchors": [],
+    "formula_blocks": 303
   }
 }
