@@ -13509,5 +13509,139 @@
     ],
     "page_anchors": [],
     "formula_blocks": 303
+  },
+  "151c0ef2cc787161c713": {
+    "source_sha256": "5be81cf2e11591421e87506846e7987a3f3b367a5b160071a80cf400b8cf8571",
+    "digest": "c275c93157ba70e41ab169f1e90750fcb2f795daca980c0f604fdd1c34c0a1bd",
+    "images": [],
+    "headings": [
+      {
+        "id": "abstract",
+        "name": "Abstract",
+        "level": 1
+      },
+      {
+        "id": "引入",
+        "name": "引入",
+        "level": 1
+      },
+      {
+        "id": "weierstrass逼近定理",
+        "name": "Weierstrass逼近定理",
+        "level": 1
+      },
+      {
+        "id": "bernstein的函数构造证明与概率论思想",
+        "name": "Bernstein的函数构造证明与概率论思想",
+        "level": 2
+      },
+      {
+        "id": "rutin的函数构造证明与卷积思想",
+        "name": "Rutin的函数构造证明与卷积思想",
+        "level": 2
+      },
+      {
+        "id": "定理的应用证明wely准则",
+        "name": "定理的应用：证明Wely准则",
+        "level": 2
+      },
+      {
+        "id": "stone-weierstrass定理",
+        "name": "Stone-Weierstrass定理",
+        "level": 1
+      },
+      {
+        "id": "定义及stone-weierstrass定理的内容",
+        "name": "定义及Stone-Weierstrass定理的内容",
+        "level": 2
+      },
+      {
+        "id": "stone-weierstrass定理的证明",
+        "name": "Stone-Weierstrass定理的证明",
+        "level": 2
+      },
+      {
+        "id": "拓扑的视角连续代数与stone-weierstrass定理",
+        "name": "拓扑的视角：连续代数与Stone-Weierstrass定理",
+        "level": 1
+      },
+      {
+        "id": "连续函数代数",
+        "name": "连续函数代数",
+        "level": 2
+      },
+      {
+        "id": "紧hausdorff空间的-stone-weierstrass-定理的几种重述",
+        "name": "紧Hausdorff空间的 Stone-Weierstrass 定理的几种重述",
+        "level": 2
+      },
+      {
+        "id": "复值函数的stone-weierstrass定理",
+        "name": "复值函数的Stone-Weierstrass定理",
+        "level": 2
+      },
+      {
+        "id": "lch空间的stone-weierstrass定理",
+        "name": "LCH空间的Stone-Weierstrass定理",
+        "level": 2
+      },
+      {
+        "id": "original-references",
+        "name": "References",
+        "level": 1
+      },
+      {
+        "id": "迁移勘校独立说明",
+        "name": "迁移勘校（独立说明）",
+        "level": 1
+      },
+      {
+        "id": "原第2至3页bernstein估计与概率解释",
+        "name": "原第2至3页：Bernstein估计与概率解释",
+        "level": 2
+      },
+      {
+        "id": "原第3页卷积构造的定义域缺口",
+        "name": "原第3页：卷积构造的定义域缺口",
+        "level": 2
+      },
+      {
+        "id": "原第4至5页好核fourier求和与poisson核",
+        "name": "原第4至5页：好核、Fourier求和与Poisson核",
+        "level": 2
+      },
+      {
+        "id": "原第5至6页均等分布与weyl准则",
+        "name": "原第5至6页：均等分布与Weyl准则",
+        "level": 2
+      },
+      {
+        "id": "原第7页分离点与两点插值",
+        "name": "原第7页：分离点与两点插值",
+        "level": 2
+      },
+      {
+        "id": "原第8页绝对值与最大最小证明",
+        "name": "原第8页：绝对值与最大最小证明",
+        "level": 2
+      },
+      {
+        "id": "原第9至10页拓扑版本与闭包下标",
+        "name": "原第9至10页：拓扑版本与闭包下标",
+        "level": 2
+      },
+      {
+        "id": "原第11至12页复值自伴与局部紧版本",
+        "name": "原第11至12页：复值、自伴与局部紧版本",
+        "level": 2
+      },
+      {
+        "id": "来源校核范围与八项原参考分列",
+        "name": "来源校核范围（与八项原参考分列）",
+        "level": 2
+      }
+    ],
+    "page_anchors": [],
+    "formula_blocks": 583
   }
 }

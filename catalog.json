@@ -6671,6 +6671,59 @@
         "pages": 11,
         "source": "files/34595a8c03b6e2a7275440ba66fc8a1e05643fe181590be7975cc7f95243bfd5.zip"
       }
+    },
+    {
+      "id": "151c0ef2cc787161c713",
+      "title": "Stone–Weierstrass 定理 · 原文与独立勘校",
+      "course": "数学分析",
+      "term": "",
+      "type": "专题报告",
+      "format": "PDF",
+      "ext": ".pdf",
+      "bytes": 404490,
+      "pages": 15,
+      "sha256": "ae552c8b79c9224de5e97bbaeffeef656fa08bb6960440e59c13d6b2d97c2a9a",
+      "url": "previews/151c0ef2cc787161c713.pdf",
+      "reviewed": true,
+      "typeset_source_sha256": "5be81cf2e11591421e87506846e7987a3f3b367a5b160071a80cf400b8cf8571",
+      "asset_name": "ae552c8b79c9224de5e97bbaeffeef656fa08bb6960440e59c13d6b2d97c2a9a.pdf",
+      "web_reading": "files/c275c93157ba70e41ab169f1e90750fcb2f795daca980c0f604fdd1c34c0a1bd.html",
+      "web_images": [],
+      "original_pages": 12,
+      "source_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "personal_originals": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "edition_stylesheet": "stone-weierstrass-report.css",
+      "transcription": {
+        "pdf": "previews/151c0ef2cc787161c713.pdf",
+        "pages": 15,
+        "source": "files/5be81cf2e11591421e87506846e7987a3f3b367a5b160071a80cf400b8cf8571.zip"
+      }
     }
   ],
   "packs": [
@@ -7327,6 +7380,15 @@
         "e6ea768f4b5aa129511abc747fac61470f3be0f601cf9177427180f76967e09b.pdf": "e6ea768f4b5aa129511abc747fac61470f3be0f601cf9177427180f76967e09b",
         "34595a8c03b6e2a7275440ba66fc8a1e05643fe181590be7975cc7f95243bfd5.zip": "34595a8c03b6e2a7275440ba66fc8a1e05643fe181590be7975cc7f95243bfd5",
         "351a018524b300a4ccb7d67a2d03d452b9a7278a9a24f00f70bcf73cd3c5ac46.html": "351a018524b300a4ccb7d67a2d03d452b9a7278a9a24f00f70bcf73cd3c5ac46"
+      }
+    },
+    {
+      "name": "stone-weierstrass-report-92c0c32ed2a6a7ed.zip",
+      "sha": "92c0c32ed2a6a7ed3c2a85d5e8146ad4d16456e74935934ad2ebc1bc128e6f21",
+      "members": {
+        "ae552c8b79c9224de5e97bbaeffeef656fa08bb6960440e59c13d6b2d97c2a9a.pdf": "ae552c8b79c9224de5e97bbaeffeef656fa08bb6960440e59c13d6b2d97c2a9a",
+        "5be81cf2e11591421e87506846e7987a3f3b367a5b160071a80cf400b8cf8571.zip": "5be81cf2e11591421e87506846e7987a3f3b367a5b160071a80cf400b8cf8571",
+        "c275c93157ba70e41ab169f1e90750fcb2f795daca980c0f604fdd1c34c0a1bd.html": "c275c93157ba70e41ab169f1e90750fcb2f795daca980c0f604fdd1c34c0a1bd"
       }
     }
   ]
