@@ -13935,5 +13935,146 @@
     ],
     "page_anchors": [],
     "formula_blocks": 302
+  },
+  "e4c4ed53d923bbc7ddb7": {
+    "source_sha256": "89d03629bfa9f2da9f7063415b6d1e305a3f7bb818be2a3c61ff4b3214771692",
+    "digest": "6686ef5dcbd2a1d449ff35d2cc717a89659dcf0a066f401d2b290ce07e426acd",
+    "images": [
+      {
+        "source_member": "K2_1.png",
+        "url": "files/de5fc7cfb62d75987aa0a60dfa1e8d2faf1e6b8e3f6d19347706f3371a22a433.png",
+        "sha256": "de5fc7cfb62d75987aa0a60dfa1e8d2faf1e6b8e3f6d19347706f3371a22a433",
+        "bytes": 69008,
+        "width": 1200,
+        "height": 600,
+        "PDF_page": 2,
+        "kind": "original_PNG",
+        "figure": 1,
+        "display_width_em": 40
+      },
+      {
+        "source_member": "K2_1_Riemann.png",
+        "url": "files/fa5c513f4cd7b1dd2f4b474b6a899ced35f0fe1364ce1e13d9900cf1b958ffd1.png",
+        "sha256": "fa5c513f4cd7b1dd2f4b474b6a899ced35f0fe1364ce1e13d9900cf1b958ffd1",
+        "bytes": 53406,
+        "width": 1200,
+        "height": 600,
+        "PDF_page": 2,
+        "kind": "original_PNG",
+        "figure": 2,
+        "display_width_em": 40
+      },
+      {
+        "source_member": "K10.png",
+        "url": "files/8d39fd69f2a5ac89ad327496afd5751221bbdcaa2692cb5bd697f778c35e0f72.png",
+        "sha256": "8d39fd69f2a5ac89ad327496afd5751221bbdcaa2692cb5bd697f778c35e0f72",
+        "bytes": 61433,
+        "width": 1200,
+        "height": 600,
+        "PDF_page": 3,
+        "kind": "original_PNG",
+        "figure": 3,
+        "display_width_em": 40
+      }
+    ],
+    "headings": [
+      {
+        "id": "方程通量与离散格式",
+        "name": "方程、通量与离散格式",
+        "level": 1
+      },
+      {
+        "id": "初值步长与数值图",
+        "name": "初值、步长与数值图",
+        "level": 1
+      },
+      {
+        "id": "原程序",
+        "name": "原程序",
+        "level": 1
+      },
+      {
+        "id": "迁移勘校与原文分列",
+        "name": "迁移勘校（与原文分列）",
+        "level": 1
+      },
+      {
+        "id": "w01-原第1至4页范围与日期",
+        "name": "W01 · 原第1至4页：范围与日期",
+        "level": 2
+      },
+      {
+        "id": "w02-原第13页速度更新与守恒变量不一致",
+        "name": "W02 · 原第1、3页：速度更新与守恒变量不一致",
+        "level": 2
+      },
+      {
+        "id": "w03-原第3页原程序断行不能直接编译",
+        "name": "W03 · 原第3页：原程序断行不能直接编译",
+        "level": 2
+      },
+      {
+        "id": "w04-原第1页llf耗散系数的约定",
+        "name": "W04 · 原第1页：LLF耗散系数的约定",
+        "level": 2
+      },
+      {
+        "id": "w05-原第1页局部通量与经典lf格式的区别",
+        "name": "W05 · 原第1页：局部通量与经典LF格式的区别",
+        "level": 2
+      },
+      {
+        "id": "w06-原第13页固定端点不等于无流边界",
+        "name": "W06 · 原第1、3页：固定端点不等于无流边界",
+        "level": 2
+      },
+      {
+        "id": "w07-原第1页黎曼初值与边界条件",
+        "name": "W07 · 原第1页：黎曼初值与边界条件",
+        "level": 2
+      },
+      {
+        "id": "w08-原第1页cfl估计的已核范围",
+        "name": "W08 · 原第1页：CFL估计的已核范围",
+        "level": 2
+      },
+      {
+        "id": "w09-原第3至4页坐标网格与步长不一致",
+        "name": "W09 · 原第3至4页：坐标网格与步长不一致",
+        "level": 2
+      },
+      {
+        "id": "w10-原第3至4页浮点时间循环的终点",
+        "name": "W10 · 原第3至4页：浮点时间循环的终点",
+        "level": 2
+      },
+      {
+        "id": "w11-原第1至2页平滑不能代替精度或收敛验证",
+        "name": "W11 · 原第1至2页：平滑不能代替精度或收敛验证",
+        "level": 2
+      },
+      {
+        "id": "w12-原第2至4页三幅图与生成程序的对应",
+        "name": "W12 · 原第2至4页：三幅图与生成程序的对应",
+        "level": 2
+      },
+      {
+        "id": "w13-原第1至4页原题与原解的边界",
+        "name": "W13 · 原第1至4页：原题与原解的边界",
+        "level": 2
+      },
+      {
+        "id": "w14-本次独立核对所用公开入口",
+        "name": "W14 · 本次独立核对所用公开入口",
+        "level": 2
+      },
+      {
+        "id": "w15-原第1页状态集合与正水深的记号边界",
+        "name": "W15 · 原第1页：状态集合与正水深的记号边界",
+        "level": 2
+      }
+    ],
+    "page_anchors": [],
+    "formula_blocks": 68
   }
 }

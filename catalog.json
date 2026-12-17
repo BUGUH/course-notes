@@ -6843,6 +6843,80 @@
         "pages": 8,
         "source": "files/898413795d1192477bb1ece40eb6767996e243ccd7173265d8fc1a6d7195cc3c.zip"
       }
+    },
+    {
+      "id": "e4c4ed53d923bbc7ddb7",
+      "title": "科学计算作业：浅水方程 · 原文与独立勘校",
+      "course": "科学计算",
+      "term": "",
+      "type": "作业",
+      "format": "PDF",
+      "ext": ".pdf",
+      "bytes": 441887,
+      "pages": 10,
+      "sha256": "3ecc4e340bfc4adc203095c1282d1a10d3676c78bafa934146715f96d5993aff",
+      "url": "previews/e4c4ed53d923bbc7ddb7.pdf",
+      "reviewed": true,
+      "typeset_source_sha256": "89d03629bfa9f2da9f7063415b6d1e305a3f7bb818be2a3c61ff4b3214771692",
+      "asset_name": "3ecc4e340bfc4adc203095c1282d1a10d3676c78bafa934146715f96d5993aff.pdf",
+      "web_reading": "files/6686ef5dcbd2a1d449ff35d2cc717a89659dcf0a066f401d2b290ce07e426acd.html",
+      "web_images": [
+        {
+          "source_member": "K2_1.png",
+          "url": "files/de5fc7cfb62d75987aa0a60dfa1e8d2faf1e6b8e3f6d19347706f3371a22a433.png",
+          "sha256": "de5fc7cfb62d75987aa0a60dfa1e8d2faf1e6b8e3f6d19347706f3371a22a433",
+          "bytes": 69008,
+          "width": 1200,
+          "height": 600,
+          "PDF_page": 2,
+          "kind": "original_PNG",
+          "figure": 1,
+          "display_width_em": 40
+        },
+        {
+          "source_member": "K2_1_Riemann.png",
+          "url": "files/fa5c513f4cd7b1dd2f4b474b6a899ced35f0fe1364ce1e13d9900cf1b958ffd1.png",
+          "sha256": "fa5c513f4cd7b1dd2f4b474b6a899ced35f0fe1364ce1e13d9900cf1b958ffd1",
+          "bytes": 53406,
+          "width": 1200,
+          "height": 600,
+          "PDF_page": 2,
+          "kind": "original_PNG",
+          "figure": 2,
+          "display_width_em": 40
+        },
+        {
+          "source_member": "K10.png",
+          "url": "files/8d39fd69f2a5ac89ad327496afd5751221bbdcaa2692cb5bd697f778c35e0f72.png",
+          "sha256": "8d39fd69f2a5ac89ad327496afd5751221bbdcaa2692cb5bd697f778c35e0f72",
+          "bytes": 61433,
+          "width": 1200,
+          "height": 600,
+          "PDF_page": 3,
+          "kind": "original_PNG",
+          "figure": 3,
+          "display_width_em": 40
+        }
+      ],
+      "original_pages": 4,
+      "source_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "personal_originals": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "edition_stylesheet": "shallow-water-report.css",
+      "transcription": {
+        "pdf": "previews/e4c4ed53d923bbc7ddb7.pdf",
+        "pages": 10,
+        "source": "files/89d03629bfa9f2da9f7063415b6d1e305a3f7bb818be2a3c61ff4b3214771692.zip"
+      }
     }
   ],
   "packs": [
@@ -7530,6 +7604,18 @@
         "f5f0f36e20c70237d4793b1cbe8bc5f27488f91bbb2bce4a0c33fc8017a89e68.pdf": "f5f0f36e20c70237d4793b1cbe8bc5f27488f91bbb2bce4a0c33fc8017a89e68",
         "898413795d1192477bb1ece40eb6767996e243ccd7173265d8fc1a6d7195cc3c.zip": "898413795d1192477bb1ece40eb6767996e243ccd7173265d8fc1a6d7195cc3c",
         "b87f9b7550158713a7f42fc7b0db991d69de7b24fc87f59cae7eaff366526994.html": "b87f9b7550158713a7f42fc7b0db991d69de7b24fc87f59cae7eaff366526994"
+      }
+    },
+    {
+      "name": "shallow-water-report-02c1ec80a3253d55.zip",
+      "sha": "02c1ec80a3253d55fafcc4baf901b533d2ec763a10ffc37ef0c4b124e61dc152",
+      "members": {
+        "3ecc4e340bfc4adc203095c1282d1a10d3676c78bafa934146715f96d5993aff.pdf": "3ecc4e340bfc4adc203095c1282d1a10d3676c78bafa934146715f96d5993aff",
+        "89d03629bfa9f2da9f7063415b6d1e305a3f7bb818be2a3c61ff4b3214771692.zip": "89d03629bfa9f2da9f7063415b6d1e305a3f7bb818be2a3c61ff4b3214771692",
+        "6686ef5dcbd2a1d449ff35d2cc717a89659dcf0a066f401d2b290ce07e426acd.html": "6686ef5dcbd2a1d449ff35d2cc717a89659dcf0a066f401d2b290ce07e426acd",
+        "de5fc7cfb62d75987aa0a60dfa1e8d2faf1e6b8e3f6d19347706f3371a22a433.png": "de5fc7cfb62d75987aa0a60dfa1e8d2faf1e6b8e3f6d19347706f3371a22a433",
+        "fa5c513f4cd7b1dd2f4b474b6a899ced35f0fe1364ce1e13d9900cf1b958ffd1.png": "fa5c513f4cd7b1dd2f4b474b6a899ced35f0fe1364ce1e13d9900cf1b958ffd1",
+        "8d39fd69f2a5ac89ad327496afd5751221bbdcaa2692cb5bd697f778c35e0f72.png": "8d39fd69f2a5ac89ad327496afd5751221bbdcaa2692cb5bd697f778c35e0f72"
       }
     }
   ]
