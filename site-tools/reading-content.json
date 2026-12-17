@@ -13643,5 +13643,163 @@
     ],
     "page_anchors": [],
     "formula_blocks": 583
+  },
+  "7b07330a58ef0f7d582d": {
+    "source_sha256": "e72a1d324db8b5c71d9f418f73b761a62c2016b6d8c5adf2910a49656d605725",
+    "digest": "314a2741391de0df62c5746bfe2896295e1ab0937500f4b42bb2dba97e11e0c5",
+    "images": [
+      {
+        "url": "files/2aa751c69bafe35e2f5290a94280806c12c5979ff6a4e9024bff6be2b0655a1c.png",
+        "sha256": "2aa751c69bafe35e2f5290a94280806c12c5979ff6a4e9024bff6be2b0655a1c",
+        "bytes": 28523,
+        "width": 624,
+        "height": 438
+      },
+      {
+        "url": "files/3cdf65c87b5ce790e5e17b95315b059223fd08ddc433fa12af5b2b61793531fa.png",
+        "sha256": "3cdf65c87b5ce790e5e17b95315b059223fd08ddc433fa12af5b2b61793531fa",
+        "bytes": 24542,
+        "width": 615,
+        "height": 432
+      },
+      {
+        "url": "files/d19b2817fa8b35e65c5f7c0df816e4ebbc515c6450e20067d0c1cf3b22867298.png",
+        "sha256": "d19b2817fa8b35e65c5f7c0df816e4ebbc515c6450e20067d0c1cf3b22867298",
+        "bytes": 25750,
+        "width": 615,
+        "height": 439
+      },
+      {
+        "url": "files/2b204a52bac160518c4d015f90dbd271803dc112bdc648714ea694c8195634f7.png",
+        "sha256": "2b204a52bac160518c4d015f90dbd271803dc112bdc648714ea694c8195634f7",
+        "bytes": 29941,
+        "width": 579,
+        "height": 459
+      }
+    ],
+    "headings": [
+      {
+        "id": "引言",
+        "name": "1 引言",
+        "level": 1
+      },
+      {
+        "id": "deeponet的架构和分析框架",
+        "name": "2 DeepONet的架构和分析框架",
+        "level": 1
+      },
+      {
+        "id": "deeponet的架构",
+        "name": "2.1 DeepONet的架构",
+        "level": 2
+      },
+      {
+        "id": "通用近似定理和算子分析框架",
+        "name": "2.2 通用近似定理和算子分析框架",
+        "level": 2
+      },
+      {
+        "id": "关于deeponet的理论计算",
+        "name": "3 关于DeepONet的理论计算",
+        "level": 1
+      },
+      {
+        "id": "deeponet传感器数量的计算",
+        "name": "3.1 DeepONet传感器数量的计算",
+        "level": 2
+      },
+      {
+        "id": "deeponet-对-hölder-连续算子的误差",
+        "name": "3.2 DeepONet 对 Hölder 连续算子的误差",
+        "level": 2
+      },
+      {
+        "id": "burgers-方程中解算子的误差估计",
+        "name": "3.3 Burgers 方程中解算子的误差估计",
+        "level": 2
+      },
+      {
+        "id": "收敛性和稳定性的实验",
+        "name": "4 收敛性和稳定性的实验",
+        "level": 1
+      },
+      {
+        "id": "original-references",
+        "name": "References",
+        "level": 1
+      },
+      {
+        "id": "迁移勘校与原文分列",
+        "name": "迁移勘校（与原文分列）",
+        "level": 1
+      },
+      {
+        "id": "d01-原第1至3页架构记号与空间",
+        "name": "D01 · 原第1至3页：架构、记号与空间",
+        "level": 2
+      },
+      {
+        "id": "d02-原第3页lp-点值与插值",
+        "name": "D02 · 原第3页：Lp 点值与插值",
+        "level": 2
+      },
+      {
+        "id": "d03-原第4页传感器定理与矩阵维数",
+        "name": "D03 · 原第4页：传感器定理与矩阵维数",
+        "level": 2
+      },
+      {
+        "id": "d04-原第5至6页一般误差估计的条件",
+        "name": "D04 · 原第5至6页：一般误差估计的条件",
+        "level": 2
+      },
+      {
+        "id": "d05-原第6页复杂度配方与重采样",
+        "name": "D05 · 原第6页：复杂度配方与重采样",
+        "level": 2
+      },
+      {
+        "id": "d06-原第7页周期均值与作用范围",
+        "name": "D06 · 原第7页：周期均值与作用范围",
+        "level": 2
+      },
+      {
+        "id": "d07-原第7至8页两个不同的近似算子",
+        "name": "D07 · 原第7至8页：两个不同的近似算子",
+        "level": 2
+      },
+      {
+        "id": "d08-原第8至9页按字面算子核对统一误差界",
+        "name": "D08 · 原第8至9页：按字面算子核对统一误差界",
+        "level": 2
+      },
+      {
+        "id": "d09-原第8页积分和误差恒等式",
+        "name": "D09 · 原第8页：积分和误差恒等式",
+        "level": 2
+      },
+      {
+        "id": "d10-原第8至9页导数阶数与稳定性推断",
+        "name": "D10 · 原第8至9页：导数阶数与稳定性推断",
+        "level": 2
+      },
+      {
+        "id": "d11-原第9至10页原图与实验结论",
+        "name": "D11 · 原第9至10页：原图与实验结论",
+        "level": 2
+      },
+      {
+        "id": "d12-原第10至11页原参考与本次阅读范围",
+        "name": "D12 · 原第10至11页：原参考与本次阅读范围",
+        "level": 2
+      },
+      {
+        "id": "d13-原第3及7至9页积分变量与网络参数的量词",
+        "name": "D13 · 原第3及7至9页：积分变量与网络参数的量词",
+        "level": 2
+      }
+    ],
+    "page_anchors": [],
+    "formula_blocks": 488
   }
 }

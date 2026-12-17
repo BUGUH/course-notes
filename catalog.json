@@ -6724,6 +6724,86 @@
         "pages": 15,
         "source": "files/5be81cf2e11591421e87506846e7987a3f3b367a5b160071a80cf400b8cf8571.zip"
       }
+    },
+    {
+      "id": "7b07330a58ef0f7d582d",
+      "title": "以 Burgers 方程为例探究 DeepONet 的架构与性质 · 原文与独立勘校",
+      "course": "微分方程数值解",
+      "term": "",
+      "type": "大作业",
+      "format": "PDF",
+      "ext": ".pdf",
+      "bytes": 540358,
+      "pages": 16,
+      "sha256": "c65e05ae21b4fcb99e456510d4303a8933d41c4fd8f8d691bbc2127e1ccaabe3",
+      "url": "previews/7b07330a58ef0f7d582d.pdf",
+      "reviewed": true,
+      "typeset_source_sha256": "e72a1d324db8b5c71d9f418f73b761a62c2016b6d8c5adf2910a49656d605725",
+      "asset_name": "c65e05ae21b4fcb99e456510d4303a8933d41c4fd8f8d691bbc2127e1ccaabe3.pdf",
+      "web_reading": "files/314a2741391de0df62c5746bfe2896295e1ab0937500f4b42bb2dba97e11e0c5.html",
+      "web_images": [
+        {
+          "url": "files/2aa751c69bafe35e2f5290a94280806c12c5979ff6a4e9024bff6be2b0655a1c.png",
+          "sha256": "2aa751c69bafe35e2f5290a94280806c12c5979ff6a4e9024bff6be2b0655a1c",
+          "bytes": 28523,
+          "width": 624,
+          "height": 438
+        },
+        {
+          "url": "files/3cdf65c87b5ce790e5e17b95315b059223fd08ddc433fa12af5b2b61793531fa.png",
+          "sha256": "3cdf65c87b5ce790e5e17b95315b059223fd08ddc433fa12af5b2b61793531fa",
+          "bytes": 24542,
+          "width": 615,
+          "height": 432
+        },
+        {
+          "url": "files/d19b2817fa8b35e65c5f7c0df816e4ebbc515c6450e20067d0c1cf3b22867298.png",
+          "sha256": "d19b2817fa8b35e65c5f7c0df816e4ebbc515c6450e20067d0c1cf3b22867298",
+          "bytes": 25750,
+          "width": 615,
+          "height": 439
+        },
+        {
+          "url": "files/2b204a52bac160518c4d015f90dbd271803dc112bdc648714ea694c8195634f7.png",
+          "sha256": "2b204a52bac160518c4d015f90dbd271803dc112bdc648714ea694c8195634f7",
+          "bytes": 29941,
+          "width": 579,
+          "height": 459
+        }
+      ],
+      "original_pages": 11,
+      "source_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "personal_originals": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "edition_stylesheet": "deeponet-burgers-report.css",
+      "transcription": {
+        "pdf": "previews/7b07330a58ef0f7d582d.pdf",
+        "pages": 16,
+        "source": "files/e72a1d324db8b5c71d9f418f73b761a62c2016b6d8c5adf2910a49656d605725.zip"
+      }
     }
   ],
   "packs": [
@@ -7389,6 +7469,19 @@
         "ae552c8b79c9224de5e97bbaeffeef656fa08bb6960440e59c13d6b2d97c2a9a.pdf": "ae552c8b79c9224de5e97bbaeffeef656fa08bb6960440e59c13d6b2d97c2a9a",
         "5be81cf2e11591421e87506846e7987a3f3b367a5b160071a80cf400b8cf8571.zip": "5be81cf2e11591421e87506846e7987a3f3b367a5b160071a80cf400b8cf8571",
         "c275c93157ba70e41ab169f1e90750fcb2f795daca980c0f604fdd1c34c0a1bd.html": "c275c93157ba70e41ab169f1e90750fcb2f795daca980c0f604fdd1c34c0a1bd"
+      }
+    },
+    {
+      "name": "deeponet-burgers-report-769c46096b1de9b1.zip",
+      "sha": "769c46096b1de9b17af5f22e27713f2296bc9b7b17866ed8f259371cf5f08fac",
+      "members": {
+        "c65e05ae21b4fcb99e456510d4303a8933d41c4fd8f8d691bbc2127e1ccaabe3.pdf": "c65e05ae21b4fcb99e456510d4303a8933d41c4fd8f8d691bbc2127e1ccaabe3",
+        "e72a1d324db8b5c71d9f418f73b761a62c2016b6d8c5adf2910a49656d605725.zip": "e72a1d324db8b5c71d9f418f73b761a62c2016b6d8c5adf2910a49656d605725",
+        "314a2741391de0df62c5746bfe2896295e1ab0937500f4b42bb2dba97e11e0c5.html": "314a2741391de0df62c5746bfe2896295e1ab0937500f4b42bb2dba97e11e0c5",
+        "2aa751c69bafe35e2f5290a94280806c12c5979ff6a4e9024bff6be2b0655a1c.png": "2aa751c69bafe35e2f5290a94280806c12c5979ff6a4e9024bff6be2b0655a1c",
+        "3cdf65c87b5ce790e5e17b95315b059223fd08ddc433fa12af5b2b61793531fa.png": "3cdf65c87b5ce790e5e17b95315b059223fd08ddc433fa12af5b2b61793531fa",
+        "d19b2817fa8b35e65c5f7c0df816e4ebbc515c6450e20067d0c1cf3b22867298.png": "d19b2817fa8b35e65c5f7c0df816e4ebbc515c6450e20067d0c1cf3b22867298",
+        "2b204a52bac160518c4d015f90dbd271803dc112bdc648714ea694c8195634f7.png": "2b204a52bac160518c4d015f90dbd271803dc112bdc648714ea694c8195634f7"
       }
     }
   ]
