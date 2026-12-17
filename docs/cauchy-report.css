@@ -1,0 +1,4 @@
+.numbered-equation{display:flex;align-items:center;gap:.8rem;margin:1em 0;scroll-margin-top:6rem}.numbered-equation>math{min-width:0;flex:1;overflow-x:auto}.equation-number{flex:none;font-size:.9em;color:var(--muted)}.prose .editorial-notes-body{color:var(--muted)}.private-status{padding:1em;border:1px solid var(--line);border-radius:.5rem;color:var(--muted)}.prose .math.display{max-width:100%;overflow-x:auto}.local-search label{display:block}.local-search input{box-sizing:border-box;width:100%;min-height:44px;padding:.6em;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:.4rem}.local-search li{margin:1em 0}.local-search li p{color:var(--muted);font-size:.88em}
+
+.report-reading-note{padding:.6em .8em;border-left:3px solid var(--line);background:var(--soft);color:var(--muted);font-size:.88em}
+.article-header h1{font-size:clamp(1.55rem,4vw,2.6rem);text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}

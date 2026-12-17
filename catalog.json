@@ -6804,6 +6804,45 @@
         "pages": 16,
         "source": "files/e72a1d324db8b5c71d9f418f73b761a62c2016b6d8c5adf2910a49656d605725.zip"
       }
+    },
+    {
+      "id": "fed5cc0aa49e2a97fe5b",
+      "title": "柯西收敛准则的广泛性 · 原文与独立勘校",
+      "course": "数学分析",
+      "term": "",
+      "type": "专题报告",
+      "format": "PDF",
+      "ext": ".pdf",
+      "bytes": 348038,
+      "pages": 8,
+      "sha256": "f5f0f36e20c70237d4793b1cbe8bc5f27488f91bbb2bce4a0c33fc8017a89e68",
+      "url": "previews/fed5cc0aa49e2a97fe5b.pdf",
+      "reviewed": true,
+      "typeset_source_sha256": "898413795d1192477bb1ece40eb6767996e243ccd7173265d8fc1a6d7195cc3c",
+      "asset_name": "f5f0f36e20c70237d4793b1cbe8bc5f27488f91bbb2bce4a0c33fc8017a89e68.pdf",
+      "web_reading": "files/b87f9b7550158713a7f42fc7b0db991d69de7b24fc87f59cae7eaff366526994.html",
+      "web_images": [],
+      "original_pages": 5,
+      "source_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "personal_originals": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "edition_stylesheet": "cauchy-report.css",
+      "transcription": {
+        "pdf": "previews/fed5cc0aa49e2a97fe5b.pdf",
+        "pages": 8,
+        "source": "files/898413795d1192477bb1ece40eb6767996e243ccd7173265d8fc1a6d7195cc3c.zip"
+      }
     }
   ],
   "packs": [
@@ -7482,6 +7521,15 @@
         "3cdf65c87b5ce790e5e17b95315b059223fd08ddc433fa12af5b2b61793531fa.png": "3cdf65c87b5ce790e5e17b95315b059223fd08ddc433fa12af5b2b61793531fa",
         "d19b2817fa8b35e65c5f7c0df816e4ebbc515c6450e20067d0c1cf3b22867298.png": "d19b2817fa8b35e65c5f7c0df816e4ebbc515c6450e20067d0c1cf3b22867298",
         "2b204a52bac160518c4d015f90dbd271803dc112bdc648714ea694c8195634f7.png": "2b204a52bac160518c4d015f90dbd271803dc112bdc648714ea694c8195634f7"
+      }
+    },
+    {
+      "name": "cauchy-report-5c34ed31a1d1aa7a.zip",
+      "sha": "5c34ed31a1d1aa7a65fd9308090b1fdf326f7f4a3105a9950c76a09a5adc9621",
+      "members": {
+        "f5f0f36e20c70237d4793b1cbe8bc5f27488f91bbb2bce4a0c33fc8017a89e68.pdf": "f5f0f36e20c70237d4793b1cbe8bc5f27488f91bbb2bce4a0c33fc8017a89e68",
+        "898413795d1192477bb1ece40eb6767996e243ccd7173265d8fc1a6d7195cc3c.zip": "898413795d1192477bb1ece40eb6767996e243ccd7173265d8fc1a6d7195cc3c",
+        "b87f9b7550158713a7f42fc7b0db991d69de7b24fc87f59cae7eaff366526994.html": "b87f9b7550158713a7f42fc7b0db991d69de7b24fc87f59cae7eaff366526994"
       }
     }
   ]
