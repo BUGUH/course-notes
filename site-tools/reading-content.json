@@ -14354,5 +14354,169 @@
     ],
     "page_anchors": [],
     "formula_blocks": 108
+  },
+  "28ca82028eff775c30e5": {
+    "source_sha256": "04002d1dbbcca11fad453f54c732a24b5d62bc3dbd2979a8ab8dfb538ec9c3db",
+    "digest": "3302882f276c9ee70f5b5bd69a4fbee3f9bb2ead737fe2c67d998a91979077bf",
+    "images": [],
+    "headings": [
+      {
+        "id": "题1hamilton系统与能量",
+        "name": "题1：Hamilton系统与能量",
+        "level": 1
+      },
+      {
+        "id": "完整原题",
+        "name": "完整原题",
+        "level": 2
+      },
+      {
+        "id": "原作答",
+        "name": "原作答",
+        "level": 2
+      },
+      {
+        "id": "题2辛euler方法与非线性摆",
+        "name": "题2：辛Euler方法与非线性摆",
+        "level": 1
+      },
+      {
+        "id": "完整原题-1",
+        "name": "完整原题",
+        "level": 2
+      },
+      {
+        "id": "原作答-1",
+        "name": "原作答",
+        "level": 2
+      },
+      {
+        "id": "section",
+        "name": "(1)",
+        "level": 3
+      },
+      {
+        "id": "section-1",
+        "name": "(2)",
+        "level": 3
+      },
+      {
+        "id": "section-2",
+        "name": "(3)",
+        "level": 3
+      },
+      {
+        "id": "section-3",
+        "name": "(4)",
+        "level": 3
+      },
+      {
+        "id": "题3一维边值问题的差分格式",
+        "name": "题3：一维边值问题的差分格式",
+        "level": 1
+      },
+      {
+        "id": "完整原题-2",
+        "name": "完整原题",
+        "level": 2
+      },
+      {
+        "id": "原作答-2",
+        "name": "原作答",
+        "level": 2
+      },
+      {
+        "id": "section-4",
+        "name": "(1)",
+        "level": 3
+      },
+      {
+        "id": "section-5",
+        "name": "(2)",
+        "level": 3
+      },
+      {
+        "id": "section-6",
+        "name": "(4)",
+        "level": 3
+      },
+      {
+        "id": "section-7",
+        "name": "(5)",
+        "level": 3
+      },
+      {
+        "id": "section-8",
+        "name": "(6)",
+        "level": 3
+      },
+      {
+        "id": "section-9",
+        "name": "(7)",
+        "level": 3
+      },
+      {
+        "id": "独立勘校与原文分列",
+        "name": "独立勘校（与原文分列）",
+        "level": 1
+      },
+      {
+        "id": "n01三道完整原题与提供范围",
+        "name": "N01：三道完整原题与提供范围",
+        "level": 2
+      },
+      {
+        "id": "n02题1的系统与hamilton量",
+        "name": "N02：题1的系统与Hamilton量",
+        "level": 2
+      },
+      {
+        "id": "n03题21的局部误差与阶数",
+        "name": "N03：题2(1)的局部误差与阶数",
+        "level": 2
+      },
+      {
+        "id": "n04题22的辛形式计算范围",
+        "name": "N04：题2(2)的辛形式计算范围",
+        "level": 2
+      },
+      {
+        "id": "n05题24的算法名称与原书语境",
+        "name": "N05：题2(4)的算法名称与原书语境",
+        "level": 2
+      },
+      {
+        "id": "n06题3的外置负号与矩阵归一化",
+        "name": "N06：题3的外置负号与矩阵归一化",
+        "level": 2
+      },
+      {
+        "id": "n07题34的最小值步骤",
+        "name": "N07：题3(4)的最小值步骤",
+        "level": 2
+      },
+      {
+        "id": "n08题36的光滑性和余项",
+        "name": "N08：题3(6)的光滑性和余项",
+        "level": 2
+      },
+      {
+        "id": "n09题37的向量末行与展开符号",
+        "name": "N09：题3(7)的向量末行与展开符号",
+        "level": 2
+      },
+      {
+        "id": "n10程序原注与没有提供的附件",
+        "name": "N10：程序原注与没有提供的附件",
+        "level": 2
+      },
+      {
+        "id": "独立参考入口与选读范围",
+        "name": "独立参考入口与选读范围",
+        "level": 2
+      }
+    ],
+    "page_anchors": [],
+    "formula_blocks": 145
   }
 }

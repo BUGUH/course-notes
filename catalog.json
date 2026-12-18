@@ -7093,6 +7093,38 @@
           32
         ]
       }
+    },
+    {
+      "id": "28ca82028eff775c30e5",
+      "title": "辛方法与一维边值差分（hw3） · 原文与独立勘校",
+      "course": "微分方程数值解",
+      "term": "",
+      "type": "作业",
+      "format": "PDF",
+      "ext": ".pdf",
+      "bytes": 245086,
+      "pages": 11,
+      "sha256": "6bd6c1c66428e4c608478f86d5191ea7dc2eb2ba954bfa779000dd3133a5a9b7",
+      "url": "previews/28ca82028eff775c30e5.pdf",
+      "reviewed": true,
+      "typeset_source_sha256": "04002d1dbbcca11fad453f54c732a24b5d62bc3dbd2979a8ab8dfb538ec9c3db",
+      "asset_name": "6bd6c1c66428e4c608478f86d5191ea7dc2eb2ba954bfa779000dd3133a5a9b7.pdf",
+      "web_reading": "files/3302882f276c9ee70f5b5bd69a4fbee3f9bb2ead737fe2c67d998a91979077bf.html",
+      "web_images": [],
+      "original_pages": 5,
+      "source_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "edition_stylesheet": "numerical-hw3.css",
+      "transcription": {
+        "pdf": "previews/28ca82028eff775c30e5.pdf",
+        "pages": 11,
+        "source": "files/04002d1dbbcca11fad453f54c732a24b5d62bc3dbd2979a8ab8dfb538ec9c3db.zip"
+      }
     }
   ],
   "packs": [
@@ -7811,6 +7843,15 @@
         "f41daa16f84855ad0ce52d5878a0a66b038a4fb1261270377b65f8e76c4a6a70.zip": "f41daa16f84855ad0ce52d5878a0a66b038a4fb1261270377b65f8e76c4a6a70",
         "7feff487e563f1f73285b5aa6b7c8d92ab0787308d4b5f6821004f1ba495dd32.html": "7feff487e563f1f73285b5aa6b7c8d92ab0787308d4b5f6821004f1ba495dd32",
         "fb7c09c6c6c604f0942eb344a112ea3e3543382d81eea025567b8fe7e6e18692.pdf": "fb7c09c6c6c604f0942eb344a112ea3e3543382d81eea025567b8fe7e6e18692"
+      }
+    },
+    {
+      "name": "numerical-hw3-2fe099d6d5765498.zip",
+      "sha": "2fe099d6d5765498c9e6a65fabec7275ea06cced825c7619e6de57f9e2a3b1eb",
+      "members": {
+        "6bd6c1c66428e4c608478f86d5191ea7dc2eb2ba954bfa779000dd3133a5a9b7.pdf": "6bd6c1c66428e4c608478f86d5191ea7dc2eb2ba954bfa779000dd3133a5a9b7",
+        "04002d1dbbcca11fad453f54c732a24b5d62bc3dbd2979a8ab8dfb538ec9c3db.zip": "04002d1dbbcca11fad453f54c732a24b5d62bc3dbd2979a8ab8dfb538ec9c3db",
+        "3302882f276c9ee70f5b5bd69a4fbee3f9bb2ead737fe2c67d998a91979077bf.html": "3302882f276c9ee70f5b5bd69a4fbee3f9bb2ead737fe2c67d998a91979077bf"
       }
     }
   ]

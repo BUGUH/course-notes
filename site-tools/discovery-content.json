@@ -1,5 +1,5 @@
 {
-  "catalog_content_sha256": "b2356c39b0e13b9b2f655c164977473e7c0112f33866e4017fd54cffcd26539c",
+  "catalog_content_sha256": "5b885ca99fb8c178108168478eaf4c256e6c6fde0addf3801d129b58c4c2bc02",
   "documents": {
     "15f90fa8d44f35e3ba50": {
       "pdf_sha256": "f2232057e1af0aebc878880ea90199e2a5544f5dd7a873a09724ce22799bb2cb",
@@ -3059,6 +3059,62 @@
         {
           "page": 12,
           "text": "K17 ·本次独立核对所用公开入口\n以下只支持已经说明的局部核对，不加入作者原十项参考文献，也不声称通读全部条目或\n其引文。\n• The Analysis of Knowledge，选读安全性小节：https://plato.stanford.edu/entries/knowled\nge-analysis/\n• Epistemic Contextualism，选读导言及与主体利益敏感观点的区分：https://plato.stanford\n.edu/entries/contextualism-epistemology/\n• Formal Representations of Belief，选读4.2.2 的洛克阈值讨论：https://plato.stanford.edu\n/entries/formal-belief/\n• 机构所列赖长生2021 年出版条目，仅核书目信息：https://shss.sjtu.edu.cn/Web/Faculty\nDetail/264?f=1&t=3\n• Foley 另一篇1992 年论文的出版标识来自所查PDF 首页，正文未通读；首页列出的稳定\n记录：http://www.jstor.org/stable/20014406\n12\n"
+        }
+      ]
+    },
+    "28ca82028eff775c30e5": {
+      "pdf_sha256": "6bd6c1c66428e4c608478f86d5191ea7dc2eb2ba954bfa779000dd3133a5a9b7",
+      "tags": [
+        "Hamilton系统",
+        "辛方法",
+        "有限差分",
+        "边值问题",
+        "独立勘校"
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "text": "辛方法与一维边值差分（hw3）\n按原稿保留完整题目、原作答与误记；独立勘校另列，不作为作者新增解答。\n题1：Hamilton 系统与能量\n原稿第1 页\n完整原题\nProblem 1. (1pt) Show that the Hénon - Heiles system\n˙p1 = −q1 −q1q2\n2,\n˙p2 = −q2 −q2q2\n1,\n˙q1 = p1,\n˙q2 = p2\nis Hamiltonian and identify explicitly its Hamiltonian energy. (This system is a famous example\nof an ODE with chaotic solutions.)\n原作答\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n˙q1 = ∂H\n∂p1\n= p1,\n˙q2 = ∂H\n∂p2\n= p2,\n−˙p1 = ∂H\n∂q1\n= q1 + q1q2\n2,\n−˙p2 = ∂H\n∂q2\n= q2 + q2q2\n1.\n=⇒\n˙q = p,\n1\n2(p2\n1 + p2\n2),\n˙p = −∇U(q),\nU(q) = 1\n2(q2\n1 + q2\n2) + 1\n2q2\n1q2\n2.\nSo it’s Hamiltonian.\n=⇒\nH(p1, p2, q1, q2) = 1\n2\n\u0002\n(p2\n1 + p2\n2) + (q2\n1 + q2\n2) + q2\n1q2\n2\n\u0003\n.\n1\n"
+        },
+        {
+          "page": 2,
+          "text": "题2：辛Euler 方法与非线性摆\n原稿第1–2 页\n完整原题\nProblem 2. (4pt) The symplectic Euler method for the Hamiltonian system reads\npn+1 = pn −h∂H(pn+1, qn)\n∂q\n,\nqn+1 = qn + h∂H(pn+1, qn)\n∂p\n.\n(1)\n(1) Show that this is a first order method.\n2⃝Prove from basic principles that, as implied by its name, the method is indeed symplectic.\n(Hint: You can try AI assistant in Canvas.)\n(3) Assuming that the Hamiltonian is separable, H(p, q) = T(p) + V (q), where T and V corre-\nspond to the kinetic and potential energy respectively, show that the method can be implemented\nexplicitly.\n(4) Use symplectic Euler method, implicit midpoint method and Nystrom method (page 90, Iserles\nbook) to solve the problem of nonlinear pendulum. The Hamiltonian is H(p, q) = 1\n2p2−cos(q),\nand the Hamiltonian equations are\n˙p = −sin(q),\n˙q = p.\n(2)\nwith initial condition p(0) = 0, q(0) = 1. You can use Newton’s method to solve the nonlinear\nequation resulting from the implicit midpoint method.\nReproduce Figures 5.5, 5.6, 5.7 in\nIserles book.\n2\n"
+        },
+        {
+          "page": 3,
+          "text": "原作答\n(1)\npn+1 = pn −h∂H(pn+1, qn)\n∂q\n.\nAnd Taylor exp:\np(tn+1) = p(tn) + h ˙p(tn) + h2\n2 ¨p(ξn).\n=⇒\nTruncation error\nep = |p(tn+1) −pn+1|\n=\n\f\f\f\fh ˙p(tn) + h2\n2 ¨p(ξn) −h∂H(pn+1, qn)\n∂q\n\f\f\f\f = O(h),\neq = O(h)\n=⇒\ne = O(h),\nso it’s a first order method.\n(2)\nω2\nn = dpn ∧dqn.\nω2\nn+1 = dpn+1 ∧dqn+1\n=\n\u0012\ndpn −h∂2H(pn+1, qn)\n∂q2\ndqn −h∂2H(pn+1, qn)\n∂q∂p\ndpn+1\n\u0013\n∧\n\u0012\ndqn + h∂2H(pn+1, qn)\n∂p2\ndpn+1 + h∂2H(pn+1, qn)\n∂p∂q\ndqn\n\u0013\n= dpn ∧dqn + h∂2H\n∂p2 dpn ∧dpn+1 + h ∂2H\n∂q∂pdpn ∧dqn\n−h2 ∂2H\n∂q2\n∂2H\n∂p2 dqn ∧dpn+1\n−\n \nh ∂2H\n∂q∂p + h2\n\u0012 ∂2H\n∂q∂p\n\u00132!\ndpn+1 ∧dqn\n= dpn ∧dqn = ω2\nn.\n=⇒ω2 is conserved, the method is symplectic.\n(3)\nH(p, q) = T(p) + V (q).\n=⇒\n\n\n\n\n\n\n\npn+1 = pn −h∂V (qn)\n∂q\n,\nqn+1 = qn + h∂T(pn+1)\n∂p\n,\nwhich is explicit.\n3\n"
+        },
+        {
+          "page": 4,
+          "text": "(4)\nSymplectic Euler:\npn+1 = pn −h sin qn,\nqn+1 = qn + hpn+1,\nH(p, q) = 1\n2p2 −cos q.\nImplicit midpoint:\npn+1 = pn −h sin\n\u0012qn+1 + qn\n2\n\u0013\n,\nqn+1 = qn + h\n2(pn+1 + pn).\nNyström:\nqn+1 = qn + hpn −h2\n2 sin qn,\npn+1 = pn −h\n2 sin qn −h\n2 sin qn+1.\n4\n"
+        },
+        {
+          "page": 5,
+          "text": "题3：一维边值问题的差分格式\n原稿第3–5 页\n完整原题\nProblem 3. (8pt) To solve the boundary value problem\n−uxx(x) = f(x),\nx ∈(0, 1),\n(3)\nwith boundary condition u(0) = u(1) = 0, f ∈C0, we subdivide interval [0, 1] into n equal\nsubintervals with h = 1/n. Let xj = jh, j = 0, . . . , n, we are looking for uj, the approximations to\nthe exact solution u(xj) at xj.\n(1) (Formulation) If we use central differences to approximate uxx,\nuxx(xj) ≈uj+1 −2uj + uj−1\nh2\n,\n(4)\nwrite down the resulting finite difference scheme (including boundary condition), and the\nassociated linear system Au = F for the unknowns, specifying A, u and F .\n(2) (Existence and Uniqueness) Prove that A is nonsingular, therefore the finite difference scheme\nhas a unique solution. hint: there are many ways to do this, one way is to show that vT Av > 0\nfor any v̸ = 0, namely, A is symmetrically positive definite.\n(3) (Numerics) As A is a tri-diagonal matrix, Au = F can be eﬀiciently solved by Gaussian\nelimination method which will be introduced later.\nIn this homework, suppose that f =\n(3x + x2)ex, implement the numerical scheme. Take n = 4, plot the solution you obtain.\n(4) (Maximum Principle) For v ∈Rm, we say that v ≥0 if vi ≥0 for 1 ≤i ≤m. Show that if\nAw = v and v ≥0, then w ≥0. Furthermore, this implies that αij ≥0, where αij are the\nentries of A−1. Use this property to show that if f ≥0, then uj ≥0, for j = 0, . . . , n.\n(5) (Discrete Stability) The function v(x) = x(1−x)\n2\nsatisfies\n−v(xj+1) −2v(xj) + v(xj−1)\nh2\n= 1.\n(5)\nUse this to show that the entries αij of A−1 satisfies\n0 ≤\nn−1\nX\nj=1\nαij ≤1\n8.\n(6)\nProve that\nmax\n1≤i≤n−1 |ui| ≤1\n8\nmax\n1≤i≤n−1 |f(xi)|.\n(7)\n5\n"
+        },
+        {
+          "page": 6,
+          "text": "(6) (Truncation Error) Like ODE, we can define truncation error,\nTj = −u(xj+1) −2u(xj) + u(xj−1)\nh2\n−f(xj).\n(8)\nCalculate the leading order term of Tj.\n(7) (Error Equation) Let ej = u(xj) −uj be the discretization error. Show that ej satisfies the\nequation Ae = T , where e = (e1, . . . , en−1)T and T = (T1, . . . , Tn−1)T . Using (7) to prove\nthe convergence result\nmax\n1≤i≤n−1 |u(xi) −ui| ≤h2\n96 max\n0≤x≤1 |u(4)(x)|.\n(9)\n(8) (Justification) When f = (3x + x2)ex, the exact solution is u(x) = x(1 −x)ex.\nTake\nn = 4, 8, 16, 32, 64, 128, 256, and compute numerical solutions un. Calculate ∥u −un∥∞:=\nmax1≤i≤n−1 |u(xi) −un\ni |, plot a (log-log) the convergence with respect to n.\nNumerically\nestimate the prefactor in the estimate ∥u −un∥∞≃Chα, compare it with the result in (9).\n6\n"
+        },
+        {
+          "page": 7,
+          "text": "原作答\n(1)\n−uxx = f\n=⇒\nui+1 + ui−1 −2ui = −h2f(xi)\n=⇒\nAu = F,\nA = −\n\n\n\n\n\n\n\n\n\n−2\n1\n1\n−2\n...\n...\n...\n1\n1\n−2\n\n\n\n\n\n\n\n\n\n,\nu =\n\n\n\n\n\nu1\n...\nun−1\n\n\n\n\n,\nF = +h2\n\n\n\n\n\nf1\n...\nfn−1\n\n\n\n\n.\n(2)\n∀v = (v1, . . . , vn−1)T̸ = 0,\nvT Av = −v1(−2v1 + v2) −v2(v1 −2v2 + v3) −· · ·\n−vn−1(vn−2 −2vn−1)\n= + 2(v2\n1 + · · · + v2\nn−1) −2(v1v2 + · · · + vn−2vn−1)\n= + v2\n1 + v2\nn−1 +\n\u0002\n(v1 −v2)2 + · · · + (vn−2 −vn−1)2\u0003\n> 0.\nA is symmetrically positive definite =⇒A is nonsingular.\n(4)\n(i) Aw = v, if ∃i0 s.t. wi0 < 0 and wi0 = min{wi},\nthen by ai0,1w1 + · · · + ai0,nwn ≥0,\ni.e. 2wi0 −wi0−1 −wi0+1 ≥0,\nwi0−1 + wi0+1 ≤2wi0\n=⇒\nwi0 = wi0+1 = wi0−1 = 0.\nSo w ≥0.\n(ii) Let ej = (0, . . . , 1, . . . , 0)T , 1 at j. Aβj = ej, then βj ≥0.\nβj = A−1ej = αij ≥0,\n∀i.\n=⇒\nαij ≥0,\n∀i, ∀j.\n(iii) Au = f, f ≥0\n=⇒\nu = A−1f ≥0.\n(5)\n1⃝Aw = I\n=⇒\nw = A−1I,\nwi =\nn−1\nX\nk=1\nαik.\n7\n"
+        },
+        {
+          "page": 8,
+          "text": "Because Av = I, so wi = vi.\n0 ≤v(x) = 1\n2x(1 −x) ≤1\n8\n=⇒\n0 ≤wi =\nn−1\nX\nk=1\nαik ≤1\n8.\n2⃝Au = f(x)\n=⇒\nui = Pn−1\nk=1 αikf(xk),\nmax\n1≤i≤n−1 |ui| ≤\nmax\n1≤i≤n−1\nn−1\nX\nk=1\nαik|f(xk)|\n≤\nmax\n1≤i≤n−1 |f(xi)|\nn−1\nX\nk=1\nαik\n≤\nmax\n1≤i≤n−1 |f(xi)|1\n8.\n(6)\nTj = −1\nh2\n\u0002\nu(xj+1) + u(xj−1) −2u(xj)\n\u0003\n−f(xj)\n= −1\nh2\n\u0014\nu′′(xj)h2 + u(4)(ξj)\n12\nh4 + O(h6)\n\u0015\n−f(xj)\n= −1\n12u(4)(ξj)h2 + O(h4),\nso leading term is −u(4)(ξj)\n12\nh2.\n(7)\n1⃝ej = u(xj) −uj,\nAe = 1\nh2\n\n\n\n\n\n\n\n\n2e1 −e2\n−e1 + 2e2 −e3\n...\n−en−2 −en−1\n\n\n\n\n\n\n\n\n.\n1\nh2 (2ej −ej−1 −ej+1) =\n\u00002u(xj) −u(xj−1) −u(xj+1) −2uj + uj−1 + uj+1\n\u0001 1\nh2\n= −1\nh2\n\u0000u(xj+1) + u(xj−1) −2u(xj)\n\u0001\n−uj−1 + uj+1 −2uj\nh2\n= −1\nh2\n\u0000u(xj+1) + u(xj−1) −2u(xj)\n\u0001\n−f(xj)\n= Tj = −1\n12u(4)(ξj)h2\n=⇒\nAe = T.\n2⃝Since Pn−1\nk=1 αik ≤1\n8, ∀i,\ne = A−1T.\n|ei| ≤\nn−1\nX\nk=1\nαik|Tk| ≤\nmax\n1≤k≤n−1 |Tk|\nn−1\nX\nk=1\nαik\n≤1\n8\n1\n12h2 max\n0≤ξ≤1 |u(4)(ξ)| = h2\n96 max\n0≤x≤1 |u(4)(x)|.\n所有程序题见.ipynb 文件\n8\n"
+        },
+        {
+          "page": 9,
+          "text": "独立勘校（与原文分列）\n以下说明按原页追溯，保留原题、原作答及原误记；不补写作者的证明、程序或实验结果。\n本稿的纸面内容与程序附件去向分列记录。\nN01：三道完整原题与提供范围\n原第1 页包含题1 和题2 的前三小题，第2 页续有题2 的第(4) 小题；原第3 至4 页包\n含题3 的八个小题。这里将同一大题的完整题干放到其全部原作答之前，保留九个原公式编号及\n教材页码、图号。原题提示中关于AI 助手的文字作为题干引用保留，不是迁移工作的操作指令。\n原稿未署明文章日期，本稿不补造日期。\nN02：题1 的系统与Hamilton 量\n原题以Hénon - Heiles 称呼所列系统，本稿保留该称呼。就原题显示的四个方程而言，原作\n答所列四次耦合Hamilton 量的偏导与之相符；这一核对不等于证明该系统的混沌性质，也不将\n同名的其他系统替换进原题。\nN03：题2(1) 的局部误差与阶数\n由pn+1 = pn −hHq 代入p(tn+1) −pn+1，相应的hHq 项应以加号出现；原作答的减号原\n样保留。通常从精确初值出发、未除以步长的单步误差需要核到O(h2)，才能在相应稳定性和光\n滑性条件下讨论全局一阶。原文只写O(h)，且没有展开q 的误差，不能单独当作完整阶数证明。\n本说明不补成作者的新证明。\nN04：题2(2) 的辛形式计算范围\n原推导使用单自由度的外积写法，二阶偏导应在相应混合点计算，并使用Hessian 的对称性\n及原更新关系消去交叉项。隐式更新还需相应局部可解条件。若推广到多自由度，应明确分量求\n和或矩阵形式；不把本稿有限维例子的核对冒充一般向量证明。\n9\n"
+        },
+        {
+          "page": 10,
+          "text": "N05：题2(4) 的算法名称与原书语境\n手稿标为Nyström 的位置与速度更新式具有通常的velocity-Verlet 形式。以˙q = p, ˙p = −q、\nq0 = 1, p0 = 0 作独立单步核对，手稿式给出q1 = 1 −h2/2、p1 = −h + h3/4，而精确解的动量展\n开为−h + h3/6 + O(h5)，有非零的h3/12 首项差。此例只核对这一更新式，不证明一般阶数，也\n不证明它就是原题指定的算法。题干所指Iserles 第90 页的具体方法尚未直接核读；不能仅凭名\n称把旧抽查中“指定三阶方法已被替代”的判断当作新确认结论。原书页码与Figures 5.5、5.6、\n5.7 照留，不新造作者的复现图。\nN06：题3 的外置负号与矩阵归一化\n原第3 页矩阵前确有独立负号，即A = −tridiag(1, −2, 1)。因此该处矩阵为正定的未缩放\n形式，配合右端h2f 并无旧抽查所指的整体符号错误。需另行区分的是后文的归一化：式(6)\n的逆矩阵行和界与Av = I 的写法使用了含h−2 的算子，而前面定义的矩阵没有这个因子。以\nn = 4、h = 1/4 为独立有界例子，未缩放矩阵的逆行和为3/2, 2, 3/2；除以h2 后算子的逆行和\n才是3/32, 1/8, 3/32。两种定义都可使用，须同时保持右端及逆矩阵常数一致，不能静默互换。\nN07：题3(4) 的最小值步骤\n在负最小值位置，邻点不小于最小值，结合差分不等式可先得到邻点同取该最小值；不能直\n接从这一局部等式跳到三个值全为零。还需要沿连通网格向零边界传播，方可得到矛盾。原证明\n的跳步保留并单列说明；后面的逆矩阵列向量与分量记号也应区分。本稿不把扩展后的完整证明\n冒充作者原解。\n10\n"
+        },
+        {
+          "page": 11,
+          "text": "N08：题3(6) 的光滑性和余项\n题首只写f ∈C0，一般不能据此保证解具有所用的四阶及更高导数。涉及四阶导数界与更\n高Taylor 余项时，需要相应附加光滑性；第(3)、(8) 小题指定的指数函数例子本身是光滑的。原\n稿括号内写O(h6)，除以h2 后写O(h4)，这两个笔迹已分别核准，不把它们误作同一余项。原来\n的ξj 记号照留，不擅自改写为另一种余项公式。\nN09：题3(7) 的向量末行与展开符号\n原第5 页误差向量末行写为−en−2 −en−1，与紧接着的分量式2ej −ej−1 −ej+1 不一致。其\n展开中，数值解中心差分项前又写了减号；从首个差值直接展开，该项应与精确解中心差分项异\n号。以题干给出的二次屏障函数、精确网格值作为有界核对，误差本应为零，而两个中心差分都\n取负号会给出2。原行照留。最终h2/96 估计应放在一致归一化的离散算子与足够光滑解的语境\n中，不能因此认定前面的每个等号均已正确。\nN10：程序原注与没有提供的附件\n原第5 页只有“所有程序题见.ipynb 文件”的原注。本次对应的原始压缩包中只找到这份五\n页PDF，没有匹配的notebook 文件；这不表示文件从未存在。题2(4)、题3(3) 与(8) 的程序和\n图没有在这五页中提供，本稿不新增作者的程序、计算结果、收敛图或教材图复现，也不把原未\n写出的答案当作必须替作者补写的工作。五页纸稿的完整性与未随之提供的附件范围分别记录。\n独立参考入口与选读范围\nIserles 作者页确认书名与第二版信息：https://www.damtp.cam.ac.uk/user/ai/Arieh_Iserles/\nTextbook.html。出版社公开索引列有Nyström 的不同出现位置：https://assets.cambridge.org/\n97805217/34905/index/9780521734905_index.pdf。只核了这些公开信息，未声称读到原题所指第\n90 页的算法正文，亦未通读全书。上述独立入口不升格为作者原稿中的新增参考。\n11\n"
         }
       ]
     }
