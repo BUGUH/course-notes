@@ -1,5 +1,5 @@
 {
-  "catalog_content_sha256": "5b885ca99fb8c178108168478eaf4c256e6c6fde0addf3801d129b58c4c2bc02",
+  "catalog_content_sha256": "a98381dc0c074280cf9dfbe429c4ae81803f57edfd0dc5146ba383b5b4df4a8a",
   "documents": {
     "15f90fa8d44f35e3ba50": {
       "pdf_sha256": "f2232057e1af0aebc878880ea90199e2a5544f5dd7a873a09724ce22799bb2cb",
@@ -3115,6 +3115,67 @@
         {
           "page": 11,
           "text": "N08：题3(6) 的光滑性和余项\n题首只写f ∈C0，一般不能据此保证解具有所用的四阶及更高导数。涉及四阶导数界与更\n高Taylor 余项时，需要相应附加光滑性；第(3)、(8) 小题指定的指数函数例子本身是光滑的。原\n稿括号内写O(h6)，除以h2 后写O(h4)，这两个笔迹已分别核准，不把它们误作同一余项。原来\n的ξj 记号照留，不擅自改写为另一种余项公式。\nN09：题3(7) 的向量末行与展开符号\n原第5 页误差向量末行写为−en−2 −en−1，与紧接着的分量式2ej −ej−1 −ej+1 不一致。其\n展开中，数值解中心差分项前又写了减号；从首个差值直接展开，该项应与精确解中心差分项异\n号。以题干给出的二次屏障函数、精确网格值作为有界核对，误差本应为零，而两个中心差分都\n取负号会给出2。原行照留。最终h2/96 估计应放在一致归一化的离散算子与足够光滑解的语境\n中，不能因此认定前面的每个等号均已正确。\nN10：程序原注与没有提供的附件\n原第5 页只有“所有程序题见.ipynb 文件”的原注。本次对应的原始压缩包中只找到这份五\n页PDF，没有匹配的notebook 文件；这不表示文件从未存在。题2(4)、题3(3) 与(8) 的程序和\n图没有在这五页中提供，本稿不新增作者的程序、计算结果、收敛图或教材图复现，也不把原未\n写出的答案当作必须替作者补写的工作。五页纸稿的完整性与未随之提供的附件范围分别记录。\n独立参考入口与选读范围\nIserles 作者页确认书名与第二版信息：https://www.damtp.cam.ac.uk/user/ai/Arieh_Iserles/\nTextbook.html。出版社公开索引列有Nyström 的不同出现位置：https://assets.cambridge.org/\n97805217/34905/index/9780521734905_index.pdf。只核了这些公开信息，未声称读到原题所指第\n90 页的算法正文，亦未通读全书。上述独立入口不升格为作者原稿中的新增参考。\n11\n"
+        }
+      ]
+    },
+    "dcffdba24ae58a93c921": {
+      "pdf_sha256": "7c933e5800deab448b0a986f8fce991a25b6971816da56f073aa327d420cee8f",
+      "tags": [
+        "循环矩阵",
+        "Toeplitz",
+        "Fourier",
+        "输运方程",
+        "时间稳定性",
+        "独立勘校"
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "text": "卷积、输运方程与时间稳定性（hw6）\n四道完整纸面原题与现有原解；误记照留，独立勘校另列。没有补写原稿未给出的程序或数值结\n果。\n题1：卷积、循环矩阵与Toeplitz 快速乘法\n原稿第1–2 页\n完整原题\nProblem 1. (3pt) Here, we consider the relation between convolution and circulant/Toeplitz\nmatrices\n(a) Given a sequence u = (u0, u1, · · · , uN−1), consider an operator T : RN →RN defined as\n(T(v))n =\nN−1\nX\ni=0\nuivn−i,\n∀v ∈RN.\nIf n −i < 0, vn−i = vn−i+N. In other words, T is the convolution operator with u.\nWrite out the matrix for T and explain why the discrete Fourier transform of u gives all the\neigenvalues of T.\n(b) Consider the circulant matrix A of the following form\nA =\n\n\na0\na1\n· · ·\naN−1\naN−1\na0\n...\naN−2\n...\n...\n...\n...\na1\na2\n· · ·\na0\n\n\n.\nUsing the results in (a), construct a sequence u. Try to make the matrix multiplication Ax\nfor x ∈RN as a convolution. Use this fact to design a fast algorithm to compute Ax. What\nis the complexity of your algorithm?\n(c) Suppose that A is Toeplitz, which means the elements in all diagonal are constant (i.e.\naij = f(i −j) for some function f). Can you find a fast algorithm to compute Ax? [Hint:\nyou need to extend A to a bigger matrix which is circulant.]\n1\n"
+        },
+        {
+          "page": 2,
+          "text": "原作答\n(a)\nT =\n\n\n\n\n\n\n\n\n\n\n\n\nu0\nuN−1\n· · ·\nu2\nu1\nu1\nu0\n· · ·\nu3\nu2\n...\n...\n...\n...\n...\nuN−2\nuN−3\n· · ·\nu0\nuN−1\nuN−1\nuN−2\n· · ·\nu1\nu0\n\n\n\n\n\n\n\n\n\n\n\n\n.\n(T(v))n =\nN−1\nX\ni=0\nuivn−i (mod N)\nm=n−i\n=\nN−1\nX\nm=0\nun−m (mod N)vm.\nu = (u0, u1, · · · , uN−1),\nbuk =\nN−1\nX\nj=0\nuje−i 2πkj\nN ,\nk = 0, 1, · · · , N −1.\n(x(k))n = ei 2πkn\nN ,\nT(x(k))n =\nN−1\nX\nj=0\nujei 2πkn−2πkj\nN\n= ei 2πkn\nN\n\n\nN−1\nX\nj=0\nuje−i 2πkj\nN\n\n\n= buk · x(k)\n⇒\nbuk is an eigenvalue of T.\n(b)\n(T(v))n =\nN−1\nX\nm=0\nun−m (mod N)vm\nn=1\n= u0v0 + uN−1v1 + · · · + u1vN−1.\n⇒\na0 = u0,\na1 = uN−1,\n· · · ,\naN−1 = u1.\n⇒\nu = (a0, aN−1, aN−2, · · · , a1)\nby u0 = a0,\nuk = aN−k.\n(O(N))\nDFT(u ∗x) = DFT(u) · DFT(x) = DFT(Ax)\n(O(N log N))\n⇒\nAx = IDFT(DFT(u) · DFT(x))\n(O(N log N)).\nThe complexity of the algorithm is O(N log N).\n(c)\nA =\n\n\n\n\n\n\n\n\nf(0)\nf(−1)\n· · ·\nf(−N + 1)\nf(1)\nf(0)\n· · ·\nf(−N + 2)\n...\n...\n...\n...\nf(N −1)\nf(N −2)\n· · ·\nf(0)\n\n\n\n\n\n\n\n\n.\n2\n"
+        },
+        {
+          "page": 3,
+          "text": "Extend AN×N into BM×M. Let M = 2N,\nBij = v(i−j) (mod M).\nLet v = (v1, v2, · · · , vM) by\nsi = f(i),\n0 ≤i ≤N −1,\nsi = 0 for N ≤i ≤M −N,\nsM−i = f(−i),\n1 ≤i ≤N −1.\nv = (f(0), f(1), · · · , f(N −1), 0, · · · , 0, f(−(N −1)), · · · , f(−1)).\nLet x′ = (x0, x1, · · · , xN−1, 0, · · · , 0)T .\nO(M)\nThen (Ax)k =\nN−1\nX\nj=0\nf(k −j)xj,\n(Bx′)k =\nM−1\nX\nj=0\ns(k−j) (mod M)x′\nj.\nFor k = 0, 1, · · · , N −1, (Ax)k = (Bx′)k.\n⇒\nBx′ =\nIDFT\n| {z }\nO(M log M)\n\u0000DFT(s)\n| {z }\nO(M log M)\n· DFT(x′)\n|\n{z\n}\nO(M log M)\n\u0001\n.\nThe complexity of the algorithm is O(M log M) = O(N log N).\n3\n"
+        },
+        {
+          "page": 4,
+          "text": "题2：阶跃输运问题的七种方法与原比较图\n原稿第2–3 页\n完整原题\nProblem 2. (3pt) Consider the Cauchy problem\n\n\n\n\n\n∂u\n∂t + ∂u\n∂x = 0,\nx ∈R, t ∈[0, T],\nu(x, 0) = u0(x),\n(1)\nwhere\nu0(x) =\n\n\n\n\n\n1,\nx ≤0,\n0,\nx > 0.\n(2)\nTake h = 0.01, k/h = 0.5. Use FTCS1 method, BTCS2 (Backward Euler for Time and Central\ndifference for Space) method, Lax-Fredrichs3 method, up-wind4 method, Leap-Frog5 method, Lax-\nWendroff6 method, and Beam-Warming7 method to compute the solution up to tn = 0.5.\nBeam-Warming method (for right traveling wave) takes the form,\nU n+1\nj\n= U n\nj −ak\n2h(3U n\nj −4U n\nj−1 + U n\nj−2) + a2k2\n2h2 (U n\nj −2U n\nj−1 + U n\nj−2).\nCompare the numerical solution with the exact solution. Notice that in this case, you just need to\nchoose a suﬀicient large interval, for example, [0, 1] to compute the numerical solution, and the\nboundary condition can be chosen as U(0, t) = 1, and U(1, t) = 0.\n4\n"
+        },
+        {
+          "page": 5,
+          "text": "原作答\n5\n"
+        },
+        {
+          "page": 6,
+          "text": "题3：迎风差分、半离散特征值与椭圆稳定条件\n原稿第3–4 页\n完整原题\nProblem 3. (2pt) Study the stability of the upwind method\nU n+1\nj\n= U n\nj −ak\nh (U n\nj+1 −U n\nj )\n(3)\nby writing the method as applying the forward Euler method to the advection-diffusion equation of\nthe form ut + aux = εuxx.\n(a) write down the equation for the semi-discretization analysis, U ′ = AεU.\n(b) calculate the eigenvalues µp of Aε.\n(c) show that all kµp are located on an ellipse in the complex plane, specify the center and\nsemi-axes of the ellipse.\n(d) obtain the condition such that the ellipse is within the stability region of forward Euler method,\nwhich is the stability condition of the upwind method.\n原作答\n(a)\nU ′\nj = (AεU)j = −aUj −Uj−1\nh\n+ εUj+1 −2Uj + Uj−1\nh2\n.\n(b)\nUj(t) = bUp(t)eiθj,\nU ′\np(t) = µp · Up(t).\nµpeiθj = −aeiθj −eiθ(j−1)\nh\n+ εeiθ(j+1) + eiθ(j−1) −2eiθj\nh2\n.\nµp = −a\nh(1 −e−iθ) + ε\nh2 (eiθ + e−iθ −2) = −\n\u0012a\nh + 2ε\nh2\n\u0013\n(1 −cos θ) −ia\nh sin θ.\n(c)\nC1 = k\n\u0012a\nh + 2ε\nh2\n\u0013\n,\nC2 = k a\nh,\nx = −C1(1 −cos θ),\ny = −C2 sin θ.\n6\n"
+        },
+        {
+          "page": 7,
+          "text": "⇒\n\u0012x + C1\nC1\n\u00132\n+\n\u0012−y\nC2\n\u00132\n= 1;\nkµp are located on an ellipse.\ncenter is (−C1, 0), semi-axis is C1 and C2.\n(d)\nThe stability region of FE is a circle centered at (−1, 0) with radius 1.\n\n\n\n\n\nC1 ≤1,\nC2 ≤1\n⇒\n\n\n\n\n\n\n\nk\n\u0012a\nh + 2ε\nh2\n\u0013\n≤1,\nk a\nh ≤1\n⇒\nak\nh + 2εk\nh2 ≤1.\n7\n"
+        },
+        {
+          "page": 8,
+          "text": "题4：四点偏置导数与RK2、RK3 的稳定性\n原稿第4 页\n完整原题\nProblem 4. (2pt) Consider the equation ut + aux = 0.\n• Derive the finite difference for ux using uj−2, uj−1, uj and uj+1.\n• Use the finite difference scheme in (a) for space. In time, explain why the RK3 in time is\npreferred to RK2 (Hint: use the theory of stability region).\n原作答\nTaylor\nux|j = 1\nh(auj−2 + buj−1 + cuj + duj+1).\nuj−2 = u(xj −2h) = u −2hu′ + 2h2u′′ −4\n3h3u(3) + · · · ,\nuj−1 = u(xj −h) = u −hu′ + h2\n2 u′′ −h3\n6 u(3) + · · · ,\nuj+1 = u(xj + h) = u + hu′ + h2\n2 u′′ + h3\n6 u(3) + · · · .\n\n\n\n\n\n\n\n\n\n\n\n\n\na + b + c + d = 0,\n−2a −b + d = 1,\n2a + 1\n2b + 1\n2d = 0\n⇒\na = 1\n6,\nb = −1,\nc = 1\n2,\nd = 1\n3.\ni.e. ux|j = 1\nh\n\u00121\n6uj−2 −uj−1 + 1\n2uj + 1\n3uj+1\n\u0013\n.\nRK2 与RK3\nRK2:\n\n\n\n\n\nk1 = f(tn, yn),\nk2 = f(tn + h, yn + hk1),\nyn+1 = yn + h\n2(k1 + k2).\n⇒\nk1 = λyn,\nk2 = λyn(1 + hλ),\n⇒\nyn+1 = yn + h\n2\n\u0000λyn + λyn(1 + hλ)\n\u0001\n= yn\n\u0012\n1 + hλ + h2λ2\n2\n\u0013\n.\nR2(z) = 1 + z + z2\n2 ,\nz = hλ.\n8\n"
+        },
+        {
+          "page": 9,
+          "text": "RK3:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nk1 = f(tn, yn),\nk2 = f\n\u0012\ntn + h\n2, yn + h\n2k1\n\u0013\n,\nk3 = f(tn + h, yn −hk1 + 2hk2),\nyn+1 = yn + h\n6(k1 + 4k2 + k3).\n⇒\nyn+1 = yn + h\n6\n\u0014\nλyn + 4λyn\n\u0012\n1 + hλ\n2\n\u0013\n+ λyn(1 + hλ + h2λ2)\n\u0015\n= yn\n\u0014\n1 + hλ + h2λ2\n2\n+ h3λ3\n6\n\u0015\n.\nR3(z) = 1 + z + z2\n2 + z3\n6 ,\nz = hλ.\n|R2(iα)| ≤1 ⇐⇒α = 0,\n|R3(iβ)| ≤1 ⇐⇒|β| ≤\n√\n3.\nSo RK3 can maintain stability for advection problem with small time steps. But for any small time\nsteps, RK2 can’t.\n9\n"
+        },
+        {
+          "page": 10,
+          "text": "独立勘校（与原文分列）\nH01：纸面范围与题解顺序\n原件五页，前四页有题目与原解，第五页为空白横线模板，仅记入追溯索引。题1 的(c)、题\n3 的(d) 分别在此前小问的原解之后，现将每道题的完整题干合并放在全部原解之前。题2 方法\n上方的1 至7 是原有手写编号，不是新增答案。保留唯一数值比较原图；没有补写原稿未给出的\n代码、图线或答案，亦不造文章日期。\nH02：DFT 符号与复特征向量\n原文用负号、不归一化的DFT，与正号Fourier 向量配对，循环卷积不另乘比例因子。实矩\n阵的特征值与特征向量可在复数域表达。放大原稿确认提出的指数是kn，不误读为kj；末行回\n到向量记法。独立取N = 4、u = (2, 3, 5, 7)，四个特征值为17, −3 + 4i, −3, −3 −4i，直接矩阵\n乘法核对相符。这是有限例核对，不替作者增写一般证明。\nH03：循环首列、Toeplitz 嵌入与原记号\n题1(b) 标为n = 1 的一行，按前述零起编号实际列出了第0 分量；其后u = (a0, aN−1, . . . , a1)\n的首列构造正确。题1(c) 将同一扩展序列交替记为v 和s，向量又写成v1 至vM，随后定义却\n从s0 起；这些原记号照留。按后续零起定义理解，M = 2N 的补零循环嵌入正确，取前N 个输\n出即可得到原Toeplitz 乘积。独立N = 3、M = 6 小例验证了此关系，没有新增作者实验。\n10\n"
+        },
+        {
+          "page": 11,
+          "text": "H04：原比较图没有FTCS 曲线\n原题要求七种方法；原图图例只有六种数值方法与精确解，没有FTCS。保留原图的不完整作\n答，不生成第七条曲线。对独立Fourier 模态，FTCS 放大因子为1−iν sin θ；当ν = 1/2, θ = π/2\n时其模平方为5/4 > 1。这说明该格式的理论稳定性问题，不能据此推定作者省略曲线的原因，\n也不冒充复现了未提供的原程序。图中各方法的边界闭合、多步启动等具体实现未给出，原图只\n作为已有结果报告。\nH05：题干与原解的差分方向不同\n印刷式(3) 使用Uj+1−Uj，手写半离散式却使用Uj −Uj−1，不能默认为同一个算子。对纯输\n运，前向差分在a < 0 时才是相应迎风方向；a > 0 时是下风格式。例如u = ak/h = 1/2, θ = π，\n印刷式的放大因子为2，而手写后向格式在ε = 0 时给出0。若用中心差分将印刷式解释为输运\n扩散，等效ε = −ah/2，符号同样需要说明。两种原式均保留，后面的手写椭圆推导只能先按其\n实际写出的后向算子核对。\nH06：椭圆条件的参数范围\n手写特征值计算与手写后向输运加中心扩散算子一致。半轴长度一般应取绝对值；半轴为零\n时应按退化线段理解，不能继续除以零。对于完整Fourier 曲线，令t = 1 −cos θ ∈[0, 2]，则\n|1 + kµ|2 −1 = t[2(C2\n2 −C1) + (C2\n1 −C2\n2)t]，全曲线在Euler 稳定圆盘内的条件为0 ≤C1 ≤1 且\nC2\n2 ≤C1。在a ≥0, ε ≥0, h, k > 0 的通常假设下，C1 ≥C2 ≥0，原文的C1 ≤1 确实足够，不\n能一概指为错误。但这不解决H05 的题干方向差异；也不把完整曲线条件误当任意有限频率集\n合的必要条件。\n11\n"
+        },
+        {
+          "page": 12,
+          "text": "H07：四点导数的阶数与条件数目\n原四点系数(1/6, −1, 1/2, 1/3) 是正确的三阶偏置导数系数。对应偏移(−2, −1, 0, 1) 的零至\n四阶矩为(0, 1, 0, 0, 2)，所以对足够光滑函数其首项误差为h3u(4)/12。原文只列了三个矩条件，\n单凭它们不能唯一确定四个系数；若再令三阶矩为零，即可确定此组选择。此处不是否定所选格\n式。原文把局部待定系数也记为a，须与输运速度区分。\nH08：RK 多项式与纯虚轴判断\n原两组RK 阶段及最终多项式相符。放大原稿确认R3 的二次项分母是2，三次项分母是6，\n不另造一个系数错误。这里上标2、3 指方法阶数，不是同一函数的幂。取实数η，两种正确多项\n式分别满足|R2(iη)|2 −1 = η4/4、|R3(iη)|2 −1 = η4(η2 −3)/36，故原文的纯虚轴结论正确。原作\n答此处用h 记时间步长，勿与空间步长混淆；将该结论用于具体空间算子还须核对其实际谱。\nH09：偏置空间谱不能直接当成纯虚轴\n对a > 0 的周期均匀网格，原四点格式对应半离散特征值的实部为−a(1 −cos θ)2/(3h)，非\n零频率严格为负，虚部为−a(4 −cos θ) sin θ/(3h)。因此原文由纯虚轴直接断言RK2 对任意小步\n长均不能稳定，结论过强。独立取四点周期网格及ak/h = 1/2，RK2 四个模态的放大因子模平\n方恰为1, 3625/5184, 25/81, 3625/5184，均不超过1。这是明确有界反例；不声称给出了所有网\n格或边界闭合的统一CFL 界。对固定有限周期网格，非零特征值实部为负，足够小时间步可进\n入RK2 稳定域，零模态保持1。仍须区分谱、时间步、网格与边界条件；不据此改写原作者的结\n论，也未新增其程序或证明。\n12\n"
         }
       ]
     }

@@ -7125,6 +7125,45 @@
         "pages": 11,
         "source": "files/04002d1dbbcca11fad453f54c732a24b5d62bc3dbd2979a8ab8dfb538ec9c3db.zip"
       }
+    },
+    {
+      "id": "dcffdba24ae58a93c921",
+      "title": "卷积、输运方程与时间稳定性（hw6） · 原文与独立勘校",
+      "course": "微分方程数值解",
+      "term": "",
+      "type": "作业",
+      "format": "PDF",
+      "ext": ".pdf",
+      "bytes": 401421,
+      "pages": 12,
+      "sha256": "7c933e5800deab448b0a986f8fce991a25b6971816da56f073aa327d420cee8f",
+      "url": "previews/dcffdba24ae58a93c921.pdf",
+      "reviewed": true,
+      "typeset_source_sha256": "f7379883cdd37e4bca32c515fc064fa9e43e88f085e14b756499a1887bfc099b",
+      "asset_name": "7c933e5800deab448b0a986f8fce991a25b6971816da56f073aa327d420cee8f.pdf",
+      "web_reading": "files/28c538c76f45221f7ec0e7c381e0cf743dc959b4ac9e8b94c8ae8c032cd8c3a3.html",
+      "web_images": [
+        {
+          "url": "files/f057a01a453580f75ac760c24793fb75e21d4a8092161f120f5854dd733c5650.jpg",
+          "sha256": "f057a01a453580f75ac760c24793fb75e21d4a8092161f120f5854dd733c5650",
+          "bytes": 153045,
+          "width": 1389,
+          "height": 889
+        }
+      ],
+      "original_pages": 5,
+      "source_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "edition_stylesheet": "numerical-hw6.css",
+      "transcription": {
+        "pdf": "previews/dcffdba24ae58a93c921.pdf",
+        "pages": 12,
+        "source": "files/f7379883cdd37e4bca32c515fc064fa9e43e88f085e14b756499a1887bfc099b.zip"
+      }
     }
   ],
   "packs": [
@@ -7852,6 +7891,16 @@
         "6bd6c1c66428e4c608478f86d5191ea7dc2eb2ba954bfa779000dd3133a5a9b7.pdf": "6bd6c1c66428e4c608478f86d5191ea7dc2eb2ba954bfa779000dd3133a5a9b7",
         "04002d1dbbcca11fad453f54c732a24b5d62bc3dbd2979a8ab8dfb538ec9c3db.zip": "04002d1dbbcca11fad453f54c732a24b5d62bc3dbd2979a8ab8dfb538ec9c3db",
         "3302882f276c9ee70f5b5bd69a4fbee3f9bb2ead737fe2c67d998a91979077bf.html": "3302882f276c9ee70f5b5bd69a4fbee3f9bb2ead737fe2c67d998a91979077bf"
+      }
+    },
+    {
+      "name": "numerical-hw6-b84512c1b0850ba9.zip",
+      "sha": "b84512c1b0850ba90ff6fe2b3591b50a51b1027a51315e515c500c715915c896",
+      "members": {
+        "7c933e5800deab448b0a986f8fce991a25b6971816da56f073aa327d420cee8f.pdf": "7c933e5800deab448b0a986f8fce991a25b6971816da56f073aa327d420cee8f",
+        "f7379883cdd37e4bca32c515fc064fa9e43e88f085e14b756499a1887bfc099b.zip": "f7379883cdd37e4bca32c515fc064fa9e43e88f085e14b756499a1887bfc099b",
+        "28c538c76f45221f7ec0e7c381e0cf743dc959b4ac9e8b94c8ae8c032cd8c3a3.html": "28c538c76f45221f7ec0e7c381e0cf743dc959b4ac9e8b94c8ae8c032cd8c3a3",
+        "f057a01a453580f75ac760c24793fb75e21d4a8092161f120f5854dd733c5650.jpg": "f057a01a453580f75ac760c24793fb75e21d4a8092161f120f5854dd733c5650"
       }
     }
   ]
