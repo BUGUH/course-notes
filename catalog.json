@@ -6917,6 +6917,53 @@
         "pages": 10,
         "source": "files/89d03629bfa9f2da9f7063415b6d1e305a3f7bb818be2a3c61ff4b3214771692.zip"
       }
+    },
+    {
+      "id": "ee4991534d4df2dbdcd0",
+      "title": "Mantel 定理的延伸问题 · 原文与独立勘校",
+      "course": "图论",
+      "term": "",
+      "type": "大作业",
+      "format": "PDF",
+      "ext": ".pdf",
+      "bytes": 342969,
+      "pages": 12,
+      "sha256": "53cf09aecf96f70136a8aa9e14d8377d18a2c023f749733fd29287476debc362",
+      "url": "previews/ee4991534d4df2dbdcd0.pdf",
+      "reviewed": true,
+      "typeset_source_sha256": "9471197f0fb9fe433e7a5b9337a802aa4ff77381467ee279224cbd73ae3a6a40",
+      "asset_name": "53cf09aecf96f70136a8aa9e14d8377d18a2c023f749733fd29287476debc362.pdf",
+      "web_reading": "files/f67337239b9013a47d6d2841989c6358ad3d56d9a2bffb226eabd52940e256eb.html",
+      "web_images": [],
+      "original_pages": 9,
+      "source_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "personal_originals": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "edition_stylesheet": "mantel-report.css",
+      "transcription": {
+        "pdf": "previews/ee4991534d4df2dbdcd0.pdf",
+        "pages": 12,
+        "source": "files/9471197f0fb9fe433e7a5b9337a802aa4ff77381467ee279224cbd73ae3a6a40.zip"
+      }
     }
   ],
   "packs": [
@@ -7616,6 +7663,15 @@
         "de5fc7cfb62d75987aa0a60dfa1e8d2faf1e6b8e3f6d19347706f3371a22a433.png": "de5fc7cfb62d75987aa0a60dfa1e8d2faf1e6b8e3f6d19347706f3371a22a433",
         "fa5c513f4cd7b1dd2f4b474b6a899ced35f0fe1364ce1e13d9900cf1b958ffd1.png": "fa5c513f4cd7b1dd2f4b474b6a899ced35f0fe1364ce1e13d9900cf1b958ffd1",
         "8d39fd69f2a5ac89ad327496afd5751221bbdcaa2692cb5bd697f778c35e0f72.png": "8d39fd69f2a5ac89ad327496afd5751221bbdcaa2692cb5bd697f778c35e0f72"
+      }
+    },
+    {
+      "name": "mantel-report-0c6a365e66a8b33c.zip",
+      "sha": "0c6a365e66a8b33cf6486b47d3c662006d26f5f8adb50981062ff4d40d5a6c94",
+      "members": {
+        "53cf09aecf96f70136a8aa9e14d8377d18a2c023f749733fd29287476debc362.pdf": "53cf09aecf96f70136a8aa9e14d8377d18a2c023f749733fd29287476debc362",
+        "9471197f0fb9fe433e7a5b9337a802aa4ff77381467ee279224cbd73ae3a6a40.zip": "9471197f0fb9fe433e7a5b9337a802aa4ff77381467ee279224cbd73ae3a6a40",
+        "f67337239b9013a47d6d2841989c6358ad3d56d9a2bffb226eabd52940e256eb.html": "f67337239b9013a47d6d2841989c6358ad3d56d9a2bffb226eabd52940e256eb"
       }
     }
   ]
