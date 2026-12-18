@@ -10,11 +10,19 @@ def safe_url(url):
     return escape(url,quote=True)
 
 def inline(text):
-    text=escape(text)
-    text=re.sub(r'`([^`]+)`',r'<code>\1</code>',text)
-    text=re.sub(r'\[([^\]]+)\]\(([^\s)]+)\)',lambda m:'<a href="'+safe_url(m[2])+'">'+m[1]+'</a>',text)
-    text=re.sub(r'\*\*([^*]+)\*\*',r'<strong>\1</strong>',text)
-    return re.sub(r'(?<!\*)\*([^*]+)\*(?!\*)',r'<em>\1</em>',text)
+    # Parse source tokens before escaping; generated HTML is never reparsed.
+    tokens=re.compile(r'`([^`]+)`|\[([^\]]+)\]\(([^\s)]+)\)|\*\*([^*]+)\*\*|(?<!\*)\*([^*]+)\*(?!\*)')
+    out=[];end=0
+    for match in tokens.finditer(text):
+        out.append(escape(text[end:match.start()]))
+        code,label,url,strong,emphasis=match.groups()
+        if code is not None:out.append('<code>'+escape(code)+'</code>')
+        elif label is not None:out.append('<a href="'+safe_url(url)+'">'+inline(label)+'</a>')
+        elif strong is not None:out.append('<strong>'+inline(strong)+'</strong>')
+        else:out.append('<em>'+inline(emphasis)+'</em>')
+        end=match.end()
+    out.append(escape(text[end:]));return ''.join(out)
+
 
 def markdown(text):
     out=[];paragraph=[];code=None;listing=None;heads=[];used={}
@@ -72,17 +80,22 @@ def load_posts():
         row.setdefault('tags',[]);result.append(row)
     return result
 
+def render_post_page(p,document):
+    date=f'<time datetime="{p["published"]}">{p["published"]}</time>' if p.get('published') else ''
+    tags=' · '.join(escape(t) for t in p['tags'])
+    toc='<aside class="toc"><details open><summary>目录</summary><nav>'+''.join(f'<a href="#{a}" class="depth-1">{escape(t)}</a>' for a,t,_ in p['headings'])+'</nav></details></aside>'
+    body=f'<a class="back" href="../posts.html">全部文章</a><div class="reading-grid"><article><header class="article-header"><div class="pubmeta">{escape(p["section"])} · {escape(p["type"])} {date}</div><h1>{escape(p["title"])}</h1><p class="summary">{escape(p["summary"])}</p><p class="tags">{tags}</p><div class="rule"></div></header><div class="prose">{p["html"]}</div></article>{toc}</div>'
+    from render_pages import versioned_asset
+    body+='<script type="module" src="'+versioned_asset('../','reader.js')+'"></script>'
+    return document(p['title'],body,'../',True)
+
+
 def render_posts(docs,document):
     posts=load_posts();(docs/'posts').mkdir(exist_ok=True)
     for p in posts:
-        date=f'<time datetime="{p["published"]}">{p["published"]}</time>' if p.get('published') else ''
-        tags=' · '.join(escape(t) for t in p['tags'])
-        toc='<aside class="toc"><details open><summary>目录</summary><nav>'+''.join(f'<a href="#{a}" class="depth-1">{escape(t)}</a>' for a,t,_ in p['headings'])+'</nav></details></aside>'
-        body=f'<a class="back" href="../posts.html">全部文章</a><div class="reading-grid"><article><header class="article-header"><div class="pubmeta">{escape(p["section"])} · {escape(p["type"])} {date}</div><h1>{escape(p["title"])}</h1><p class="summary">{escape(p["summary"])}</p><p class="tags">{tags}</p><div class="rule"></div></header><div class="prose">{p["html"]}</div></article>{toc}</div>'
-        from render_pages import versioned_asset
-        body+='<script type="module" src="'+versioned_asset('../','reader.js')+'"></script>'
-        (docs/p['href']).write_text(document(p['title'],body,'../',True),encoding='utf8')
+        (docs/p['href']).write_text(render_post_page(p,document),encoding='utf8')
     return posts
+
 
 def add_to_list(docs,posts):
     if not posts:return
